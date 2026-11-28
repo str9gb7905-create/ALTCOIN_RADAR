@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261128T221636Z_061ad67d",
-  "updated_at": "2026-11-28T22:17:08.710560Z",
+  "last_run_id": "20261128T223121Z_315902c9",
+  "updated_at": "2026-11-28T22:31:59.448156Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -63,7 +63,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
         "active_signals": [
           {
@@ -1312,7 +1312,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1613,7 +1613,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -2197,7 +2197,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
         "active_signals": [
           {
@@ -2311,7 +2311,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
         "active_signals": [
           {
@@ -2459,7 +2459,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
         "active_signals": [
           {
@@ -2542,12 +2542,31 @@
     },
     "XAI": {
       "coingecko_id": "xai-blockchain",
-      "history_source": "Bitget",
+      "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
-        "active_signals": [],
+        "active_signals": [
+          {
+            "type": "DAILY_BULLISH",
+            "signature": "XAI|1D|BULLISH|2026-11-14|2026-11-19",
+            "pivots": [
+              {
+                "timestamp": "2026-11-14",
+                "price": 0.00518,
+                "rsi": 26.44483840259295,
+                "confirmed": true
+              },
+              {
+                "timestamp": "2026-11-19",
+                "price": 0.0048,
+                "rsi": 32.36617322510584,
+                "confirmed": true
+              }
+            ]
+          }
+        ],
         "seen_signatures": [
           "XAI|1D|BULLISH|2026-09-10|2026-09-16",
           "XAI|1D|BULLISH|2026-11-14|2026-11-19"
@@ -2756,7 +2775,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
         "active_signals": [
           {
@@ -3066,7 +3085,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
         "active_signals": [
           {
@@ -3608,7 +3627,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T22:17:08.710560Z",
+      "last_seen_at": "2026-11-28T22:31:59.448156Z",
       "daily": {
         "active_signals": [
           {
