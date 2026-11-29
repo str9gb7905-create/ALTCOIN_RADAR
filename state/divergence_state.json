@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261128T234631Z_72db6ce2",
-  "updated_at": "2026-11-28T23:46:57.590841Z",
+  "last_run_id": "20261129T000123Z_32001a4a",
+  "updated_at": "2026-11-29T00:02:04.609683Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -63,28 +63,9 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:31:48.022418Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
-        "active_signals": [
-          {
-            "type": "DAILY_BULLISH",
-            "signature": "DGB|1D|BULLISH|2026-11-16|2026-11-21",
-            "pivots": [
-              {
-                "timestamp": "2026-11-16",
-                "price": 0.002501,
-                "rsi": 28.929575179963933,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-11-21",
-                "price": 0.002454,
-                "rsi": 31.203712074070253,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "DGB|1D|BEARISH|2026-08-27|2026-09-03",
           "DGB|1D|BULLISH_CONSECUTIVE|2026-10-19|2026-10-24|2026-10-30",
@@ -1309,10 +1290,10 @@
     },
     "ACE": {
       "coingecko_id": "endurance",
-      "history_source": "Binance",
+      "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:46:57.590841Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1610,16 +1591,35 @@
     },
     "PORTAL": {
       "coingecko_id": "portal-2",
-      "history_source": "Binance",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:46:57.590841Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
       },
       "weekly": {
-        "active_signals": [],
+        "active_signals": [
+          {
+            "type": "WEEKLY_BULLISH",
+            "signature": "PORTAL|1W|BULLISH|2026-07-27|2026-08-17",
+            "pivots": [
+              {
+                "timestamp": "2026-07-27",
+                "price": 0.009297,
+                "rsi": 43.90515362362547,
+                "confirmed": true
+              },
+              {
+                "timestamp": "2026-08-17",
+                "price": 0.009185,
+                "rsi": 48.06741854967064,
+                "confirmed": true
+              }
+            ]
+          }
+        ],
         "seen_signatures": [
           "PORTAL|1W|BULLISH|2026-07-27|2026-08-17"
         ]
@@ -2175,55 +2175,12 @@
     },
     "WAVES": {
       "coingecko_id": "waves",
-      "history_source": "Bybit",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:46:57.590841Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
-        "active_signals": [
-          {
-            "type": "DAILY_BULLISH",
-            "signature": "WAVES|1D|BULLISH|2026-11-15|2026-11-21",
-            "pivots": [
-              {
-                "timestamp": "2026-11-15",
-                "price": 0.153,
-                "rsi": 28.331697851055026,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-11-21",
-                "price": 0.1407,
-                "rsi": 32.46472175771801,
-                "confirmed": true
-              }
-            ]
-          },
-          {
-            "type": "DAILY_BULLISH_CONSECUTIVE",
-            "signature": "WAVES|1D|BULLISH_CONSECUTIVE|2026-11-10|2026-11-15|2026-11-21",
-            "pivots": [
-              {
-                "timestamp": "2026-11-10",
-                "price": 0.1613,
-                "rsi": 25.752273607422453,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-11-15",
-                "price": 0.153,
-                "rsi": 28.331697851055026,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-11-21",
-                "price": 0.1407,
-                "rsi": 32.46472175771801,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "WAVES|1D|BULLISH_CONSECUTIVE|2026-11-10|2026-11-15|2026-11-21",
           "WAVES|1D|BULLISH|2026-10-18|2026-10-30",
@@ -2239,14 +2196,14 @@
             "pivots": [
               {
                 "timestamp": "2026-06-01",
-                "price": 0.2443,
-                "rsi": 26.22549840297077,
+                "price": 0.2446,
+                "rsi": 26.465669367909214,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-08-17",
-                "price": 0.1811,
-                "rsi": 31.661008349126845,
+                "price": 0.18,
+                "rsi": 31.365723783493408,
                 "confirmed": true
               }
             ]
@@ -2315,10 +2272,10 @@
     },
     "TRUMP": {
       "coingecko_id": "official-trump",
-      "history_source": "Binance",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:46:57.590841Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
         "active_signals": [
           {
@@ -2327,14 +2284,14 @@
             "pivots": [
               {
                 "timestamp": "2026-11-14",
-                "price": 0.891,
-                "rsi": 20.714784594156853,
+                "price": 0.8919,
+                "rsi": 20.716299736801645,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-11-21",
-                "price": 0.8,
-                "rsi": 24.24482868177911,
+                "price": 0.8003,
+                "rsi": 24.101251269284802,
                 "confirmed": true
               }
             ]
@@ -2463,10 +2420,10 @@
     },
     "CVC": {
       "coingecko_id": "civic",
-      "history_source": "Binance",
+      "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:46:57.590841Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
         "active_signals": [
           {
@@ -2475,14 +2432,14 @@
             "pivots": [
               {
                 "timestamp": "2026-11-14",
-                "price": 0.01677,
-                "rsi": 26.90099548641787,
+                "price": 0.016784,
+                "rsi": 26.495451941638777,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-11-21",
-                "price": 0.01629,
-                "rsi": 32.89630485862689,
+                "price": 0.016371,
+                "rsi": 32.2715830443901,
                 "confirmed": true
               }
             ]
@@ -2494,26 +2451,7 @@
         ]
       },
       "weekly": {
-        "active_signals": [
-          {
-            "type": "WEEKLY_BULLISH",
-            "signature": "CVC|1W|BULLISH|2026-06-22|2026-08-17",
-            "pivots": [
-              {
-                "timestamp": "2026-06-22",
-                "price": 0.01902,
-                "rsi": 26.59386984812845,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-08-17",
-                "price": 0.01629,
-                "rsi": 34.774783057167056,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "CVC|1W|BULLISH|2026-06-22|2026-08-17"
         ]
@@ -2571,7 +2509,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:17:04.949962Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2779,26 +2717,26 @@
     },
     "TLM": {
       "coingecko_id": "alien-worlds",
-      "history_source": "Binance",
+      "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:46:57.590841Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
         "active_signals": [
           {
             "type": "DAILY_BULLISH",
-            "signature": "TLM|1D|BULLISH|2026-11-14|2026-11-21",
+            "signature": "TLM|1D|BULLISH|2026-11-14|2026-11-20",
             "pivots": [
               {
                 "timestamp": "2026-11-14",
-                "price": 0.000863,
-                "rsi": 29.11616711889647,
+                "price": 0.000867,
+                "rsi": 29.399089454823212,
                 "confirmed": true
               },
               {
-                "timestamp": "2026-11-21",
-                "price": 0.000848,
-                "rsi": 34.99578486892236,
+                "timestamp": "2026-11-20",
+                "price": 0.000849,
+                "rsi": 35.81627767788156,
                 "confirmed": true
               }
             ]
@@ -3089,26 +3027,26 @@
     },
     "RATS": {
       "coingecko_id": "rats",
-      "history_source": "Bybit",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:46:57.590841Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
         "active_signals": [
           {
             "type": "DAILY_BULLISH",
-            "signature": "RATS|1D|BULLISH|2026-11-15|2026-11-21",
+            "signature": "RATS|1D|BULLISH|2026-11-16|2026-11-21",
             "pivots": [
               {
-                "timestamp": "2026-11-15",
-                "price": 1.045e-05,
-                "rsi": 24.83339476785153,
+                "timestamp": "2026-11-16",
+                "price": 1e-05,
+                "rsi": 25.338358546401977,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-11-21",
-                "price": 9.87e-06,
-                "rsi": 29.69642283623341,
+                "price": 9.821e-06,
+                "rsi": 30.503930983924548,
                 "confirmed": true
               }
             ]
@@ -3632,31 +3570,12 @@
     },
     "TFUEL": {
       "coingecko_id": "theta-fuel",
-      "history_source": "Binance",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-28T23:46:57.590841Z",
+      "last_seen_at": "2026-11-29T00:02:04.609683Z",
       "daily": {
-        "active_signals": [
-          {
-            "type": "DAILY_BULLISH",
-            "signature": "TFUEL|1D|BULLISH|2026-11-15|2026-11-21",
-            "pivots": [
-              {
-                "timestamp": "2026-11-15",
-                "price": 0.00622,
-                "rsi": 24.444878239105492,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-11-21",
-                "price": 0.00602,
-                "rsi": 30.361717898552584,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "TFUEL|1D|BEARISH|2026-10-20|2026-10-25",
           "TFUEL|1D|BULLISH|2026-11-15|2026-11-21"
@@ -3670,14 +3589,14 @@
             "pivots": [
               {
                 "timestamp": "2026-06-29",
-                "price": 0.00718,
-                "rsi": 22.858659070000584,
+                "price": 0.00728,
+                "rsi": 22.816439651875854,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-08-17",
-                "price": 0.00647,
-                "rsi": 37.45332369573313,
+                "price": 0.007048,
+                "rsi": 36.942535466186065,
                 "confirmed": true
               }
             ]
