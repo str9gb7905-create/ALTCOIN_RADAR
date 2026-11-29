@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-29T18:17:14.084382Z",
+  "updated_at_utc": "2026-11-29T19:17:06.706784Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -71169,6 +71169,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_f8dda5e7defb78993657fc94c0360b5b": {
+      "notification_id": "ntf_f8dda5e7defb78993657fc94c0360b5b",
+      "run_id": "20261129T191636Z_46c11e22",
+      "created_at_utc": "2026-11-29T19:17:06.704884Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261129T191636Z_46c11e22\n資料來源：CoinGecko＋公開現貨交易所\n\nWEN｜再次觸發\n觸發：由近24H低點上漲\n價格：US$4.0732875e-06\n幅度級距：+10%\n區間異動：+14.62%\n基準價格：US$3.5537012e-06\n24H：+14.12%\n4H RSI：N/A\n日線 RSI：N/A\n週線 RSI：N/A\n成交量：0.92×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：None\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wen-4\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=MEXC%3AWENUSDT",
+      "batch_id": "ntf_f8dda5e7defb78993657fc94c0360b5b",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "e5e714eb3856c0ea63f7e11050aa1d5df51ee0d89b3cc2ef1779c6da3cb36351",
+      "alert_ranges": [
+        {
+          "symbol": "WEN",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
