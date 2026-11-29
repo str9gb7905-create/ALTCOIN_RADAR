@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261129T090131Z_e2453585",
-  "updated_at": "2026-11-29T09:01:58.163542Z",
+  "last_run_id": "20261129T091625Z_765d052f",
+  "updated_at": "2026-11-29T09:16:50.389521Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -63,7 +63,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-29T09:01:58.163542Z",
+      "last_seen_at": "2026-11-29T09:16:50.389521Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1210,7 +1210,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-29T09:01:58.163542Z",
+      "last_seen_at": "2026-11-29T09:16:50.389521Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1290,10 +1290,10 @@
     },
     "ACE": {
       "coingecko_id": "endurance",
-      "history_source": "Bitget",
+      "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-29T09:01:58.163542Z",
+      "last_seen_at": "2026-11-29T09:16:50.389521Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1594,7 +1594,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-29T09:01:58.163542Z",
+      "last_seen_at": "2026-11-29T09:16:50.389521Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -2404,7 +2404,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-29T09:01:58.163542Z",
+      "last_seen_at": "2026-11-29T09:16:50.389521Z",
       "daily": {
         "active_signals": [
           {
@@ -2701,7 +2701,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-29T09:01:58.163542Z",
+      "last_seen_at": "2026-11-29T09:16:50.389521Z",
       "daily": {
         "active_signals": [
           {
@@ -2811,7 +2811,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-29T09:01:58.163542Z",
+      "last_seen_at": "2026-11-29T09:16:50.389521Z",
       "daily": {
         "active_signals": [
           {
@@ -3571,10 +3571,10 @@
     },
     "TFUEL": {
       "coingecko_id": "theta-fuel",
-      "history_source": "KuCoin",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-29T09:01:58.163542Z",
+      "last_seen_at": "2026-11-29T09:16:50.389521Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3583,7 +3583,26 @@
         ]
       },
       "weekly": {
-        "active_signals": [],
+        "active_signals": [
+          {
+            "type": "WEEKLY_BULLISH",
+            "signature": "TFUEL|1W|BULLISH|2026-06-29|2026-08-17",
+            "pivots": [
+              {
+                "timestamp": "2026-06-29",
+                "price": 0.00728,
+                "rsi": 22.816439651875854,
+                "confirmed": true
+              },
+              {
+                "timestamp": "2026-08-17",
+                "price": 0.007048,
+                "rsi": 36.942535466186065,
+                "confirmed": true
+              }
+            ]
+          }
+        ],
         "seen_signatures": [
           "TFUEL|1W|BULLISH|2026-06-29|2026-08-17"
         ]
