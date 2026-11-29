@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-29T16:31:55.114254Z",
+  "updated_at_utc": "2026-11-29T17:01:56.488082Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -71034,6 +71034,32 @@
       "alert_ranges": [
         {
           "symbol": "BICO",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_5b4accc00305cd5bb4d4130ca5724229": {
+      "notification_id": "ntf_5b4accc00305cd5bb4d4130ca5724229",
+      "run_id": "20261129T170124Z_4349ce4b",
+      "created_at_utc": "2026-11-29T17:01:56.486630Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261129T170124Z_4349ce4b\n資料來源：CoinGecko＋公開現貨交易所\n\nRATS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.0992072e-05\n幅度級距：+10%\n區間異動：+10.05%\n基準價格：US$9.9885808e-06\n24H：+3.75%\n4H RSI：51.92\n日線 RSI：33.04\n週線 RSI：33.75\n成交量：1.27×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/rats\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARATSUSDT",
+      "batch_id": "ntf_5b4accc00305cd5bb4d4130ca5724229",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "25e3a8aa9ac11c95bef17b642f0f5a000a12e521311f83cbde0ea8b1d368a1cf",
+      "alert_ranges": [
+        {
+          "symbol": "RATS",
           "direction": "UP",
           "level": 10
         }
