@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261130T141615Z_345ecb47",
-  "updated_at": "2026-11-30T14:16:42.204871Z",
+  "last_run_id": "20261130T143143Z_ddfa9e3c",
+  "updated_at": "2026-11-30T14:32:07.505377Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -1293,7 +1293,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-30T14:16:42.204871Z",
+      "last_seen_at": "2026-11-30T14:32:07.505377Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1310,7 +1310,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-30T14:16:42.204871Z",
+      "last_seen_at": "2026-11-30T14:32:07.505377Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1591,16 +1591,35 @@
     },
     "PORTAL": {
       "coingecko_id": "portal-2",
-      "history_source": "Bitget",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-30T14:16:42.204871Z",
+      "last_seen_at": "2026-11-30T14:32:07.505377Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
       },
       "weekly": {
-        "active_signals": [],
+        "active_signals": [
+          {
+            "type": "WEEKLY_BULLISH",
+            "signature": "PORTAL|1W|BULLISH|2026-07-27|2026-08-17",
+            "pivots": [
+              {
+                "timestamp": "2026-07-27",
+                "price": 0.009297,
+                "rsi": 43.53255033216468,
+                "confirmed": true
+              },
+              {
+                "timestamp": "2026-08-17",
+                "price": 0.009185,
+                "rsi": 47.7731736500707,
+                "confirmed": true
+              }
+            ]
+          }
+        ],
         "seen_signatures": [
           "PORTAL|1W|BULLISH|2026-07-27|2026-08-17"
         ]
@@ -3051,7 +3070,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-30T14:16:42.204871Z",
+      "last_seen_at": "2026-11-30T14:32:07.505377Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3284,7 +3303,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-30T14:16:42.204871Z",
+      "last_seen_at": "2026-11-30T14:32:07.505377Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3754,7 +3773,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-30T14:16:42.204871Z",
+      "last_seen_at": "2026-11-30T14:32:07.505377Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
