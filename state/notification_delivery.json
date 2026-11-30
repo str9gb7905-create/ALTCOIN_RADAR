@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-30T10:32:17.475208Z",
+  "updated_at_utc": "2026-11-30T12:31:52.587433Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -71569,6 +71569,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_4a0ec3f1bb7e0a02bd0f5c0f2a0f1ee1": {
+      "notification_id": "ntf_4a0ec3f1bb7e0a02bd0f5c0f2a0f1ee1",
+      "run_id": "20261130T123126Z_e16e5394",
+      "created_at_utc": "2026-11-30T12:31:52.586333Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261130T123126Z_e16e5394\n資料來源：CoinGecko＋公開現貨交易所\n\nVANA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.61387411\n幅度級距：+10%\n區間異動：+15.95%\n基準價格：US$0.52944151\n24H：+15.98%\n4H RSI：59.67\n日線 RSI：28.35\n週線 RSI：28.15\n成交量：1.12×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vana\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AVANAUSDT",
+      "batch_id": "ntf_4a0ec3f1bb7e0a02bd0f5c0f2a0f1ee1",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "d90191c65a2ed8b34c84ada5148ef60365f4e01c87c87ec9a9df75b3eaa98638",
+      "alert_ranges": [
+        {
+          "symbol": "VANA",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
