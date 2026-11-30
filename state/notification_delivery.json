@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-30T13:46:43.600672Z",
+  "updated_at_utc": "2026-11-30T13:46:46.546302Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -71652,13 +71652,13 @@
       "notification_id": "ntf_93bc33c0f8ab9d8bce5490de1b8c515a",
       "run_id": "20261130T134611Z_a03744bb",
       "created_at_utc": "2026-11-30T13:46:43.599490Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-11-30T13:46:46.546273Z",
       "event_count": 6,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261130T134611Z_a03744bb\n資料來源：CoinGecko＋公開現貨交易所\n\nVANA｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.85990703\n幅度級距：+60%\n區間異動：+61.79%\n基準價格：US$0.53148751\n24H：+59.96%\n4H RSI：59.67\n日線 RSI：28.35\n週線 RSI：28.15\n成交量：28.93×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vana\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AVANAUSDT\n\nQTUM｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.67449847\n幅度級距：+10%\n區間異動：+13.27%\n基準價格：US$0.59550467\n24H：+10.76%\n4H RSI：51.66\n日線 RSI：35.97\n週線 RSI：34.75\n成交量：3.21×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/qtum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AQTUMUSDT\n\nACT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0088492909\n幅度級距：-10%\n區間異動：-10.32%\n基準價格：US$0.0098675009\n24H：-4.90%\n4H RSI：51.90\n日線 RSI：52.33\n週線 RSI：42.04\n成交量：2.24×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/act-i-the-ai-prophecy\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AACTUSDT",
       "batch_id": "ntf_93bc33c0f8ab9d8bce5490de1b8c515a",
