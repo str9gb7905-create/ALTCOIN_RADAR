@@ -1,7 +1,7 @@
 {
-  "run_id": "20261130T014626Z_51c405c6",
-  "started_at_utc": "2026-11-30T01:46:26.302147Z",
-  "completed_at_utc": "2026-11-30T01:47:11.347651Z",
+  "run_id": "20261130T020130Z_a5baee21",
+  "started_at_utc": "2026-11-30T02:01:30.797679Z",
+  "completed_at_utc": "2026-11-30T02:01:58.094025Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -16,7 +16,7 @@
   "divergence_attempted": 7,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 45.045501,
+  "elapsed_seconds": 27.296347,
   "API_requests_total": 86,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,19 +30,19 @@
     "MEXC": 8,
     "OKX": 14
   },
-  "elapsed_stage_a": 0.551338,
-  "elapsed_radar_state": 0.138341,
-  "elapsed_stage_b": 27.811826,
-  "elapsed_divergence": 16.542458,
-  "elapsed_total": 45.045501,
+  "elapsed_stage_a": 0.945184,
+  "elapsed_radar_state": 0.181638,
+  "elapsed_stage_b": 16.864536,
+  "elapsed_divergence": 9.30347,
+  "elapsed_total": 27.296347,
   "asset_enrichment_seconds": {
-    "ACE": 6.309163,
-    "AVA": 0.613181,
-    "BICO": 1.611607,
-    "DGB": 0.614846,
-    "JUV": 0.670567,
-    "PORTAL": 0.860568,
-    "XAI": 0.663526
+    "ACE": 4.075529,
+    "AVA": 0.579158,
+    "BICO": 1.304194,
+    "DGB": 0.552348,
+    "JUV": 0.648741,
+    "PORTAL": 0.6481,
+    "XAI": 0.655863
   },
   "stale_lock_recovered": false
 }
