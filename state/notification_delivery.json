@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-30T19:32:22.748247Z",
+  "updated_at_utc": "2026-11-30T20:16:56.706625Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -72015,6 +72015,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_d664a9d8b21ee5b90287de52c055aef6": {
+      "notification_id": "ntf_d664a9d8b21ee5b90287de52c055aef6",
+      "run_id": "20261130T201617Z_50a5a299",
+      "created_at_utc": "2026-11-30T20:16:56.705399Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261130T201617Z_50a5a299\n資料來源：CoinGecko＋公開現貨交易所\n\nACE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.081215904\n幅度級距：+10%\n區間異動：+10.94%\n基準價格：US$0.073203758\n24H：-1.39%\n4H RSI：44.45\n日線 RSI：24.15\n週線 RSI：30.41\n成交量：1.55×｜ELEVATED\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/endurance\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AACEUSDT",
+      "batch_id": "ntf_d664a9d8b21ee5b90287de52c055aef6",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "699f477a2106a68f0fdc5977f794f683b8102d6c4c5a0adbb7bc83209e57093c",
+      "alert_ranges": [
+        {
+          "symbol": "ACE",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
