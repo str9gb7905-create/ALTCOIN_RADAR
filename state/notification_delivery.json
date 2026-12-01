@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-01T06:47:21.689641Z",
+  "updated_at_utc": "2026-12-01T06:47:25.070304Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -72419,13 +72419,13 @@
       "notification_id": "ntf_87dc1cea34868751c2f95eaed68af359",
       "run_id": "20261201T064647Z_0910e4a0",
       "created_at_utc": "2026-12-01T06:47:21.688121Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-01T06:47:25.070281Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261201T064647Z_0910e4a0\n資料來源：CoinGecko＋公開現貨交易所\n\nTRA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.26898635\n幅度級距：+10%\n區間異動：+10.02%\n基準價格：US$0.24449924\n24H：+2.84%\n4H RSI：48.58\n日線 RSI：62.84\n週線 RSI：62.25\n成交量：3.28×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/trabzonspor-fan-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ATRAUSDT",
       "batch_id": "ntf_87dc1cea34868751c2f95eaed68af359",
