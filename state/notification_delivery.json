@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-01T15:32:13.173924Z",
+  "updated_at_utc": "2026-12-01T15:47:08.478043Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -72927,6 +72927,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_0e90a5a6b6735266b094e2016b8eaacd": {
+      "notification_id": "ntf_0e90a5a6b6735266b094e2016b8eaacd",
+      "run_id": "20261201T154627Z_2d4c2e84",
+      "created_at_utc": "2026-12-01T15:47:08.476455Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261201T154627Z_2d4c2e84\n資料來源：CoinGecko＋公開現貨交易所\n\nTRUMP｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.97804417\n幅度級距：+40%\n區間異動：+42.09%\n基準價格：US$0.68831942\n24H：+40.68%\n4H RSI：54.82\n日線 RSI：26.35\n週線 RSI：27.16\n成交量：4.37×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/official-trump\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ATRUMPUSD",
+      "batch_id": "ntf_0e90a5a6b6735266b094e2016b8eaacd",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "8de0010636b448bf8fc9b5450e36d27915774acd89f24b148eda158c8b4436fe",
+      "alert_ranges": [
+        {
+          "symbol": "TRUMP",
+          "direction": "UP",
+          "level": 40
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
