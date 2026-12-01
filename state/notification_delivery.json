@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-01T00:17:17.000695Z",
+  "updated_at_utc": "2026-12-01T00:17:21.139174Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -72072,13 +72072,13 @@
       "notification_id": "ntf_9d7d80a6829ba09b14cf7cca64d13468",
       "run_id": "20261201T001638Z_d50c34e5",
       "created_at_utc": "2026-12-01T00:17:16.998491Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-01T00:17:21.139151Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261201T001638Z_d50c34e5\n資料來源：CoinGecko＋公開現貨交易所\n\nACT｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0069044924\n幅度級距：-30%\n區間異動：-30.03%\n基準價格：US$0.0098675009\n24H：-27.50%\n4H RSI：28.32\n日線 RSI：36.44\n週線 RSI：44.72\n成交量：4.96×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/act-i-the-ai-prophecy\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AACTUSDT",
       "batch_id": "ntf_9d7d80a6829ba09b14cf7cca64d13468",
