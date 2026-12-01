@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-01T18:17:27.072840Z",
+  "updated_at_utc": "2026-12-01T19:17:21.683124Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -73121,6 +73121,32 @@
           "symbol": "VANA",
           "direction": "UP",
           "level": 30
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_79632e1539f3d254abbe88c453e1af29": {
+      "notification_id": "ntf_79632e1539f3d254abbe88c453e1af29",
+      "run_id": "20261201T191636Z_e649177d",
+      "created_at_utc": "2026-12-01T19:17:21.681241Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261201T191636Z_e649177d\n資料來源：CoinGecko＋公開現貨交易所\n\nQNT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$146.68306\n幅度級距：+10%\n區間異動：+10.04%\n基準價格：US$133.29884\n24H：+8.64%\n4H RSI：55.65\n日線 RSI：38.23\n週線 RSI：53.54\n成交量：0.79×｜WEAK\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/quant-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AQNTUSD",
+      "batch_id": "ntf_79632e1539f3d254abbe88c453e1af29",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "bd52f652301f1a347f773f06ac5a507a969e46cbdfd72d2dc8b28ad3127b3553",
+      "alert_ranges": [
+        {
+          "symbol": "QNT",
+          "direction": "UP",
+          "level": 10
         }
       ],
       "repeat_suppressed_count": 0
