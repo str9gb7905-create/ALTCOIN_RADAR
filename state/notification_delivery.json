@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-01T08:46:50.568570Z",
+  "updated_at_utc": "2026-12-01T09:17:20.991389Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -72541,6 +72541,37 @@
           "symbol": "ACE",
           "direction": "UP",
           "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_e071f7d1fe1c9e067053f958ccff9f80": {
+      "notification_id": "ntf_e071f7d1fe1c9e067053f958ccff9f80",
+      "run_id": "20261201T091643Z_57b3a6eb",
+      "created_at_utc": "2026-12-01T09:17:20.989365Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261201T091643Z_57b3a6eb\n資料來源：CoinGecko＋公開現貨交易所\n\nPYTH｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.048396497\n幅度級距：+10%\n區間異動：+10.74%\n基準價格：US$0.043701662\n24H：+7.65%\n4H RSI：55.97\n日線 RSI：34.77\n週線 RSI：44.62\n成交量：0.91×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pyth-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3APYTHUSD\n\nENA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.10735342\n幅度級距：+10%\n區間異動：+10.45%\n基準價格：US$0.097199728\n24H：+7.62%\n4H RSI：61.40\n日線 RSI：34.50\n週線 RSI：40.84\n成交量：0.90×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ethena\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AENAUSDT",
+      "batch_id": "ntf_e071f7d1fe1c9e067053f958ccff9f80",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "443e5cf46ae8a4257382d0adb96efebe877f2dcac6c53699f3f45f43737d6a07",
+      "alert_ranges": [
+        {
+          "symbol": "PYTH",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ENA",
+          "direction": "UP",
+          "level": 10
         }
       ],
       "repeat_suppressed_count": 1
