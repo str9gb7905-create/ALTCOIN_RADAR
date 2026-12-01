@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-01T15:32:07.272904Z",
+  "updated_at_utc": "2026-12-01T15:32:10.170485Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -72896,13 +72896,13 @@
       "notification_id": "ntf_d7f0d9c650ea5cc5cecaaf3f83f8a9bb",
       "run_id": "20261201T153123Z_a22cffa5",
       "created_at_utc": "2026-12-01T15:32:07.271368Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-01T15:32:10.170461Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261201T153123Z_a22cffa5\n資料來源：CoinGecko＋公開現貨交易所\n\nTRUMP｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.89835145\n幅度級距：+30%\n區間異動：+30.51%\n基準價格：US$0.68831942\n24H：+29.83%\n4H RSI：54.68\n日線 RSI：26.33\n週線 RSI：27.95\n成交量：4.04×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/official-trump\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ATRUMPUSDT\n\nAIOT｜方向改變\n觸發：由近24H低點上漲\n價格：US$0.081233933\n幅度級距：+10%\n區間異動：+11.24%\n基準價格：US$0.073028312\n24H：-8.94%\n4H RSI：32.79\n日線 RSI：47.29\n週線 RSI：47.93\n成交量：0.35×｜WEAK\n背離：DAILY_BULLISH, WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/okzoo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAIOTUSDT\n\nNEAR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$3.2074271\n幅度級距：+10%\n區間異動：+10.17%\n基準價格：US$2.9112668\n24H：+10.17%\n4H RSI：66.89\n日線 RSI：44.10\n週線 RSI：48.63\n成交量：1.13×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/near\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ANEARUSDT",
       "batch_id": "ntf_d7f0d9c650ea5cc5cecaaf3f83f8a9bb",
