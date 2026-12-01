@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-01T16:17:26.464145Z",
+  "updated_at_utc": "2026-12-01T16:17:30.422051Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -72984,13 +72984,13 @@
       "notification_id": "ntf_31b67a75972e9420de7c3877f3278981",
       "run_id": "20261201T161642Z_0ad448b4",
       "created_at_utc": "2026-12-01T16:17:26.462257Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-01T16:17:30.422025Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261201T161642Z_0ad448b4\n資料來源：CoinGecko＋公開現貨交易所\n\nVANA｜方向改變\n觸發：由近24H低點上漲\n價格：US$0.72587489\n幅度級距：+20%\n區間異動：+21.56%\n基準價格：US$0.5971161\n24H：-2.08%\n4H RSI：60.99\n日線 RSI：56.64\n週線 RSI：27.38\n成交量：71.10×｜STRONG\n背離：NONE\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vana\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AVANAUSDT",
       "batch_id": "ntf_31b67a75972e9420de7c3877f3278981",
