@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-01T09:47:39.952586Z",
+  "updated_at_utc": "2026-12-01T11:17:32.666838Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -72623,6 +72623,37 @@
         {
           "symbol": "AIOT",
           "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_8d21c931a86d93d4b8b539f7c57a4754": {
+      "notification_id": "ntf_8d21c931a86d93d4b8b539f7c57a4754",
+      "run_id": "20261201T111641Z_407e7c5b",
+      "created_at_utc": "2026-12-01T11:17:32.665155Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261201T111641Z_407e7c5b\n資料來源：CoinGecko＋公開現貨交易所\n\nQNT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$146.90834\n幅度級距：+10%\n區間異動：+10.21%\n基準價格：US$133.29884\n24H：+8.25%\n4H RSI：57.60\n日線 RSI：38.27\n週線 RSI：53.54\n成交量：0.82×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/quant-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AQNTUSD\n\nHYPE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$70.173834\n幅度級距：+10%\n區間異動：+10.04%\n基準價格：US$63.768526\n24H：+6.52%\n4H RSI：66.39\n日線 RSI：49.02\n週線 RSI：45.21\n成交量：1.32×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/hyperliquid\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AHYPEUSD",
+      "batch_id": "ntf_8d21c931a86d93d4b8b539f7c57a4754",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "22ff1b35f83acddbbafa9a225b5e8582163ea7de157444632513ebcedfa7b732",
+      "alert_ranges": [
+        {
+          "symbol": "QNT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "HYPE",
+          "direction": "UP",
           "level": 10
         }
       ],
