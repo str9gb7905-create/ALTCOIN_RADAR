@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261202T081637Z_f48f128a",
-  "updated_at": "2026-12-02T08:16:55.646370Z",
+  "last_run_id": "20261202T083122Z_070539bc",
+  "updated_at": "2026-12-02T08:31:46.839254Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -1172,7 +1172,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-02T08:16:55.646370Z",
+      "last_seen_at": "2026-12-02T08:31:46.839254Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -2199,7 +2199,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-02T08:16:55.646370Z",
+      "last_seen_at": "2026-12-02T08:31:46.839254Z",
       "daily": {
         "active_signals": [
           {
@@ -2209,13 +2209,13 @@
               {
                 "timestamp": "2026-11-14",
                 "price": 0.8916,
-                "rsi": 20.772550900610455,
+                "rsi": 20.82918646401008,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-11-21",
-                "price": 0.798,
-                "rsi": 23.986196048583977,
+                "price": 0.7957,
+                "rsi": 24.14447877184037,
                 "confirmed": true
               }
             ]
@@ -3227,7 +3227,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-02T08:16:55.646370Z",
+      "last_seen_at": "2026-12-02T08:31:46.839254Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
