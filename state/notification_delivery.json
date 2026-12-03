@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-03T11:18:25.137225Z",
+  "updated_at_utc": "2026-12-03T11:33:27.050979Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -75119,6 +75119,47 @@
         },
         {
           "symbol": "FLOKI",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_701f78c1a3ab5517fbb791ac5f418643": {
+      "notification_id": "ntf_701f78c1a3ab5517fbb791ac5f418643",
+      "run_id": "20261203T113137Z_2ed40028",
+      "created_at_utc": "2026-12-03T11:33:27.048783Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261203T113137Z_2ed40028\n資料來源：CoinGecko＋公開現貨交易所\n\nMEME｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.00048326412\n幅度級距：-40%\n區間異動：-42.05%\n基準價格：US$0.00083395781\n24H：-33.62%\n4H RSI：57.72\n日線 RSI：81.52\n週線 RSI：30.32\n成交量：341.03×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/memecoin-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AMEMEUSDT\n\nSTRK｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.032211029\n幅度級距：+30%\n區間異動：+30.96%\n基準價格：US$0.024596061\n24H：+21.47%\n4H RSI：44.63\n日線 RSI：28.40\n週線 RSI：41.40\n成交量：10.62×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASTRKUSD\n\nCRO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.034086072\n幅度級距：-10%\n區間異動：-10.48%\n基準價格：US$0.03807827\n24H：-9.88%\n4H RSI：28.18\n日線 RSI：24.58\n週線 RSI：28.70\n成交量：2.54×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/crypto-com-chain\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ACROUSD\n\nQTUM｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.61903768\n幅度級距：-10%\n區間異動：-10.06%\n基準價格：US$0.68831565\n24H：-7.14%\n4H RSI：40.68\n日線 RSI：52.68\n週線 RSI：34.75\n成交量：12.30×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/qtum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AQTUMUSDT",
+      "batch_id": "ntf_701f78c1a3ab5517fbb791ac5f418643",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "3a32e522e61a7e2bcb2c75d224da1090ac443fffd3c9d9fbd6ebcb70d15ecc21",
+      "alert_ranges": [
+        {
+          "symbol": "MEME",
+          "direction": "DOWN",
+          "level": 40
+        },
+        {
+          "symbol": "STRK",
+          "direction": "UP",
+          "level": 30
+        },
+        {
+          "symbol": "CRO",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "QTUM",
           "direction": "DOWN",
           "level": 10
         }
