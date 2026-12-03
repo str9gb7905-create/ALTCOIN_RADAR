@@ -1,7 +1,7 @@
 {
-  "run_id": "20261203T031616Z_4b6fca89",
-  "started_at_utc": "2026-12-03T03:16:16.855455Z",
-  "completed_at_utc": "2026-12-03T03:16:40.176547Z",
+  "run_id": "20261203T033136Z_56e32037",
+  "started_at_utc": "2026-12-03T03:31:36.450024Z",
+  "completed_at_utc": "2026-12-03T03:32:01.800003Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -11,16 +11,16 @@
   "radar_assets_baselined": 0,
   "technical_assets_baselined": 0,
   "divergence_assets_baselined": 0,
-  "notification_candidate_count": 0,
-  "stage_b_attempted": 3,
-  "divergence_attempted": 3,
+  "notification_candidate_count": 2,
+  "stage_b_attempted": 4,
+  "divergence_attempted": 4,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 23.321091,
-  "API_requests_total": 51,
+  "elapsed_seconds": 25.349979,
+  "API_requests_total": 56,
   "requests_by_exchange": {
     "Binance": 4,
-    "Bitget": 9,
+    "Bitget": 14,
     "Bybit": 4,
     "CoinGecko": 2,
     "Coinbase": 2,
@@ -30,15 +30,16 @@
     "MEXC": 4,
     "OKX": 4
   },
-  "elapsed_stage_a": 0.510633,
-  "elapsed_radar_state": 0.116498,
-  "elapsed_stage_b": 12.700639,
-  "elapsed_divergence": 9.989947,
-  "elapsed_total": 23.321091,
+  "elapsed_stage_a": 0.532162,
+  "elapsed_radar_state": 0.182215,
+  "elapsed_stage_b": 12.999872,
+  "elapsed_divergence": 11.634374,
+  "elapsed_total": 25.349979,
   "asset_enrichment_seconds": {
-    "MEME": 1.959928,
-    "RATS": 2.030603,
-    "VANA": 0.614786
+    "MEME": 2.158755,
+    "PORTAL": 0.732393,
+    "RATS": 2.400305,
+    "VANA": 0.611932
   },
   "stale_lock_recovered": false
 }
