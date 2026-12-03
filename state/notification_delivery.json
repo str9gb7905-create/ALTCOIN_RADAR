@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-03T08:01:58.217644Z",
+  "updated_at_utc": "2026-12-03T08:17:12.653610Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -74479,6 +74479,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_4b94f29e65b77894bc22e41d56687e32": {
+      "notification_id": "ntf_4b94f29e65b77894bc22e41d56687e32",
+      "run_id": "20261203T081638Z_5ff65a17",
+      "created_at_utc": "2026-12-03T08:17:12.651541Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261203T081638Z_5ff65a17\n資料來源：CoinGecko＋公開現貨交易所\n\nSTRK｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.029894804\n幅度級距：+20%\n區間異動：+21.54%\n基準價格：US$0.024596061\n24H：+9.65%\n4H RSI：44.63\n日線 RSI：28.40\n週線 RSI：41.40\n成交量：4.15×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASTRKUSD",
+      "batch_id": "ntf_4b94f29e65b77894bc22e41d56687e32",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "12917e2e607f6055dfbd64684510afff58b2cfdb8f3b4dc60e155269617610c4",
+      "alert_ranges": [
+        {
+          "symbol": "STRK",
+          "direction": "UP",
+          "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
