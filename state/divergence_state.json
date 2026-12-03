@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261203T211640Z_1c35ffa3",
-  "updated_at": "2026-12-03T21:17:18.441655Z",
+  "last_run_id": "20261203T213135Z_1d72e91a",
+  "updated_at": "2026-12-03T21:32:23.353264Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -102,10 +102,10 @@
     },
     "NEAR": {
       "coingecko_id": "near",
-      "history_source": "Gate",
+      "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -114,7 +114,26 @@
         ]
       },
       "weekly": {
-        "active_signals": [],
+        "active_signals": [
+          {
+            "type": "WEEKLY_BEARISH",
+            "signature": "NEAR|1W|BEARISH|2026-05-28|2026-10-08",
+            "pivots": [
+              {
+                "timestamp": "2026-05-28",
+                "price": 3.079,
+                "rsi": 87.83378050338573,
+                "confirmed": true
+              },
+              {
+                "timestamp": "2026-10-08",
+                "price": 5.9939,
+                "rsi": 76.39292461926927,
+                "confirmed": true
+              }
+            ]
+          }
+        ],
         "seen_signatures": [
           "NEAR|1W|BEARISH|2026-05-28|2026-10-08"
         ]
@@ -158,7 +177,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T14:02:38.438927Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [
           {
@@ -284,7 +303,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T16:17:32.138151Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -354,7 +373,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -390,7 +409,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T16:47:18.979186Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -405,7 +424,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T16:02:13.819770Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -420,7 +439,7 @@
       "history_source": "Kraken",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -514,10 +533,10 @@
     },
     "S": {
       "coingecko_id": "sonic-3",
-      "history_source": "Gate",
+      "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T12:19:20.995574Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -573,7 +592,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -587,10 +606,10 @@
     },
     "SUI": {
       "coingecko_id": "sui",
-      "history_source": "KuCoin",
+      "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T13:03:41.577703Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -762,7 +781,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -825,7 +844,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T16:47:18.979186Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -840,7 +859,7 @@
       "history_source": "Kraken",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T16:47:18.979186Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -929,7 +948,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T12:19:20.995574Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1089,7 +1108,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1155,7 +1174,7 @@
       "history_source": "Kraken",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1388,7 +1407,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-11-22T00:32:04.285468Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1525,7 +1544,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1929,7 +1948,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -2206,7 +2225,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T17:17:17.601769Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -2298,7 +2317,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [
           {
@@ -2570,7 +2589,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T17:32:08.751370Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [
           {
@@ -2699,7 +2718,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [
           {
@@ -2978,7 +2997,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3146,7 +3165,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3212,7 +3231,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T21:17:18.441655Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3931,10 +3950,10 @@
     },
     "SOL": {
       "coingecko_id": "solana",
-      "history_source": "Gate",
+      "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T14:02:38.438927Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -3982,10 +4001,10 @@
     },
     "ETH": {
       "coingecko_id": "ethereum",
-      "history_source": "Gate",
+      "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-03T13:03:41.577703Z",
+      "last_seen_at": "2026-12-03T21:32:23.353264Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
