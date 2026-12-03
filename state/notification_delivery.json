@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-03T09:47:49.321876Z",
+  "updated_at_utc": "2026-12-03T09:47:53.239331Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -74751,13 +74751,13 @@
       "notification_id": "ntf_d1743e151fcfb243adf66329a8722c7d_p0002",
       "run_id": "20261203T094619Z_d1c6f2ac",
       "created_at_utc": "2026-12-03T09:47:42.507412Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-03T09:47:53.239303Z",
       "event_count": 4,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261203T094619Z_d1c6f2ac\n資料來源：CoinGecko＋公開現貨交易所\n\nFLOW｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.01273452\n幅度級距：-10%\n區間異動：-10.18%\n基準價格：US$0.01417732\n24H：-8.76%\n4H RSI：34.31\n日線 RSI：26.24\n週線 RSI：31.29\n成交量：1.01×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/flow\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AFLOWUSD\n\nADX｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.03677982\n幅度級距：-10%\n區間異動：-10.14%\n基準價格：US$0.040929323\n24H：-8.56%\n4H RSI：29.44\n日線 RSI：35.15\n週線 RSI：30.42\n成交量：3.06×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/adex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AADXUSDT\n\nSOL｜再次觸發\n觸發：由近24H高點下跌\n價格：US$65.427223\n幅度級距：-10%\n區間異動：-10.01%\n基準價格：US$72.703628\n24H：-9.32%\n4H RSI：30.85\n日線 RSI：34.69\n週線 RSI：37.25\n成交量：1.25×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/solana\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASOLUSDT\n分批通知：第 2／2 則",
       "batch_id": "ntf_d1743e151fcfb243adf66329a8722c7d",
