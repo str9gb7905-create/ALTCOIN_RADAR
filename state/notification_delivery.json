@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-03T22:47:50.377577Z",
+  "updated_at_utc": "2026-12-03T22:47:53.802510Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -76749,13 +76749,13 @@
       "notification_id": "ntf_d1fef2a447630cf0b6a5b12283d65af6",
       "run_id": "20261203T224638Z_1a8f3750",
       "created_at_utc": "2026-12-03T22:47:50.375334Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-03T22:47:53.802488Z",
       "event_count": 7,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261203T224638Z_1a8f3750\n資料來源：CoinGecko＋公開現貨交易所\n\nCPOOL｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.017605217\n幅度級距：-10%\n區間異動：-13.71%\n基準價格：US$0.020402301\n24H：-10.93%\n4H RSI：33.93\n日線 RSI：31.87\n週線 RSI：37.96\n成交量：3.32×｜STRONG\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/clearpool\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACPOOLUSD\n\nFIL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.50659399\n幅度級距：+10%\n區間異動：+10.23%\n基準價格：US$0.45957391\n24H：-2.81%\n4H RSI：37.68\n日線 RSI：28.14\n週線 RSI：35.97\n成交量：2.71×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/filecoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AFILUSDT\n\nCC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.074580874\n幅度級距：+10%\n區間異動：+10.21%\n基準價格：US$0.067671445\n24H：-1.73%\n4H RSI：39.52\n日線 RSI：38.76\n週線 RSI：34.82\n成交量：1.79×｜ELEVATED\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/canton-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ACCUSDT\n\nWLD｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.23971324\n幅度級距：+10%\n區間異動：+10.11%\n基準價格：US$0.2177056\n24H：-0.71%\n4H RSI：39.35\n日線 RSI：32.76\n週線 RSI：37.53\n成交量：1.63×｜ELEVATED\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/worldcoin-wld\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWLDUSDT",
       "batch_id": "ntf_d1fef2a447630cf0b6a5b12283d65af6",
