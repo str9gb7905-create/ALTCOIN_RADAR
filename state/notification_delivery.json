@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-03T15:32:43.839180Z",
+  "updated_at_utc": "2026-12-03T15:47:34.764540Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -76018,6 +76018,52 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_dbd48a7d6ac93071e16460ce18b8b6b9": {
+      "notification_id": "ntf_dbd48a7d6ac93071e16460ce18b8b6b9",
+      "run_id": "20261203T154619Z_23a3f61b",
+      "created_at_utc": "2026-12-03T15:47:34.763253Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 7,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261203T154619Z_23a3f61b\n資料來源：CoinGecko＋公開現貨交易所\n\nARB｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.12073534\n幅度級距：+10%\n區間異動：+10.68%\n基準價格：US$0.10908663\n24H：+3.38%\n4H RSI：44.07\n日線 RSI：37.44\n週線 RSI：43.22\n成交量：2.07×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arbitrum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AARBUSDT\n\nFET｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.1232153\n幅度級距：+10%\n區間異動：+10.45%\n基準價格：US$0.11155754\n24H：+3.09%\n4H RSI：36.84\n日線 RSI：39.03\n週線 RSI：40.29\n成交量：3.09×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/fetch-ai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AFETUSD\n\nNEIRO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$4.9645169e-05\n幅度級距：+10%\n區間異動：+10.29%\n基準價格：US$4.5014808e-05\n24H：+1.38%\n4H RSI：44.44\n日線 RSI：43.45\n週線 RSI：36.28\n成交量：2.01×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/neiro-3\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ANEIROUSDT\n\nPEPE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$3.4114336e-06\n幅度級距：+10%\n區間異動：+10.03%\n基準價格：US$3.1004085e-06\n24H：-1.02%\n4H RSI：33.53\n日線 RSI：35.55\n週線 RSI：43.53\n成交量：8.51×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pepe\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3APEPEUSDT\n\nBEL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.084773571\n幅度級距：+10%\n區間異動：+10.00%\n基準價格：US$0.077065289\n24H：+4.57%\n4H RSI：34.36\n日線 RSI：36.34\n週線 RSI：37.31\n成交量：0.99×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bella-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ABELUSDT",
+      "batch_id": "ntf_dbd48a7d6ac93071e16460ce18b8b6b9",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "093a9b2e83a1df8546dfdeea7bc562a616107f410696091cd8f808d9cfe09636",
+      "alert_ranges": [
+        {
+          "symbol": "ARB",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "FET",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "NEIRO",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "PEPE",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "BEL",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
