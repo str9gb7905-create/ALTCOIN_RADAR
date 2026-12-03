@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-03T12:33:40.015015Z",
+  "updated_at_utc": "2026-12-03T12:48:37.806572Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -75623,6 +75623,47 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_56042acf2f3127ed4d0c3705bbbe4731": {
+      "notification_id": "ntf_56042acf2f3127ed4d0c3705bbbe4731",
+      "run_id": "20261203T124640Z_112afb3c",
+      "created_at_utc": "2026-12-03T12:48:37.804260Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261203T124640Z_112afb3c\n資料來源：CoinGecko＋公開現貨交易所\n\nALGO｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.10506396\n幅度級距：+30%\n區間異動：+34.04%\n基準價格：US$0.078381453\n24H：+30.41%\n4H RSI：86.72\n日線 RSI：42.73\n週線 RSI：39.79\n成交量：17.96×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/algorand\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AALGOUSD\n\nQTUM｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.61834588\n幅度級距：-10%\n區間異動：-10.17%\n基準價格：US$0.68831565\n24H：-9.09%\n4H RSI：39.88\n日線 RSI：52.68\n週線 RSI：34.75\n成交量：12.79×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/qtum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AQTUMUSDT\n\nACT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0063861033\n幅度級距：-10%\n區間異動：-10.16%\n基準價格：US$0.0071085152\n24H：-4.48%\n4H RSI：30.80\n日線 RSI：37.24\n週線 RSI：44.72\n成交量：2.12×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/act-i-the-ai-prophecy\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AACTUSDT\n\nAXS｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.58052768\n幅度級距：-10%\n區間異動：-10.09%\n基準價格：US$0.64570566\n24H：-9.77%\n4H RSI：29.12\n日線 RSI：35.79\n週線 RSI：31.85\n成交量：1.80×｜ELEVATED\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/axie-infinity\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAXSUSD",
+      "batch_id": "ntf_56042acf2f3127ed4d0c3705bbbe4731",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "727947a90fa8c8c0f1d42d003e9135bdf47eeba163755d73e0c48ed7c8fc3f8d",
+      "alert_ranges": [
+        {
+          "symbol": "ALGO",
+          "direction": "UP",
+          "level": 30
+        },
+        {
+          "symbol": "QTUM",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ACT",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "AXS",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
