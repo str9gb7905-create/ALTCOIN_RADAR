@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-03T18:02:20.594209Z",
+  "updated_at_utc": "2026-12-03T18:17:22.894995Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -76225,6 +76225,52 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_89a1b79a07b55cbb8e954d143f7ef3c5": {
+      "notification_id": "ntf_89a1b79a07b55cbb8e954d143f7ef3c5",
+      "run_id": "20261203T181641Z_4bdbfe15",
+      "created_at_utc": "2026-12-03T18:17:22.892763Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 7,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261203T181641Z_4bdbfe15\n資料來源：CoinGecko＋公開現貨交易所\n\nSTRK｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.042382322\n幅度級距：+70%\n區間異動：+72.31%\n基準價格：US$0.024596061\n24H：+64.17%\n4H RSI：78.37\n日線 RSI：28.40\n週線 RSI：41.40\n成交量：38.04×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASTRKUSD\n\nVANA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.64205138\n幅度級距：-10%\n區間異動：-10.98%\n基準價格：US$0.72122161\n24H：-6.74%\n4H RSI：50.30\n日線 RSI：50.25\n週線 RSI：32.80\n成交量：172.06×｜STRONG\n背離：WEEKLY_BEARISH\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vana\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AVANAUSDT\n\nPENGU｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0040091233\n幅度級距：-10%\n區間異動：-10.63%\n基準價格：US$0.0044861284\n24H：-9.84%\n4H RSI：44.09\n日線 RSI：32.37\n週線 RSI：37.36\n成交量：1.99×｜ELEVATED / CONTRACTION_THEN_EXPANSION\n背離：WEEKLY_BEARISH\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pudgy-penguins\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3APENGUUSD\n\nXRP｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.84562816\n幅度級距：-10%\n區間異動：-10.15%\n基準價格：US$0.94114229\n24H：-9.55%\n4H RSI：34.35\n日線 RSI：32.95\n週線 RSI：34.48\n成交量：2.15×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ripple\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AXRPUSD\n\nCAT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$1.2743698e-06\n幅度級距：-10%\n區間異動：-10.01%\n基準價格：US$1.4161748e-06\n24H：-9.73%\n4H RSI：44.91\n日線 RSI：42.42\n週線 RSI：37.13\n成交量：2.93×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/simon-s-cat\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACATUSDT",
+      "batch_id": "ntf_89a1b79a07b55cbb8e954d143f7ef3c5",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "cc2e32e50aa182b7e3ef6a485d6203ce20e3bc46859d0101c97dcc55d735e092",
+      "alert_ranges": [
+        {
+          "symbol": "STRK",
+          "direction": "UP",
+          "level": 70
+        },
+        {
+          "symbol": "VANA",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "PENGU",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "XRP",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "CAT",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
