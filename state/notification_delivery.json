@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-03T19:17:36.147275Z",
+  "updated_at_utc": "2026-12-03T19:32:46.224499Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -76404,6 +76404,37 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_b533ea4a8192ae19f3acb33f4823412d": {
+      "notification_id": "ntf_b533ea4a8192ae19f3acb33f4823412d",
+      "run_id": "20261203T193133Z_de21bf3f",
+      "created_at_utc": "2026-12-03T19:32:46.222735Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261203T193133Z_de21bf3f\n資料來源：CoinGecko＋公開現貨交易所\n\nPOL｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.066992611\n幅度級距：-10%\n區間異動：-10.83%\n基準價格：US$0.075125653\n24H：-10.39%\n4H RSI：36.63\n日線 RSI：34.45\n週線 RSI：39.87\n成交量：3.85×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/polygon-ecosystem-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3APOLUSD\n\nEDU｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.038279616\n幅度級距：-10%\n區間異動：-10.26%\n基準價格：US$0.042656278\n24H：-8.75%\n4H RSI：34.19\n日線 RSI：33.52\n週線 RSI：41.10\n成交量：1.13×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/edu-coin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AEDUUSDT",
+      "batch_id": "ntf_b533ea4a8192ae19f3acb33f4823412d",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "3688fe158842bf40b97c9aaee7b6f41349e5befc5f62b1aae4cb4673f16868fc",
+      "alert_ranges": [
+        {
+          "symbol": "POL",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "EDU",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 3
     }
   }
 }
