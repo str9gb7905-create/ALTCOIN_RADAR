@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-04T18:48:13.209616Z",
+  "updated_at_utc": "2026-12-04T19:03:27.162108Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -78185,6 +78185,77 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_00c8446805c68564c167fe61e3a12764": {
+      "notification_id": "ntf_00c8446805c68564c167fe61e3a12764",
+      "run_id": "20261204T190137Z_a5bd3781",
+      "created_at_utc": "2026-12-04T19:03:27.159418Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 13,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261204T190137Z_a5bd3781\n資料來源：CoinGecko＋公開現貨交易所\n\nSTRK｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.031950419\n幅度級距：-20%\n區間異動：-20.20%\n基準價格：US$0.040040596\n24H：-16.61%\n4H RSI：58.26\n日線 RSI：50.64\n週線 RSI：44.78\n成交量：20.51×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASTRKUSDT\n\nTIA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.27842119\n幅度級距：-10%\n區間異動：-11.65%\n基準價格：US$0.31512001\n24H：-8.66%\n4H RSI：34.23\n日線 RSI：32.18\n週線 RSI：40.85\n成交量：1.96×｜ELEVATED\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/celestia\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ATIAUSDT\n\nCAT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$1.1789859e-06\n幅度級距：-10%\n區間異動：-11.10%\n基準價格：US$1.3262289e-06\n24H：-7.17%\n4H RSI：38.93\n日線 RSI：36.93\n週線 RSI：37.13\n成交量：1.33×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/simon-s-cat\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACATUSDT\n\nFIL｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.45281751\n幅度級距：-10%\n區間異動：-10.88%\n基準價格：US$0.5081173\n24H：-6.16%\n4H RSI：38.02\n日線 RSI：26.55\n週線 RSI：35.97\n成交量：1.87×｜ELEVATED / CONTRACTION_THEN_EXPANSION\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/filecoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AFILUSDT\n\nICP｜再次觸發\n觸發：由近24H高點下跌\n價格：US$1.6924787\n幅度級距：-10%\n區間異動：-10.86%\n基準價格：US$1.8987419\n24H：-8.83%\n4H RSI：32.63\n日線 RSI：34.60\n週線 RSI：38.82\n成交量：1.46×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/internet-computer\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AICPUSD\n\nAUDIO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0087932406\n幅度級距：-10%\n區間異動：-10.65%\n基準價格：US$0.0098411709\n24H：-8.22%\n4H RSI：31.84\n日線 RSI：27.88\n週線 RSI：31.09\n成交量：2.09×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/audius\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAUDIOUSD\n\nWAVES｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.13231771\n幅度級距：-10%\n區間異動：-10.34%\n基準價格：US$0.14757061\n24H：-7.76%\n4H RSI：31.41\n日線 RSI：33.47\n週線 RSI：29.52\n成交量：0.60×｜WEAK\n背離：WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/waves\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWAVESUSDT\n\nPHA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.025440869\n幅度級距：-10%\n區間異動：-10.25%\n基準價格：US$0.028345676\n24H：-7.79%\n4H RSI：38.34\n日線 RSI：36.30\n週線 RSI：44.22\n成交量：1.88×｜ELEVATED / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pha\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3APHAUSD\n\nPYTH｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.042428817\n幅度級距：-10%\n區間異動：-10.24%\n基準價格：US$0.047266734\n24H：-5.32%\n4H RSI：39.57\n日線 RSI：36.54\n週線 RSI：43.64\n成交量：1.76×｜ELEVATED\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pyth-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3APYTHUSD\n\nPENGU｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0037527516\n幅度級距：-10%\n區間異動：-10.20%\n基準價格：US$0.0041789642\n24H：-6.68%\n4H RSI：33.41\n日線 RSI：27.79\n週線 RSI：37.36\n成交量：2.20×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：WEEKLY_BEARISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pudgy-penguins\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3APENGUUSD",
+      "batch_id": "ntf_00c8446805c68564c167fe61e3a12764",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "3d69ae6dcb8feace4b78d298e43d0c23338995ba48d445843feb901c816d6cde",
+      "alert_ranges": [
+        {
+          "symbol": "STRK",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "TIA",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "CAT",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "FIL",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ICP",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "AUDIO",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "WAVES",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "PHA",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "PYTH",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "PENGU",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 3
     }
   }
 }
