@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-04T16:32:45.871861Z",
+  "updated_at_utc": "2026-12-04T16:47:56.404981Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -77862,6 +77862,47 @@
       "alert_ranges": [
         {
           "symbol": "ARC",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_42cd191e5248979a580e107389d1f85c": {
+      "notification_id": "ntf_42cd191e5248979a580e107389d1f85c",
+      "run_id": "20261204T164638Z_d41ebbd5",
+      "created_at_utc": "2026-12-04T16:47:56.402638Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261204T164638Z_d41ebbd5\n資料來源：CoinGecko＋公開現貨交易所\n\nCVC｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.01335448\n幅度級距：-10%\n區間異動：-10.44%\n基準價格：US$0.014911753\n24H：-9.77%\n4H RSI：31.39\n日線 RSI：27.66\n週線 RSI：31.45\n成交量：2.31×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/civic\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACVCUSDT\n\nREZ｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0024981748\n幅度級距：-10%\n區間異動：-10.40%\n基準價格：US$0.0027880207\n24H：-9.89%\n4H RSI：40.77\n日線 RSI：46.32\n週線 RSI：46.32\n成交量：0.89×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/renzo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AREZUSD\n\nRATS｜再次觸發\n觸發：由近24H高點下跌\n價格：US$1.0067453e-05\n幅度級距：-10%\n區間異動：-10.24%\n基準價格：US$1.1215907e-05\n24H：-9.65%\n4H RSI：43.45\n日線 RSI：39.94\n週線 RSI：33.32\n成交量：1.60×｜ELEVATED\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/rats\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARATSUSDT\n\nETHFI｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.41299586\n幅度級距：-10%\n區間異動：-10.24%\n基準價格：US$0.46009856\n24H：-9.44%\n4H RSI：39.47\n日線 RSI：39.31\n週線 RSI：38.87\n成交量：1.30×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ether-fi\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AETHFIUSDT",
+      "batch_id": "ntf_42cd191e5248979a580e107389d1f85c",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "34a52d2eb934766f5a96f127f56b316ab989c0eda37edc3dcb193eb3d67d8e06",
+      "alert_ranges": [
+        {
+          "symbol": "CVC",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "REZ",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "RATS",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ETHFI",
           "direction": "DOWN",
           "level": 10
         }
