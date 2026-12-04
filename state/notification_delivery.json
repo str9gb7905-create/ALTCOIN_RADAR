@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-04T14:02:30.129403Z",
+  "updated_at_utc": "2026-12-04T14:32:24.504686Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -77596,6 +77596,37 @@
           "symbol": "MEME",
           "direction": "DOWN",
           "level": 20
+        },
+        {
+          "symbol": "DOT",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_b6b2c5bd6d2b2ae5c8b458f7ad9acf08": {
+      "notification_id": "ntf_b6b2c5bd6d2b2ae5c8b458f7ad9acf08",
+      "run_id": "20261204T143144Z_4f458517",
+      "created_at_utc": "2026-12-04T14:32:24.502954Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261204T143144Z_4f458517\n資料來源：CoinGecko＋公開現貨交易所\n\nCKB｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00096045913\n幅度級距：+10%\n區間異動：+10.40%\n基準價格：US$0.00087000504\n24H：-4.75%\n4H RSI：56.93\n日線 RSI：51.58\n週線 RSI：35.15\n成交量：49.50×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/nervos-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACKBUSDT\n\nDOT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.59765977\n幅度級距：-10%\n區間異動：-10.28%\n基準價格：US$0.66611722\n24H：-4.88%\n4H RSI：36.19\n日線 RSI：30.99\n週線 RSI：33.19\n成交量：3.95×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/polkadot\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ADOTUSDT",
+      "batch_id": "ntf_b6b2c5bd6d2b2ae5c8b458f7ad9acf08",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "6ddef1a3576fa123ceed4942edd59f4a2c9123a9497a2aa7079333767eb0aa75",
+      "alert_ranges": [
+        {
+          "symbol": "CKB",
+          "direction": "UP",
+          "level": 10
         },
         {
           "symbol": "DOT",
