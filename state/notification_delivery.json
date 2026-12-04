@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-04T03:02:34.700155Z",
+  "updated_at_utc": "2026-12-04T03:02:37.876442Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -77008,13 +77008,13 @@
       "notification_id": "ntf_5430ba291e7dded88d06aa6f84803bac",
       "run_id": "20261204T030137Z_084bdb02",
       "created_at_utc": "2026-12-04T03:02:34.698478Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-04T03:02:37.876413Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261204T030137Z_084bdb02\n資料來源：CoinGecko＋公開現貨交易所\n\nETHFI｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.4204241\n幅度級距：-10%\n區間異動：-10.80%\n基準價格：US$0.47133371\n24H：-10.18%\n4H RSI：47.29\n日線 RSI：39.40\n週線 RSI：44.10\n成交量：1.90×｜ELEVATED\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ether-fi\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AETHFIUSD",
       "batch_id": "ntf_5430ba291e7dded88d06aa6f84803bac",
