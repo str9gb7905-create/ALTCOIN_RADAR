@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-04T15:17:37.510653Z",
+  "updated_at_utc": "2026-12-04T15:32:46.503063Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -77682,6 +77682,47 @@
       "alert_ranges": [
         {
           "symbol": "OSMO",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_b44488422858d9356dc77334a8268dc0": {
+      "notification_id": "ntf_b44488422858d9356dc77334a8268dc0",
+      "run_id": "20261204T153145Z_32adf1b3",
+      "created_at_utc": "2026-12-04T15:32:46.500873Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 8,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261204T153145Z_32adf1b3\n資料來源：CoinGecko＋公開現貨交易所\n\nLRC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0065464658\n幅度級距：+10%\n區間異動：+10.83%\n基準價格：US$0.0059070058\n24H：+8.64%\n4H RSI：44.37\n日線 RSI：40.41\n週線 RSI：23.61\n成交量：2.54×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/loopring\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ALRCUSDT\n\nUNI｜再次觸發\n觸發：由近24H高點下跌\n價格：US$4.1528395\n幅度級距：-10%\n區間異動：-10.80%\n基準價格：US$4.6554469\n24H：-10.03%\n4H RSI：36.45\n日線 RSI：34.68\n週線 RSI：44.04\n成交量：3.49×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/uniswap\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AUNIUSDT\n\nPENGU｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0037997706\n幅度級距：-10%\n區間異動：-10.48%\n基準價格：US$0.0042448338\n24H：-9.99%\n4H RSI：34.62\n日線 RSI：27.79\n週線 RSI：37.36\n成交量：2.12×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：WEEKLY_BEARISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pudgy-penguins\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3APENGUUSD\n\nARC｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.023492359\n幅度級距：-10%\n區間異動：-10.13%\n基準價格：US$0.026139548\n24H：-8.72%\n4H RSI：37.16\n日線 RSI：35.89\n週線 RSI：35.46\n成交量：2.01×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ai-rig-complex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AARCUSDT",
+      "batch_id": "ntf_b44488422858d9356dc77334a8268dc0",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "d5aec2cf7c120b4921f0d5c07fb062c37a77959999e2ef5661d9c7b98aabddc7",
+      "alert_ranges": [
+        {
+          "symbol": "LRC",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "UNI",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "PENGU",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ARC",
           "direction": "DOWN",
           "level": 10
         }
