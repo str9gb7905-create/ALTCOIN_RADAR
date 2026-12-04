@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-04T20:04:04.565380Z",
+  "updated_at_utc": "2026-12-04T20:19:19.844130Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -78414,6 +78414,72 @@
         }
       ],
       "repeat_suppressed_count": 4
+    },
+    "ntf_cb7e3867b54dc98f927eb5d44de156ae": {
+      "notification_id": "ntf_cb7e3867b54dc98f927eb5d44de156ae",
+      "run_id": "20261204T201638Z_59744c58",
+      "created_at_utc": "2026-12-04T20:19:19.841312Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 11,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261204T201638Z_59744c58\n資料來源：CoinGecko＋公開現貨交易所\n\nSATS｜再次觸發\n觸發：由近24H高點下跌\n價格：US$6.487716e-09\n幅度級距：-10%\n區間異動：-10.99%\n基準價格：US$7.2883424e-09\n24H：-8.31%\n4H RSI：33.89\n日線 RSI：40.03\n週線 RSI：33.62\n成交量：1.84×｜ELEVATED\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/sats-ordinals\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASATSUSDT\n\nWAVES｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.13157671\n幅度級距：-10%\n區間異動：-10.84%\n基準價格：US$0.14757061\n24H：-8.74%\n4H RSI：26.31\n日線 RSI：33.47\n週線 RSI：29.52\n成交量：0.62×｜WEAK\n背離：WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/waves\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWAVESUSDT\n\nIOTA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.02829785\n幅度級距：-10%\n區間異動：-10.78%\n基準價格：US$0.03171871\n24H：-9.77%\n4H RSI：36.64\n日線 RSI：37.06\n週線 RSI：33.58\n成交量：2.33×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/iota\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AIOTAUSDT\n\nWLD｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.21469785\n幅度級距：-10%\n區間異動：-10.44%\n基準價格：US$0.23971324\n24H：-7.65%\n4H RSI：34.29\n日線 RSI：31.61\n週線 RSI：37.53\n成交量：1.05×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/worldcoin-wld\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWLDUSDT\n\nDYM｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0093902832\n幅度級距：-10%\n區間異動：-10.32%\n基準價格：US$0.010471081\n24H：-7.93%\n4H RSI：31.72\n日線 RSI：30.02\n週線 RSI：29.30\n成交量：0.97×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/dymension\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ADYMUSDT\n\nSYN｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.088326617\n幅度級距：-10%\n區間異動：-10.26%\n基準價格：US$0.098419608\n24H：-8.64%\n4H RSI：25.37\n日線 RSI：30.41\n週線 RSI：44.82\n成交量：2.31×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/synapse-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ASYNUSD\n\nALT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0038591874\n幅度級距：-10%\n區間異動：-10.15%\n基準價格：US$0.0042950208\n24H：-7.86%\n4H RSI：32.02\n日線 RSI：34.67\n週線 RSI：33.90\n成交量：1.75×｜ELEVATED\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/altlayer\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AALTUSDT\n\nALICE｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.088217394\n幅度級距：-10%\n區間異動：-10.11%\n基準價格：US$0.098142896\n24H：-7.98%\n4H RSI：31.14\n日線 RSI：37.68\n週線 RSI：38.56\n成交量：1.00×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/my-neighbor-alice\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AALICEUSDT\n\nBIO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.01287158\n幅度級距：-10%\n區間異動：-10.01%\n基準價格：US$0.014302666\n24H：-7.84%\n4H RSI：33.11\n日線 RSI：31.11\n週線 RSI：35.10\n成交量：1.67×｜ELEVATED\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bio-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABIOUSD",
+      "batch_id": "ntf_cb7e3867b54dc98f927eb5d44de156ae",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "265f3a1e09773725f93583d91d6c6b07d1e9adc97507148b2dd58fbe22080463",
+      "alert_ranges": [
+        {
+          "symbol": "SATS",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "WAVES",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "IOTA",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "WLD",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "DYM",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "SYN",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ALT",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ALICE",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "BIO",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
