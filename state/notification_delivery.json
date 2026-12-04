@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-04T22:20:14.821327Z",
+  "updated_at_utc": "2026-12-04T22:20:17.569726Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -79031,13 +79031,13 @@
       "notification_id": "ntf_388b94824461f11feccd4557d4331691",
       "run_id": "20261204T221632Z_7484d850",
       "created_at_utc": "2026-12-04T22:20:14.819824Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-04T22:20:17.569700Z",
       "event_count": 4,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261204T221632Z_7484d850\n資料來源：CoinGecko＋公開現貨交易所\n\nACT｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0084310671\n幅度級距：+30%\n區間異動：+30.57%\n基準價格：US$0.0064569579\n24H：+28.00%\n4H RSI：58.90\n日線 RSI：34.41\n週線 RSI：44.72\n成交量：5.47×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/act-i-the-ai-prophecy\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AACTUSDT\n\nGRT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.014164475\n幅度級距：-10%\n區間異動：-10.45%\n基準價格：US$0.015817056\n24H：-10.05%\n4H RSI：32.43\n日線 RSI：35.47\n週線 RSI：39.35\n成交量：1.33×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/the-graph\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AGRTUSD\n\nCOTI｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0067636642\n幅度級距：-10%\n區間異動：-10.04%\n基準價格：US$0.0075185157\n24H：-9.56%\n4H RSI：29.50\n日線 RSI：31.17\n週線 RSI：39.50\n成交量：1.25×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/coti\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ACOTIUSD\n\nGMT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.004468356\n幅度級距：-10%\n區間異動：-10.04%\n基準價格：US$0.0049668148\n24H：-9.40%\n4H RSI：27.72\n日線 RSI：33.17\n週線 RSI：27.86\n成交量：1.26×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/stepn\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AGMTUSDT",
       "batch_id": "ntf_388b94824461f11feccd4557d4331691",
