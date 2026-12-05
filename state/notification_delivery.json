@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T01:38:15.912135Z",
+  "updated_at_utc": "2026-12-05T01:54:41.774986Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -80743,6 +80743,82 @@
         },
         {
           "symbol": "HYPE",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
+    },
+    "ntf_cea61abd0794c8d0085cd87efd566cb2": {
+      "notification_id": "ntf_cea61abd0794c8d0085cd87efd566cb2",
+      "run_id": "20261205T014639Z_146b6284",
+      "created_at_utc": "2026-12-05T01:54:41.771832Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 11,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T014639Z_146b6284\n資料來源：CoinGecko＋公開現貨交易所\n\nCHZ｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0066470604\n幅度級距：-20%\n區間異動：-20.89%\n基準價格：US$0.0084027452\n24H：-19.57%\n4H RSI：19.28\n日線 RSI：20.70\n週線 RSI：26.53\n成交量：2.86×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chiliz\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACHZUSD\n\nBONK｜層級升高\n觸發：由近24H高點下跌\n價格：US$1.6483992e-06\n幅度級距：-20%\n區間異動：-20.45%\n基準價格：US$2.0722025e-06\n24H：-20.35%\n4H RSI：23.97\n日線 RSI：25.65\n週線 RSI：31.62\n成交量：2.29×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bonk\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABONKUSD\n\nAXS｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.47252573\n幅度級距：-20%\n區間異動：-20.34%\n基準價格：US$0.59316681\n24H：-20.44%\n4H RSI：20.14\n日線 RSI：23.10\n週線 RSI：31.85\n成交量：2.61×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/axie-infinity\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAXSUSD\n\nRON｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.027048125\n幅度級距：-20%\n區間異動：-20.33%\n基準價格：US$0.033948423\n24H：-20.14%\n4H RSI：24.89\n日線 RSI：20.44\n週線 RSI：29.01\n成交量：1.00×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ronin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARONUSDT\n\nID｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.015737668\n幅度級距：-20%\n區間異動：-20.30%\n基準價格：US$0.019746196\n24H：-20.38%\n4H RSI：27.03\n日線 RSI：26.18\n週線 RSI：31.15\n成交量：0.98×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/space-id\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AIDUSDT\n\nTRUMP｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.66939233\n幅度級距：-20%\n區間異動：-20.29%\n基準價格：US$0.83974314\n24H：-19.38%\n4H RSI：36.33\n日線 RSI：30.42\n週線 RSI：27.95\n成交量：1.46×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/official-trump\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ATRUMPUSDT\n\nAPT｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.30438622\n幅度級距：-20%\n區間異動：-20.22%\n基準價格：US$0.38151286\n24H：-20.22%\n4H RSI：25.65\n日線 RSI：21.96\n週線 RSI：32.10\n成交量：2.35×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/aptos\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAPTUSDC\n\nACE｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.062501033\n幅度級距：-20%\n區間異動：-20.20%\n基準價格：US$0.078318191\n24H：-19.60%\n4H RSI：29.25\n日線 RSI：31.39\n週線 RSI：32.16\n成交量：0.95×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/endurance\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AACEUSDT\n\nONG｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.039385407\n幅度級距：-20%\n區間異動：-20.19%\n基準價格：US$0.049348012\n24H：-19.58%\n4H RSI：23.80\n日線 RSI：22.15\n週線 RSI：40.03\n成交量：0.98×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ong\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AONGUSDT\n\nLSK｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.10157577\n幅度級距：-20%\n區間異動：-20.07%\n基準價格：US$0.12708192\n24H：-20.17%\n4H RSI：20.96\n日線 RSI：27.61\n週線 RSI：45.74\n成交量：1.01×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/lisk\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ALSKUSD\n\nSC｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.00048693994\n幅度級距：-10%\n區間異動：-12.96%\n基準價格：US$0.00055943054\n24H：-12.79%\n4H RSI：26.26\n日線 RSI：29.21\n週線 RSI：36.60\n成交量：3.96×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/siacoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ASCUSD",
+      "batch_id": "ntf_cea61abd0794c8d0085cd87efd566cb2",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "74204fc47250d2b800d1b89d84647a6b533e9e1727711830afe6ce0e7e166c48",
+      "alert_ranges": [
+        {
+          "symbol": "CHZ",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "BONK",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "AXS",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "RON",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "ID",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "TRUMP",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "APT",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "ACE",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "ONG",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "LSK",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "SC",
           "direction": "DOWN",
           "level": 10
         }
