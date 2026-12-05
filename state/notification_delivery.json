@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T12:53:52.399433Z",
+  "updated_at_utc": "2026-12-05T13:09:18.153137Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -82313,6 +82313,209 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_b625860f2f989fe3018a11eacca310ff_p0001": {
+      "notification_id": "ntf_b625860f2f989fe3018a11eacca310ff_p0001",
+      "run_id": "20261205T130129Z_2a4b71f1",
+      "created_at_utc": "2026-12-05T13:09:18.148952Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 12,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T130129Z_2a4b71f1\n資料來源：CoinGecko＋公開現貨交易所\n\nRATS｜層級升高\n觸發：由近24H高點下跌\n價格：US$7.3065873e-06\n幅度級距：-30%\n區間異動：-31.10%\n基準價格：US$1.06049e-05\n24H：-30.38%\n4H RSI：29.82\n日線 RSI：28.94\n週線 RSI：33.32\n成交量：3.43×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/rats\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARATSUSDT\n\nBICO｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0069156273\n幅度級距：-30%\n區間異動：-31.02%\n基準價格：US$0.010024852\n24H：-30.47%\n4H RSI：19.39\n日線 RSI：23.55\n週線 RSI：38.91\n成交量：3.06×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/biconomy\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABICOUSD\n\nBOME｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.00034227148\n幅度級距：-30%\n區間異動：-30.33%\n基準價格：US$0.00049124315\n24H：-29.76%\n4H RSI：22.75\n日線 RSI：30.21\n週線 RSI：40.48\n成交量：3.27×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/book-of-meme\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ABOMEUSDT\n\nHIVE｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.024624716\n幅度級距：-20%\n區間異動：-22.41%\n基準價格：US$0.031736143\n24H：-22.13%\n4H RSI：20.64\n日線 RSI：29.12\n週線 RSI：29.52\n成交量：1.07×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/hive\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AHIVEUSDT\n\nAPT｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.294841\n幅度級距：-20%\n區間異動：-22.30%\n基準價格：US$0.37945535\n24H：-21.94%\n4H RSI：28.05\n日線 RSI：21.96\n週線 RSI：32.10\n成交量：2.39×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/aptos\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAPTUSD\n\nAXS｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.45741025\n幅度級距：-20%\n區間異動：-22.25%\n基準價格：US$0.58831601\n24H：-21.65%\n4H RSI：20.74\n日線 RSI：23.10\n週線 RSI：31.85\n成交量：3.00×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/axie-infinity\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAXSUSD\n\nOP｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.056743054\n幅度級距：-20%\n區間異動：-22.09%\n基準價格：US$0.072827508\n24H：-21.51%\n4H RSI：28.82\n日線 RSI：27.02\n週線 RSI：33.85\n成交量：3.03×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/optimism\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AOPUSD\n\nONG｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.037988291\n幅度級距：-20%\n區間異動：-21.81%\n基準價格：US$0.048585563\n24H：-21.40%\n4H RSI：24.66\n日線 RSI：22.15\n週線 RSI：40.03\n成交量：1.00×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ong\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AONGUSDT\n\nAUDIO｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0076955589\n幅度級距：-20%\n區間異動：-21.80%\n基準價格：US$0.0098411709\n24H：-18.41%\n4H RSI：24.41\n日線 RSI：17.97\n週線 RSI：31.09\n成交量：2.34×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/audius\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAUDIOUSD\n\nSANTOS｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.24188112\n幅度級距：-20%\n區間異動：-21.33%\n基準價格：US$0.30745839\n24H：-21.59%\n4H RSI：22.64\n日線 RSI：18.17\n週線 RSI：27.41\n成交量：0.95×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/santos-fc-fan-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASANTOSUSDT\n\nRON｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.026132395\n幅度級距：-20%\n區間異動：-21.32%\n基準價格：US$0.033214532\n24H：-20.97%\n4H RSI：27.84\n日線 RSI：20.44\n週線 RSI：29.01\n成交量：1.00×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ronin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARONUSDT\n\nCOTI｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0057540338\n幅度級距：-20%\n區間異動：-21.27%\n基準價格：US$0.0073088895\n24H：-20.25%\n4H RSI：23.47\n日線 RSI：22.77\n週線 RSI：39.50\n成交量：2.87×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/coti\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ACOTIUSD\n分批通知：第 1／3 則",
+      "batch_id": "ntf_b625860f2f989fe3018a11eacca310ff",
+      "part_index": 1,
+      "part_count": 3,
+      "source_digest": "964a55a569662e2bf0a1aed731a657a36bdbe50ed8ca23df17fb4392b79a87db",
+      "alert_ranges": [
+        {
+          "symbol": "RATS",
+          "direction": "DOWN",
+          "level": 30
+        },
+        {
+          "symbol": "BICO",
+          "direction": "DOWN",
+          "level": 30
+        },
+        {
+          "symbol": "BOME",
+          "direction": "DOWN",
+          "level": 30
+        },
+        {
+          "symbol": "HIVE",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "APT",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "AXS",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "OP",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "ONG",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "AUDIO",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "SANTOS",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "RON",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "COTI",
+          "direction": "DOWN",
+          "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 9
+    },
+    "ntf_b625860f2f989fe3018a11eacca310ff_p0002": {
+      "notification_id": "ntf_b625860f2f989fe3018a11eacca310ff_p0002",
+      "run_id": "20261205T130129Z_2a4b71f1",
+      "created_at_utc": "2026-12-05T13:09:18.148952Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 12,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T130129Z_2a4b71f1\n資料來源：CoinGecko＋公開現貨交易所\n\nREZ｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.002059123\n幅度級距：-20%\n區間異動：-21.18%\n基準價格：US$0.0026124264\n24H：-20.94%\n4H RSI：32.23\n日線 RSI：36.36\n週線 RSI：46.32\n成交量：1.40×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/renzo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AREZUSD\n\nSTEEM｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.032412713\n幅度級距：-20%\n區間異動：-21.17%\n基準價格：US$0.041119574\n24H：-20.72%\n4H RSI：21.18\n日線 RSI：27.47\n週線 RSI：40.97\n成交量：1.06×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/steem\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASTEEMUSDT\n\nLNQ｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0034320332\n幅度級距：-20%\n區間異動：-21.08%\n基準價格：US$0.0043488443\n24H：-20.87%\n4H RSI：28.87\n日線 RSI：20.39\n週線 RSI：42.85\n成交量：1.35×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/linqai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3ALNQUSDT\n\nBTC｜層級升高\n觸發：由近24H高點下跌\n價格：US$41372.472\n幅度級距：-20%\n區間異動：-21.06%\n基準價格：US$52407.488\n24H：-20.26%\n4H RSI：21.52\n日線 RSI：12.71\n週線 RSI：35.50\n成交量：4.42×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bitcoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABTCUSD\n\nCRV｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.12197869\n幅度級距：-20%\n區間異動：-20.97%\n基準價格：US$0.1543453\n24H：-20.89%\n4H RSI：28.17\n日線 RSI：16.47\n週線 RSI：37.08\n成交量：3.36×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/curve-dao-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACRVUSD\n\nAR｜層級升高\n觸發：由近24H高點下跌\n價格：US$1.6937305\n幅度級距：-20%\n區間異動：-20.74%\n基準價格：US$2.137025\n24H：-20.01%\n4H RSI：24.68\n日線 RSI：24.55\n週線 RSI：41.44\n成交量：2.87×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arweave\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AARUSDT\n\nIMX｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.069227461\n幅度級距：-20%\n區間異動：-20.39%\n基準價格：US$0.086963049\n24H：-20.12%\n4H RSI：25.00\n日線 RSI：23.29\n週線 RSI：36.24\n成交量：1.87×｜ELEVATED / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/immutable-x\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AIMXUSD\n\nKAVA｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.021873454\n幅度級距：-20%\n區間異動：-20.37%\n基準價格：US$0.027467964\n24H：-19.99%\n4H RSI：23.10\n日線 RSI：21.91\n週線 RSI：30.66\n成交量：1.50×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/kava\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AKAVAUSD\n\nLSK｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.099058492\n幅度級距：-20%\n區間異動：-20.32%\n基準價格：US$0.12432602\n24H：-19.53%\n4H RSI：20.76\n日線 RSI：27.61\n週線 RSI：45.74\n成交量：1.34×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/lisk\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ALSKUSD\n\nAIOT｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.079601307\n幅度級距：-20%\n區間異動：-20.31%\n基準價格：US$0.099884299\n24H：-15.75%\n4H RSI：46.42\n日線 RSI：43.50\n週線 RSI：47.93\n成交量：1.13×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/okzoo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAIOTUSDT\n\nSNT｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0043168774\n幅度級距：-20%\n區間異動：-20.16%\n基準價格：US$0.0054072402\n24H：-20.04%\n4H RSI：23.90\n日線 RSI：28.79\n週線 RSI：32.62\n成交量：1.24×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/status\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASNTUSDT\n\nMANTA｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.024484859\n幅度級距：-20%\n區間異動：-20.16%\n基準價格：US$0.030667329\n24H：-20.03%\n4H RSI：30.97\n日線 RSI：24.44\n週線 RSI：31.70\n成交量：5.32×｜STRONG\n背離：NONE\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/manta-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AMANTAUSDT\n分批通知：第 2／3 則",
+      "batch_id": "ntf_b625860f2f989fe3018a11eacca310ff",
+      "part_index": 2,
+      "part_count": 3,
+      "source_digest": "964a55a569662e2bf0a1aed731a657a36bdbe50ed8ca23df17fb4392b79a87db",
+      "alert_ranges": [
+        {
+          "symbol": "REZ",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "STEEM",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "LNQ",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "BTC",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "CRV",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "AR",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "IMX",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "KAVA",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "LSK",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "AIOT",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "SNT",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "MANTA",
+          "direction": "DOWN",
+          "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 9
+    },
+    "ntf_b625860f2f989fe3018a11eacca310ff_p0003": {
+      "notification_id": "ntf_b625860f2f989fe3018a11eacca310ff_p0003",
+      "run_id": "20261205T130129Z_2a4b71f1",
+      "created_at_utc": "2026-12-05T13:09:18.148952Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T130129Z_2a4b71f1\n資料來源：CoinGecko＋公開現貨交易所\n\nGMT｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0038105598\n幅度級距：-20%\n區間異動：-20.15%\n基準價格：US$0.004772251\n24H：-19.43%\n4H RSI：19.79\n日線 RSI：22.99\n週線 RSI：27.86\n成交量：3.29×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/stepn\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AGMTUSDT\n\nKNC｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.073711023\n幅度級距：-20%\n區間異動：-20.12%\n基準價格：US$0.092280797\n24H：-19.97%\n4H RSI：19.80\n日線 RSI：25.45\n週線 RSI：32.44\n成交量：4.95×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/kyber-network-crystal\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AKNCUSD\n\nACH｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0027466038\n幅度級距：-20%\n區間異動：-20.05%\n基準價格：US$0.0034355442\n24H：-19.60%\n4H RSI：23.88\n日線 RSI：21.11\n週線 RSI：32.15\n成交量：2.66×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/alchemy-pay\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AACHUSD\n\nBST｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.002909241\n幅度級距：-10%\n區間異動：-10.90%\n基準價格：US$0.0032652942\n24H：-7.84%\n4H RSI：40.24\n日線 RSI：24.98\n週線 RSI：20.52\n成交量：1.05×｜NORMAL\n背離：WEEKLY_BEARISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/blocksquare\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ABSTUSDT\n分批通知：第 3／3 則",
+      "batch_id": "ntf_b625860f2f989fe3018a11eacca310ff",
+      "part_index": 3,
+      "part_count": 3,
+      "source_digest": "964a55a569662e2bf0a1aed731a657a36bdbe50ed8ca23df17fb4392b79a87db",
+      "alert_ranges": [
+        {
+          "symbol": "GMT",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "KNC",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "ACH",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "BST",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 9
     }
   }
 }
