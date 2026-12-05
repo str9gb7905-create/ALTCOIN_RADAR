@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T21:51:33.011244Z",
+  "updated_at_utc": "2026-12-05T22:06:16.134907Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -83522,6 +83522,42 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_99e06d1c0a68564c3c8402cdcdcc8062": {
+      "notification_id": "ntf_99e06d1c0a68564c3c8402cdcdcc8062",
+      "run_id": "20261205T220130Z_a5405c25",
+      "created_at_utc": "2026-12-05T22:06:16.132942Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T220130Z_a5405c25\n資料來源：CoinGecko＋公開現貨交易所\n\nACE｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.063374565\n幅度級距：-10%\n區間異動：-10.15%\n基準價格：US$0.070534484\n24H：-10.33%\n4H RSI：31.27\n日線 RSI：29.39\n週線 RSI：32.16\n成交量：1.15×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/endurance\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AACEUSDT\n\nVET｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0038439569\n幅度級距：+10%\n區間異動：+10.11%\n基準價格：US$0.0034909737\n24H：-3.07%\n4H RSI：32.05\n日線 RSI：24.49\n週線 RSI：37.97\n成交量：3.72×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vechain\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AVETUSD\n\nENJ｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.014810454\n幅度級距：-10%\n區間異動：-10.06%\n基準價格：US$0.016466746\n24H：-9.96%\n4H RSI：23.66\n日線 RSI：24.59\n週線 RSI：36.31\n成交量：5.14×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/enjincoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AENJUSDT",
+      "batch_id": "ntf_99e06d1c0a68564c3c8402cdcdcc8062",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "b1f94bef78c04eeb73c5c1b108df59f62da71e29b455ed6755b4d4a4f9081f72",
+      "alert_ranges": [
+        {
+          "symbol": "ACE",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "VET",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ENJ",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
