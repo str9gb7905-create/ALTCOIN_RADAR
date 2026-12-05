@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T12:01:24.123723Z",
+  "updated_at_utc": "2026-12-05T12:01:27.210276Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -82119,13 +82119,13 @@
       "notification_id": "ntf_00e31f092922c98187bedea62e7166a6",
       "run_id": "20261205T115423Z_2298d71c",
       "created_at_utc": "2026-12-05T12:01:24.121903Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-05T12:01:27.210247Z",
       "event_count": 7,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T115423Z_2298d71c\n資料來源：CoinGecko＋公開現貨交易所\n\nSATS｜層級升高\n觸發：由近24H高點下跌\n價格：US$5.5765662e-09\n幅度級距：-20%\n區間異動：-20.93%\n基準價格：US$7.0529106e-09\n24H：-18.97%\n4H RSI：28.11\n日線 RSI：24.89\n週線 RSI：34.81\n成交量：4.89×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/sats-ordinals\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ASATSUSDT\n\nBIO｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.010896966\n幅度級距：-20%\n區間異動：-20.66%\n基準價格：US$0.013734429\n24H：-18.72%\n4H RSI：21.79\n日線 RSI：21.55\n週線 RSI：34.49\n成交量：3.94×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bio-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ABIOUSDT\n\nFLOW｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.010659578\n幅度級距：-20%\n區間異動：-20.31%\n基準價格：US$0.013376532\n24H：-18.75%\n4H RSI：24.15\n日線 RSI：19.30\n週線 RSI：31.29\n成交量：2.15×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/flow\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AFLOWUSD\n\nALT｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0033243003\n幅度級距：-20%\n區間異動：-20.19%\n基準價格：US$0.0041654308\n24H：-18.71%\n4H RSI：25.00\n日線 RSI：23.57\n週線 RSI：33.90\n成交量：3.43×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/altlayer\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AALTUSDT\n\nONG｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.039270331\n幅度級距：-20%\n區間異動：-20.12%\n基準價格：US$0.049158939\n24H：-17.90%\n4H RSI：27.57\n日線 RSI：22.15\n週線 RSI：40.03\n成交量：1.00×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ong\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AONGUSDT\n\nDUSK｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.046950263\n幅度級距：-20%\n區間異動：-20.10%\n基準價格：US$0.058761683\n24H：-18.21%\n4H RSI：21.01\n日線 RSI：23.78\n週線 RSI：41.74\n成交量：9.27×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/dusk-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ADUSKUSDT\n\nBEL｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.066647514\n幅度級距：-20%\n區間異動：-20.01%\n基準價格：US$0.083322057\n24H：-17.93%\n4H RSI：34.36\n日線 RSI：24.22\n週線 RSI：37.31\n成交量：1.04×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bella-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ABELUSDT",
       "batch_id": "ntf_00e31f092922c98187bedea62e7166a6",
