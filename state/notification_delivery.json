@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T04:52:42.080393Z",
+  "updated_at_utc": "2026-12-05T05:07:56.132316Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -81279,6 +81279,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_ea517cf77f946ec83716c57afbd9400c": {
+      "notification_id": "ntf_ea517cf77f946ec83716c57afbd9400c",
+      "run_id": "20261205T050158Z_4cb034a2",
+      "created_at_utc": "2026-12-05T05:07:56.130104Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T050158Z_4cb034a2\n資料來源：CoinGecko＋公開現貨交易所\n\nBEAM｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0030707072\n幅度級距：-10%\n區間異動：-10.34%\n基準價格：US$0.0034249814\n24H：-10.07%\n4H RSI：32.01\n日線 RSI：39.04\n週線 RSI：59.47\n成交量：0.97×｜NORMAL\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/beam-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ABEAMUSD",
+      "batch_id": "ntf_ea517cf77f946ec83716c57afbd9400c",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "50626a1808a536278a0b1e20a44dbefb377b8ea8dc4df25e27e09fedb4a280f8",
+      "alert_ranges": [
+        {
+          "symbol": "BEAM",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
