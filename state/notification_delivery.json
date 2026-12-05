@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T15:53:56.694803Z",
+  "updated_at_utc": "2026-12-05T15:53:59.638671Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -82769,13 +82769,13 @@
       "notification_id": "ntf_75714cb94dd0a0037a796b1cee14de6f",
       "run_id": "20261205T154629Z_80827dcd",
       "created_at_utc": "2026-12-05T15:53:56.692670Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-05T15:53:59.638648Z",
       "event_count": 4,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T154629Z_80827dcd\n資料來源：CoinGecko＋公開現貨交易所\n\nSTRK｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.048017296\n幅度級距：+60%\n區間異動：+61.78%\n基準價格：US$0.029680303\n24H：+40.09%\n4H RSI：69.03\n日線 RSI：47.26\n週線 RSI：41.40\n成交量：25.08×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASTRKUSD\n\nCKB｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0012811469\n幅度級距：+40%\n區間異動：+42.97%\n基準價格：US$0.00089608765\n24H：+35.16%\n4H RSI：63.66\n日線 RSI：53.95\n週線 RSI：35.15\n成交量：56.92×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/nervos-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACKBUSDT\n\nRATS｜層級升高\n觸發：由近24H高點下跌\n價格：US$7.1646188e-06\n幅度級距：-30%\n區間異動：-30.31%\n基準價格：US$1.0280578e-05\n24H：-30.10%\n4H RSI：29.82\n日線 RSI：28.94\n週線 RSI：33.32\n成交量：3.46×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/rats\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARATSUSDT\n\nCOTI｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0057053463\n幅度級距：-20%\n區間異動：-20.22%\n基準價格：US$0.0071516102\n24H：-19.73%\n4H RSI：23.47\n日線 RSI：22.77\n週線 RSI：39.50\n成交量：3.52×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/coti\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ACOTIUSD",
       "batch_id": "ntf_75714cb94dd0a0037a796b1cee14de6f",
