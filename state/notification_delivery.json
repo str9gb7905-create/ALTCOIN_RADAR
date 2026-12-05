@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T18:22:48.175350Z",
+  "updated_at_utc": "2026-12-05T18:22:51.728130Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -83134,13 +83134,13 @@
       "notification_id": "ntf_2059346116bf0fbf6833d8de6bb7686b",
       "run_id": "20261205T181624Z_91c1187c",
       "created_at_utc": "2026-12-05T18:22:48.173598Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-05T18:22:51.728099Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T181624Z_91c1187c\n資料來源：CoinGecko＋公開現貨交易所\n\nWEN｜層級升高\n觸發：由近24H低點上漲\n價格：US$3.7788126e-06\n幅度級距：+20%\n區間異動：+20.42%\n基準價格：US$3.1381341e-06\n24H：+1.97%\n4H RSI：N/A\n日線 RSI：N/A\n週線 RSI：N/A\n成交量：1.05×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：None\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wen-4\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=MEXC%3AWENUSDT\n\nNEIRO｜層級升高\n觸發：由近24H高點下跌\n價格：US$3.5679596e-05\n幅度級距：-20%\n區間異動：-20.26%\n基準價格：US$4.474661e-05\n24H：-19.72%\n4H RSI：23.76\n日線 RSI：25.46\n週線 RSI：34.27\n成交量：4.83×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/neiro-3\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ANEIROUSD\n\nADA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.12246611\n幅度級距：-10%\n區間異動：-10.43%\n基準價格：US$0.1367261\n24H：-9.55%\n4H RSI：24.99\n日線 RSI：21.94\n週線 RSI：34.70\n成交量：3.83×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/cardano\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AADAUSD",
       "batch_id": "ntf_2059346116bf0fbf6833d8de6bb7686b",
