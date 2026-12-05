@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T01:24:09.813247Z",
+  "updated_at_utc": "2026-12-05T01:24:12.576654Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -80676,13 +80676,13 @@
       "notification_id": "ntf_3c5fa77a5ee021921e6a08afb4b8c5a5",
       "run_id": "20261205T011614Z_793c5c1e",
       "created_at_utc": "2026-12-05T01:24:09.811991Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-05T01:24:12.576625Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T011614Z_793c5c1e\n資料來源：CoinGecko＋公開現貨交易所\n\nSTORJ｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.009656251\n幅度級距：-20%\n區間異動：-20.67%\n基準價格：US$0.01217256\n24H：-17.76%\n4H RSI：25.71\n日線 RSI：16.91\n週線 RSI：19.23\n成交量：1.31×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/storj\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASTORJUSDT\n\nCSPR｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0014568907\n幅度級距：-10%\n區間異動：-11.16%\n基準價格：US$0.0016398368\n24H：-10.51%\n4H RSI：27.12\n日線 RSI：33.49\n週線 RSI：50.34\n成交量：1.52×｜ELEVATED\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/casper-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACSPRUSD\n\nCHEX｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.005685227\n幅度級距：-10%\n區間異動：-11.07%\n基準價格：US$0.0063929863\n24H：-10.91%\n4H RSI：24.89\n日線 RSI：28.56\n週線 RSI：36.92\n成交量：1.13×｜NORMAL\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chex-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACHEXUSD",
       "batch_id": "ntf_3c5fa77a5ee021921e6a08afb4b8c5a5",
