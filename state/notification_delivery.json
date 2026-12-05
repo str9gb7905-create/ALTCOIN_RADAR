@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T03:37:25.289127Z",
+  "updated_at_utc": "2026-12-05T03:52:43.915546Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -81125,6 +81125,57 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_45f4be69169f741575728c3ed22b80b0": {
+      "notification_id": "ntf_45f4be69169f741575728c3ed22b80b0",
+      "run_id": "20261205T034642Z_b582c3d5",
+      "created_at_utc": "2026-12-05T03:52:43.912848Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 8,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T034642Z_b582c3d5\n資料來源：CoinGecko＋公開現貨交易所\n\nC98｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0068706275\n幅度級距：-20%\n區間異動：-20.26%\n基準價格：US$0.0086160663\n24H：-18.48%\n4H RSI：19.25\n日線 RSI：21.10\n週線 RSI：30.38\n成交量：1.06×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/coin98\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AC98USDT\n\nMAVIA｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.016002115\n幅度級距：-20%\n區間異動：-20.11%\n基準價格：US$0.020031375\n24H：-19.78%\n4H RSI：20.72\n日線 RSI：26.67\n週線 RSI：33.04\n成交量：1.00×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/heroes-of-mavia\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AMAVIAUSDT\n\nRVN｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.00060148935\n幅度級距：-20%\n區間異動：-20.09%\n基準價格：US$0.00075273666\n24H：-20.19%\n4H RSI：20.40\n日線 RSI：17.61\n週線 RSI：19.84\n成交量：1.04×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ravencoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARVNUSDT\n\nZEN｜層級升高\n觸發：由近24H高點下跌\n價格：US$3.1559624\n幅度級距：-20%\n區間異動：-20.01%\n基準價格：US$3.9454963\n24H：-14.05%\n4H RSI：33.95\n日線 RSI：24.00\n週線 RSI：37.10\n成交量：8.06×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/zencash\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AZENUSD\n\nCPOOL｜方向改變\n觸發：由近24H低點上漲\n價格：US$0.01454288\n幅度級距：+10%\n區間異動：+17.63%\n基準價格：US$0.012363159\n24H：-15.44%\n4H RSI：21.51\n日線 RSI：19.06\n週線 RSI：37.96\n成交量：4.27×｜STRONG\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/clearpool\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACPOOLUSD\n\nSC｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.00049368745\n幅度級距：-10%\n區間異動：-10.32%\n基準價格：US$0.00055050038\n24H：-10.08%\n4H RSI：26.26\n日線 RSI：29.21\n週線 RSI：36.60\n成交量：4.04×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/siacoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ASCUSD",
+      "batch_id": "ntf_45f4be69169f741575728c3ed22b80b0",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "ab27311290ac9e1b7f81babdb73bc879165fb2e5686515dffd867ccb9acb86a7",
+      "alert_ranges": [
+        {
+          "symbol": "C98",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "MAVIA",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "RVN",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "ZEN",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "CPOOL",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "SC",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 3
     }
   }
 }
