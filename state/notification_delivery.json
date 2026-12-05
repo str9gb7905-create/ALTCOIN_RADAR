@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T17:38:12.431329Z",
+  "updated_at_utc": "2026-12-05T17:52:51.040917Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -83052,6 +83052,47 @@
         }
       ],
       "repeat_suppressed_count": 5
+    },
+    "ntf_4768e69ad0c071cf892769c3c0fc9a3f": {
+      "notification_id": "ntf_4768e69ad0c071cf892769c3c0fc9a3f",
+      "run_id": "20261205T174624Z_d338974f",
+      "created_at_utc": "2026-12-05T17:52:51.039382Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 6,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T174624Z_d338974f\n資料來源：CoinGecko＋公開現貨交易所\n\nALGO｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.13134069\n幅度級距：+40%\n區間異動：+42.94%\n基準價格：US$0.091886688\n24H：+37.21%\n4H RSI：69.48\n日線 RSI：71.39\n週線 RSI：39.79\n成交量：25.49×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/algorand\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AALGOUSD\n\nMERL｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.029053399\n幅度級距：+30%\n區間異動：+31.46%\n基準價格：US$0.022100132\n24H：+10.42%\n4H RSI：55.51\n日線 RSI：47.63\n週線 RSI：42.76\n成交量：4.75×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/merlin-chain\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AMERLUSDT\n\nAR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.8712021\n幅度級距：+10%\n區間異動：+10.48%\n基準價格：US$1.6937305\n24H：-7.79%\n4H RSI：26.28\n日線 RSI：24.90\n週線 RSI：41.98\n成交量：3.08×｜STRONG\n背離：WEEKLY_BEARISH\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arweave\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AARUSD\n\nOSMO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.022105615\n幅度級距：-10%\n區間異動：-10.01%\n基準價格：US$0.024565158\n24H：-7.80%\n4H RSI：21.77\n日線 RSI：27.82\n週線 RSI：41.54\n成交量：2.73×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/osmosis\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AOSMOUSD",
+      "batch_id": "ntf_4768e69ad0c071cf892769c3c0fc9a3f",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "a614093e8229d2bc6c9243ef6178ca58a623a59b6a4a98869fe4eff21f944b2e",
+      "alert_ranges": [
+        {
+          "symbol": "ALGO",
+          "direction": "UP",
+          "level": 40
+        },
+        {
+          "symbol": "MERL",
+          "direction": "UP",
+          "level": 30
+        },
+        {
+          "symbol": "AR",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "OSMO",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 4
     }
   }
 }
