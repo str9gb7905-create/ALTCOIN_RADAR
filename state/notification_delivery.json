@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T14:23:39.272579Z",
+  "updated_at_utc": "2026-12-05T14:23:42.486828Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -82645,13 +82645,13 @@
       "notification_id": "ntf_f6e0435ce4a5707e6f3a820bd07155e6",
       "run_id": "20261205T141626Z_8a2c1802",
       "created_at_utc": "2026-12-05T14:23:39.270776Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-05T14:23:42.486804Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T141626Z_8a2c1802\n資料來源：CoinGecko＋公開現貨交易所\n\nSTRK｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.043092252\n幅度級距：+40%\n區間異動：+45.19%\n基準價格：US$0.029680303\n24H：+21.22%\n4H RSI：69.03\n日線 RSI：47.26\n週線 RSI：41.40\n成交量：22.45×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASTRKUSD\n\nCKB｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0011867079\n幅度級距：+30%\n區間異動：+32.43%\n基準價格：US$0.00089608765\n24H：+23.99%\n4H RSI：63.66\n日線 RSI：53.95\n週線 RSI：35.15\n成交量：46.85×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/nervos-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACKBUSDT",
       "batch_id": "ntf_f6e0435ce4a5707e6f3a820bd07155e6",
