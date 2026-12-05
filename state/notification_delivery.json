@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T00:54:34.247946Z",
+  "updated_at_utc": "2026-12-05T01:08:51.555743Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -80590,6 +80590,87 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_5f5df39e1c21dfa5266aedd8d4a874a4": {
+      "notification_id": "ntf_5f5df39e1c21dfa5266aedd8d4a874a4",
+      "run_id": "20261205T010130Z_29600874",
+      "created_at_utc": "2026-12-05T01:08:51.553568Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 12,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T010130Z_29600874\n資料來源：CoinGecko＋公開現貨交易所\n\nEDU｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.027149018\n幅度級距：-30%\n區間異動：-30.26%\n基準價格：US$0.03892899\n24H：-29.64%\n4H RSI：16.98\n日線 RSI：17.43\n週線 RSI：41.10\n成交量：74.67×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/edu-coin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AEDUUSDT\n\nNEAR｜層級升高\n觸發：由近24H高點下跌\n價格：US$2.7599175\n幅度級距：-20%\n區間異動：-20.91%\n基準價格：US$3.48961\n24H：-20.62%\n4H RSI：40.53\n日線 RSI：41.35\n週線 RSI：48.63\n成交量：4.08×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/near\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ANEARUSDT\n\nARB｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.098418748\n幅度級距：-20%\n區間異動：-20.63%\n基準價格：US$0.12400376\n24H：-18.78%\n4H RSI：36.86\n日線 RSI：31.52\n週線 RSI：43.22\n成交量：3.20×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arbitrum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AARBUSDT\n\nXAI｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0040709431\n幅度級距：-20%\n區間異動：-20.33%\n基準價格：US$0.005109867\n24H：-19.68%\n4H RSI：24.43\n日線 RSI：27.24\n週線 RSI：30.31\n成交量：10.11×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/xai-blockchain\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AXAIUSDT\n\nQTUM｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.53864697\n幅度級距：-20%\n區間異動：-20.28%\n基準價格：US$0.67565426\n24H：-16.85%\n4H RSI：29.02\n日線 RSI：43.38\n週線 RSI：34.75\n成交量：11.71×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/qtum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AQTUMUSDT\n\nPHA｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.022434993\n幅度級距：-20%\n區間異動：-20.24%\n基準價格：US$0.028128904\n24H：-20.03%\n4H RSI：26.20\n日線 RSI：25.51\n週線 RSI：44.22\n成交量：1.40×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pha\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3APHAUSD\n\nFIDA｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.010083886\n幅度級距：-20%\n區間異動：-20.19%\n基準價格：US$0.012635351\n24H：-19.71%\n4H RSI：20.65\n日線 RSI：21.47\n週線 RSI：35.53\n成交量：0.99×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bonfida\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AFIDAUSD\n\nUNI｜層級升高\n觸發：由近24H高點下跌\n價格：US$3.6463207\n幅度級距：-20%\n區間異動：-20.18%\n基準價格：US$4.568416\n24H：-19.80%\n4H RSI：25.65\n日線 RSI：25.97\n週線 RSI：44.04\n成交量：3.36×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/uniswap\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AUNIUSDT\n\nPENGU｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0032650342\n幅度級距：-20%\n區間異動：-20.16%\n基準價格：US$0.0040896245\n24H：-19.82%\n4H RSI：24.46\n日線 RSI：20.76\n週線 RSI：36.17\n成交量：1.93×｜ELEVATED\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pudgy-penguins\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3APENGUUSD\n\nCHZ｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0067105504\n幅度級距：-20%\n區間異動：-20.14%\n基準價格：US$0.0084027452\n24H：-19.09%\n4H RSI：19.28\n日線 RSI：20.70\n週線 RSI：26.53\n成交量：2.72×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chiliz\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACHZUSD\n\nIOST｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.000455878\n幅度級距：-20%\n區間異動：-20.14%\n基準價格：US$0.00057083119\n24H：-18.65%\n4H RSI：23.28\n日線 RSI：30.36\n週線 RSI：42.80\n成交量：2.37×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/iostoken\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AIOSTUSDT\n\nSNT｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0045812279\n幅度級距：-20%\n區間異動：-20.10%\n基準價格：US$0.0057334426\n24H：-18.09%\n4H RSI：25.71\n日線 RSI：28.79\n週線 RSI：32.62\n成交量：1.31×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/status\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASNTUSDT",
+      "batch_id": "ntf_5f5df39e1c21dfa5266aedd8d4a874a4",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "d6fffd96bf2b4ac00b4bfe346fe2e9731fefbd178e9ecef11ca4dacae8bebe98",
+      "alert_ranges": [
+        {
+          "symbol": "EDU",
+          "direction": "DOWN",
+          "level": 30
+        },
+        {
+          "symbol": "NEAR",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "ARB",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "XAI",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "QTUM",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "PHA",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "FIDA",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "UNI",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "PENGU",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "CHZ",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "IOST",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "SNT",
+          "direction": "DOWN",
+          "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 4
     }
   }
 }
