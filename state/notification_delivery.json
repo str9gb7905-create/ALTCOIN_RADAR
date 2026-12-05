@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T13:24:01.282786Z",
+  "updated_at_utc": "2026-12-05T13:24:04.325443Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -82521,13 +82521,13 @@
       "notification_id": "ntf_1d07a5d05641b8749af8f6a7f8f46a19",
       "run_id": "20261205T131641Z_e844ebee",
       "created_at_utc": "2026-12-05T13:24:01.280381Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-05T13:24:04.325422Z",
       "event_count": 4,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261205T131641Z_e844ebee\n資料來源：CoinGecko＋公開現貨交易所\n\nEDU｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.024433231\n幅度級距：-30%\n區間異動：-30.10%\n基準價格：US$0.034952203\n24H：-29.39%\n4H RSI：14.09\n日線 RSI：17.43\n週線 RSI：41.10\n成交量：78.18×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/edu-coin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AEDUUSDT\n\nTRAC｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.17841034\n幅度級距：-20%\n區間異動：-21.34%\n基準價格：US$0.22680295\n24H：-18.87%\n4H RSI：27.53\n日線 RSI：14.50\n週線 RSI：37.82\n成交量：2.34×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：DAILY_BULLISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/origintrail\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ATRACUSD\n\nMETIS｜層級升高\n觸發：由近24H高點下跌\n價格：US$1.6177563\n幅度級距：-20%\n區間異動：-20.32%\n基準價格：US$2.0303518\n24H：-19.85%\n4H RSI：27.84\n日線 RSI：22.26\n週線 RSI：37.36\n成交量：4.66×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/metis-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AMETISUSD\n\nGLMR｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0045037201\n幅度級距：-20%\n區間異動：-20.07%\n基準價格：US$0.005634367\n24H：-18.96%\n4H RSI：30.04\n日線 RSI：27.81\n週線 RSI：34.11\n成交量：1.08×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/moonbeam\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AGLMRUSD",
       "batch_id": "ntf_1d07a5d05641b8749af8f6a7f8f46a19",
