@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T10:34:40.572730Z",
+  "updated_at_utc": "2026-12-06T10:34:43.655357Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -85054,13 +85054,13 @@
       "notification_id": "ntf_cbac669834bbad1a95a9d5512064dc61",
       "run_id": "20261206T103147Z_c6edb18e",
       "created_at_utc": "2026-12-06T10:34:40.569493Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-06T10:34:43.655334Z",
       "event_count": 7,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T103147Z_c6edb18e\n資料來源：CoinGecko＋公開現貨交易所\n\nARC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.025023568\n幅度級距：+10%\n區間異動：+12.05%\n基準價格：US$0.022331669\n24H：+6.98%\n4H RSI：47.19\n日線 RSI：30.94\n週線 RSI：35.46\n成交量：1.04×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ai-rig-complex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AARCUSDT\n\nALT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0035923103\n幅度級距：+10%\n區間異動：+11.91%\n基準價格：US$0.0032099644\n24H：+6.37%\n4H RSI：33.22\n日線 RSI：25.28\n週線 RSI：33.90\n成交量：1.91×｜ELEVATED\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/altlayer\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AALTUSDT\n\nYGG｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.01795959\n幅度級距：+10%\n區間異動：+10.73%\n基準價格：US$0.016219646\n24H：+1.42%\n4H RSI：33.69\n日線 RSI：33.26\n週線 RSI：37.25\n成交量：0.79×｜WEAK\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/yield-guild-games\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AYGGUSDT\n\nAXS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.50458352\n幅度級距：+10%\n區間異動：+10.31%\n基準價格：US$0.45741025\n24H：+4.68%\n4H RSI：32.84\n日線 RSI：22.48\n週線 RSI：31.85\n成交量：1.41×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/axie-infinity\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAXSUSD\n\nSHIB｜再次觸發\n觸發：由近24H低點上漲\n價格：US$3.1047215e-06\n幅度級距：+10%\n區間異動：+10.28%\n基準價格：US$2.8152715e-06\n24H：+5.20%\n4H RSI：38.40\n日線 RSI：23.67\n週線 RSI：31.39\n成交量：2.27×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/shiba-inu\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ASHIBUSDT\n\nWLD｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.19751952\n幅度級距：+10%\n區間異動：+10.17%\n基準價格：US$0.17927955\n24H：+4.76%\n4H RSI：35.12\n日線 RSI：23.93\n週線 RSI：37.53\n成交量：1.81×｜ELEVATED\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/worldcoin-wld\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWLDUSDT\n\nFLOKI｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.4198531e-05\n幅度級距：+10%\n區間異動：+10.12%\n基準價格：US$1.2893898e-05\n24H：+5.07%\n4H RSI：41.14\n日線 RSI：24.03\n週線 RSI：34.35\n成交量：2.99×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/floki\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AFLOKIUSDC",
       "batch_id": "ntf_cbac669834bbad1a95a9d5512064dc61",
