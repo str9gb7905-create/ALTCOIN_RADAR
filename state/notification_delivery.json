@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T17:50:08.423158Z",
+  "updated_at_utc": "2026-12-06T17:50:11.795989Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -86519,13 +86519,13 @@
       "notification_id": "ntf_98f181f9a12b4b1a39b5fa72ea933022",
       "run_id": "20261206T174627Z_77cb25a7",
       "created_at_utc": "2026-12-06T17:50:08.421355Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-06T17:50:11.795966Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T174627Z_77cb25a7\n資料來源：CoinGecko＋公開現貨交易所\n\nAI｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.01189425\n幅度級距：+30%\n區間異動：+33.08%\n基準價格：US$0.008937432\n24H：+30.59%\n4H RSI：36.67\n日線 RSI：34.82\n週線 RSI：28.09\n成交量：0.75×｜WEAK / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/sleepless-ai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AAIUSDT\n\nDGB｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.002459367\n幅度級距：+10%\n區間異動：+11.25%\n基準價格：US$0.0022106406\n24H：+7.94%\n4H RSI：51.86\n日線 RSI：31.49\n週線 RSI：35.37\n成交量：4.97×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：DAILY_BEARISH\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/digibyte\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ADGBUSDT",
       "batch_id": "ntf_98f181f9a12b4b1a39b5fa72ea933022",
