@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T12:20:10.793879Z",
+  "updated_at_utc": "2026-12-06T12:20:13.600035Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -85341,13 +85341,13 @@
       "notification_id": "ntf_14d27ddb4e5af71c9edea5ef8a50e94f",
       "run_id": "20261206T121634Z_bc3048cf",
       "created_at_utc": "2026-12-06T12:20:10.791781Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-06T12:20:13.600009Z",
       "event_count": 11,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T121634Z_bc3048cf\n資料來源：CoinGecko＋公開現貨交易所\n\nONG｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.041953134\n幅度級距：+10%\n區間異動：+11.30%\n基準價格：US$0.037692518\n24H：+6.66%\n4H RSI：37.49\n日線 RSI：21.26\n週線 RSI：40.03\n成交量：1.02×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ong\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AONGUSDT\n\nENJ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.015372497\n幅度級距：+10%\n區間異動：+10.54%\n基準價格：US$0.013906598\n24H：+5.91%\n4H RSI：36.27\n日線 RSI：24.11\n週線 RSI：36.31\n成交量：2.77×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/enjincoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AENJUSDT\n\nUNI｜再次觸發\n觸發：由近24H低點上漲\n價格：US$3.9251986\n幅度級距：+10%\n區間異動：+10.45%\n基準價格：US$3.5538062\n24H：+5.46%\n4H RSI：40.68\n日線 RSI：26.66\n週線 RSI：44.04\n成交量：2.39×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/uniswap\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AUNIUSDT\n\nBICO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0076218167\n幅度級距：+10%\n區間異動：+10.27%\n基準價格：US$0.0069117471\n24H：+6.17%\n4H RSI：30.96\n日線 RSI：23.05\n週線 RSI：38.91\n成交量：1.35×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/biconomy\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABICOUSD\n\nALICE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.078359474\n幅度級距：+10%\n區間異動：+10.21%\n基準價格：US$0.071098108\n24H：+5.83%\n4H RSI：37.77\n日線 RSI：23.86\n週線 RSI：37.52\n成交量：0.96×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/my-neighbor-alice\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AALICEUSDT\n\nXDC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.024698277\n幅度級距：+10%\n區間異動：+10.21%\n基準價格：US$0.022410093\n24H：+8.96%\n4H RSI：50.50\n日線 RSI：28.63\n週線 RSI：36.79\n成交量：2.15×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/xdce-crowd-sale\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AXDCUSDT\n\nDOT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.52026757\n幅度級距：+10%\n區間異動：+10.18%\n基準價格：US$0.47217854\n24H：+6.11%\n4H RSI：35.56\n日線 RSI：20.45\n週線 RSI：33.19\n成交量：2.73×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/polkadot\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ADOTUSDT\n\nACH｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0030257454\n幅度級距：+10%\n區間異動：+10.16%\n基準價格：US$0.0027466038\n24H：+6.63%\n4H RSI：38.97\n日線 RSI：20.71\n週線 RSI：32.15\n成交量：1.56×｜ELEVATED\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/alchemy-pay\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AACHUSD\n\nCHZ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0071233132\n幅度級距：+10%\n區間異動：+10.15%\n基準價格：US$0.0064668588\n24H：+6.51%\n4H RSI：37.64\n日線 RSI：23.26\n週線 RSI：26.51\n成交量：2.24×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chiliz\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACHZUSDT\n\nBIO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.01153261\n幅度級距：+10%\n區間異動：+10.14%\n基準價格：US$0.010470582\n24H：+5.90%\n4H RSI：36.17\n日線 RSI：21.15\n週線 RSI：32.75\n成交量：1.41×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bio-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ABIOUSD\n\nFTT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.14524415\n幅度級距：+10%\n區間異動：+10.11%\n基準價格：US$0.13191306\n24H：+0.89%\n4H RSI：31.84\n日線 RSI：21.23\n週線 RSI：33.74\n成交量：0.98×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ftx-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AFTTUSDT",
       "batch_id": "ntf_14d27ddb4e5af71c9edea5ef8a50e94f",
