@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T02:18:21.213885Z",
+  "updated_at_utc": "2026-12-06T02:32:48.975073Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -84088,6 +84088,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_e8f1d291de0957e757d2ef2bd4e716b3": {
+      "notification_id": "ntf_e8f1d291de0957e757d2ef2bd4e716b3",
+      "run_id": "20261206T023131Z_5c08e47e",
+      "created_at_utc": "2026-12-06T02:32:48.973635Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T023131Z_5c08e47e\n資料來源：CoinGecko＋公開現貨交易所\n\nAVA｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0060061277\n幅度級距：+20%\n區間異動：+20.86%\n基準價格：US$0.004969656\n24H：+16.15%\n4H RSI：29.88\n日線 RSI：33.96\n週線 RSI：49.50\n成交量：0.95×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ava-ai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AAVAUSDT",
+      "batch_id": "ntf_e8f1d291de0957e757d2ef2bd4e716b3",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "94618f46e76b225424cdc3c2be845de167ab1c1d735c7db3233969e8d212309e",
+      "alert_ranges": [
+        {
+          "symbol": "AVA",
+          "direction": "UP",
+          "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 4
     }
   }
 }
