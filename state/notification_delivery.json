@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T11:50:04.306974Z",
+  "updated_at_utc": "2026-12-06T11:50:07.225238Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -85269,13 +85269,13 @@
       "notification_id": "ntf_99fa6faebbd872892cf302a916e4c131",
       "run_id": "20261206T114630Z_b8211fbf",
       "created_at_utc": "2026-12-06T11:50:04.305394Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-06T11:50:07.225211Z",
       "event_count": 4,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T114630Z_b8211fbf\n資料來源：CoinGecko＋公開現貨交易所\n\nMAVIA｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.018127632\n幅度級距：+20%\n區間異動：+20.17%\n基準價格：US$0.015084728\n24H：+13.52%\n4H RSI：35.85\n日線 RSI：26.20\n週線 RSI：33.04\n成交量：53.17×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/heroes-of-mavia\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AMAVIAUSDT\n\nSNX｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.11326945\n幅度級距：+10%\n區間異動：+11.05%\n基準價格：US$0.10200102\n24H：+4.84%\n4H RSI：31.52\n日線 RSI：25.09\n週線 RSI：30.03\n成交量：14.44×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/havven\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ASNXUSDT\n\nBIO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.011527783\n幅度級距：+10%\n區間異動：+10.10%\n基準價格：US$0.010470582\n24H：+4.69%\n4H RSI：30.06\n日線 RSI：21.15\n週線 RSI：32.75\n成交量：1.45×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bio-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ABIOUSD\n\nRVN｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00060067634\n幅度級距：+10%\n區間異動：+10.10%\n基準價格：US$0.00054559436\n24H：+2.31%\n4H RSI：32.23\n日線 RSI：16.60\n週線 RSI：19.84\n成交量：1.01×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ravencoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARVNUSDT",
       "batch_id": "ntf_99fa6faebbd872892cf302a916e4c131",
