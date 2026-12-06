@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T11:20:18.119671Z",
+  "updated_at_utc": "2026-12-06T11:34:41.601917Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -85213,6 +85213,57 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_d3e895b46729e22ff20e6acaeb426676": {
+      "notification_id": "ntf_d3e895b46729e22ff20e6acaeb426676",
+      "run_id": "20261206T113136Z_d4c29a0f",
+      "created_at_utc": "2026-12-06T11:34:41.599880Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 6,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T113136Z_d4c29a0f\n資料來源：CoinGecko＋公開現貨交易所\n\nPEPE｜層級升高\n觸發：由近24H低點上漲\n價格：US$3.2449146e-06\n幅度級距：+20%\n區間異動：+20.49%\n基準價格：US$2.6930481e-06\n24H：+16.11%\n4H RSI：49.35\n日線 RSI：33.60\n週線 RSI：43.53\n成交量：2.82×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pepe\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3APEPEUSDT\n\nBONK｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.8031114e-06\n幅度級距：+10%\n區間異動：+10.34%\n基準價格：US$1.6341138e-06\n24H：+3.98%\n4H RSI：37.87\n日線 RSI：28.99\n週線 RSI：31.61\n成交量：0.90×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bonk\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ABONKUSDT\n\nUNI｜再次觸發\n觸發：由近24H低點上漲\n價格：US$3.921286\n幅度級距：+10%\n區間異動：+10.34%\n基準價格：US$3.5538062\n24H：+3.07%\n4H RSI：38.82\n日線 RSI：26.66\n週線 RSI：44.04\n成交量：2.47×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/uniswap\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AUNIUSDT\n\nDOT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.52030511\n幅度級距：+10%\n區間異動：+10.19%\n基準價格：US$0.47217854\n24H：+4.62%\n4H RSI：32.34\n日線 RSI：20.45\n週線 RSI：33.19\n成交量：2.81×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/polkadot\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ADOTUSDT\n\nONDO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.22941662\n幅度級距：+10%\n區間異動：+10.09%\n基準價格：US$0.20839649\n24H：+3.76%\n4H RSI：34.86\n日線 RSI：20.08\n週線 RSI：39.52\n成交量：1.07×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ondo-finance\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AONDOUSD\n\nIO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.06973362\n幅度級距：+10%\n區間異動：+10.08%\n基準價格：US$0.063349596\n24H：+1.49%\n4H RSI：28.10\n日線 RSI：18.29\n週線 RSI：36.86\n成交量：1.61×｜ELEVATED\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/io\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AIOUSD",
+      "batch_id": "ntf_d3e895b46729e22ff20e6acaeb426676",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "0a8fa8fb26ed6c465a9823077338a7b6236d9cb5cba334556d5792b8c3ebc45e",
+      "alert_ranges": [
+        {
+          "symbol": "PEPE",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "BONK",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "UNI",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "DOT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ONDO",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "IO",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 4
     }
   }
 }
