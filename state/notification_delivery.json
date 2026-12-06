@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T07:02:57.803433Z",
+  "updated_at_utc": "2026-12-06T07:18:11.313184Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -84541,6 +84541,32 @@
         }
       ],
       "repeat_suppressed_count": 3
+    },
+    "ntf_de43c4bac054660d3f55dc25c49608fa": {
+      "notification_id": "ntf_de43c4bac054660d3f55dc25c49608fa",
+      "run_id": "20261206T071626Z_30c97a7d",
+      "created_at_utc": "2026-12-06T07:18:11.311591Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T071626Z_30c97a7d\n資料來源：CoinGecko＋公開現貨交易所\n\nPYTH｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.04029161\n幅度級距：+10%\n區間異動：+10.22%\n基準價格：US$0.036556675\n24H：+0.45%\n4H RSI：40.31\n日線 RSI：31.12\n週線 RSI：43.64\n成交量：2.31×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pyth-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3APYTHUSD",
+      "batch_id": "ntf_de43c4bac054660d3f55dc25c49608fa",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "ed18444c5aa912aa9d331b2b16f3f69c851b08b4fa80e5fb2d38c6db7691cd5e",
+      "alert_ranges": [
+        {
+          "symbol": "PYTH",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
