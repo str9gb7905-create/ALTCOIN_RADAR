@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T06:32:57.695621Z",
+  "updated_at_utc": "2026-12-06T06:48:17.835467Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -84479,6 +84479,32 @@
       "alert_ranges": [
         {
           "symbol": "IOST",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_ef20263c853d60248a7e8879e9ced893": {
+      "notification_id": "ntf_ef20263c853d60248a7e8879e9ced893",
+      "run_id": "20261206T064640Z_bf8204ad",
+      "created_at_utc": "2026-12-06T06:48:17.833267Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T064640Z_bf8204ad\n資料來源：CoinGecko＋公開現貨交易所\n\nMETIS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.7885862\n幅度級距：+10%\n區間異動：+10.56%\n基準價格：US$1.6177563\n24H：+2.02%\n4H RSI：39.76\n日線 RSI：26.40\n週線 RSI：37.36\n成交量：1.00×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/metis-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AMETISUSD",
+      "batch_id": "ntf_ef20263c853d60248a7e8879e9ced893",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "f3c7167a553e73d92fd49c55d9ac12b51d772db8036d037daf47effce254e495",
+      "alert_ranges": [
+        {
+          "symbol": "METIS",
           "direction": "UP",
           "level": 10
         }
