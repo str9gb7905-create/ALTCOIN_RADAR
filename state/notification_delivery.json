@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T22:34:41.996070Z",
+  "updated_at_utc": "2026-12-06T22:49:11.100668Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -87124,6 +87124,32 @@
           "symbol": "BOME",
           "direction": "UP",
           "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_ccbd0374a542476449f6e0b55d1430c6": {
+      "notification_id": "ntf_ccbd0374a542476449f6e0b55d1430c6",
+      "run_id": "20261206T224644Z_048f2d77",
+      "created_at_utc": "2026-12-06T22:49:11.098884Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T224644Z_048f2d77\n資料來源：CoinGecko＋公開現貨交易所\n\nAVA｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.016979997\n幅度級距：+220%\n區間異動：+223.43%\n基準價格：US$0.0052500358\n24H：+232.54%\n4H RSI：41.03\n日線 RSI：33.71\n週線 RSI：48.01\n成交量：3.07×｜STRONG\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ava-ai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AAVAUSD",
+      "batch_id": "ntf_ccbd0374a542476449f6e0b55d1430c6",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "3151f64349d952d1b15c18ab977c1d1489aa8796ffbb43247e8990e76e94e782",
+      "alert_ranges": [
+        {
+          "symbol": "AVA",
+          "direction": "UP",
+          "level": 220
         }
       ],
       "repeat_suppressed_count": 1
