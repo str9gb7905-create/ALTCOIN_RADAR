@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T03:48:35.261911Z",
+  "updated_at_utc": "2026-12-06T04:03:18.364449Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -84339,6 +84339,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_6fd9b62bff1ad9bc4905263f620d6c8a": {
+      "notification_id": "ntf_6fd9b62bff1ad9bc4905263f620d6c8a",
+      "run_id": "20261206T040136Z_9c7efdb5",
+      "created_at_utc": "2026-12-06T04:03:18.362992Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T040136Z_9c7efdb5\n資料來源：CoinGecko＋公開現貨交易所\n\nAGI｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0023585419\n幅度級距：+10%\n區間異動：+10.07%\n基準價格：US$0.002142684\n24H：+9.35%\n4H RSI：34.54\n日線 RSI：24.48\n週線 RSI：34.70\n成交量：0.96×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/delysium\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAGIUSDT",
+      "batch_id": "ntf_6fd9b62bff1ad9bc4905263f620d6c8a",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "a0514af9c7ef3b3c3fc8b7d4dc1df2912618eb0e13bee4df717ac29982d04d7d",
+      "alert_ranges": [
+        {
+          "symbol": "AGI",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
