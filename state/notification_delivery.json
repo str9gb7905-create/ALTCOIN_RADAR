@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T15:22:30.906072Z",
+  "updated_at_utc": "2026-12-06T15:38:11.203348Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -86258,6 +86258,87 @@
         }
       ],
       "repeat_suppressed_count": 3
+    },
+    "ntf_de47617c87d76878b84656c1d4770efe": {
+      "notification_id": "ntf_de47617c87d76878b84656c1d4770efe",
+      "run_id": "20261206T153145Z_83fe774b",
+      "created_at_utc": "2026-12-06T15:38:11.200285Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 13,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T153145Z_83fe774b\n資料來源：CoinGecko＋公開現貨交易所\n\nGALA｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0012423092\n幅度級距：+20%\n區間異動：+21.19%\n基準價格：US$0.0010250652\n24H：+19.36%\n4H RSI：43.46\n日線 RSI：32.11\n週線 RSI：31.34\n成交量：1.51×｜ELEVATED\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/gala\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AGALAUSD\n\nVTHO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00034662786\n幅度級距：+10%\n區間異動：+11.92%\n基準價格：US$0.00030970283\n24H：+8.12%\n4H RSI：37.85\n日線 RSI：21.75\n週線 RSI：39.57\n成交量：1.65×｜ELEVATED\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vethor-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AVTHOUSD\n\nADA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.12987736\n幅度級距：+10%\n區間異動：+11.91%\n基準價格：US$0.11605175\n24H：+9.66%\n4H RSI：38.71\n日線 RSI：26.44\n週線 RSI：35.17\n成交量：6.72×｜STRONG\n背離：NONE\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/cardano\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AADAUSDT\n\nMAV｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.005447627\n幅度級距：+10%\n區間異動：+10.82%\n基準價格：US$0.0049155704\n24H：+8.90%\n4H RSI：32.84\n日線 RSI：24.95\n週線 RSI：29.48\n成交量：0.95×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/maverick-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AMAVUSDT\n\nBTC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$46715.792\n幅度級距：+10%\n區間異動：+10.68%\n基準價格：US$42206.862\n24H：+8.97%\n4H RSI：33.69\n日線 RSI：11.48\n週線 RSI：35.50\n成交量：2.11×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bitcoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABTCUSDC\n\nIOTX｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0018688149\n幅度級距：+10%\n區間異動：+10.51%\n基準價格：US$0.0016910813\n24H：+9.37%\n4H RSI：33.36\n日線 RSI：24.00\n週線 RSI：33.52\n成交量：1.04×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/iotex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AIOTXUSDT\n\nAKT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.3970226\n幅度級距：+10%\n區間異動：+10.37%\n基準價格：US$0.35971015\n24H：+7.81%\n4H RSI：37.59\n日線 RSI：27.14\n週線 RSI：44.00\n成交量：1.13×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/akash-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAKTUSD\n\nXRP｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.78222163\n幅度級距：+10%\n區間異動：+10.35%\n基準價格：US$0.70884021\n24H：+8.97%\n4H RSI：32.90\n日線 RSI：18.20\n週線 RSI：34.48\n成交量：1.70×｜ELEVATED\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ripple\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AXRPUSD\n\nWAXP｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0028107368\n幅度級距：+10%\n區間異動：+10.13%\n基準價格：US$0.0025522641\n24H：+8.69%\n4H RSI：39.45\n日線 RSI：21.03\n週線 RSI：33.56\n成交量：0.98×｜NORMAL\n背離：DAILY_BEARISH, WEEKLY_BULLISH\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wax\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWAXPUSDT\n\nLINK｜再次觸發\n觸發：由近24H低點上漲\n價格：US$7.6422445\n幅度級距：+10%\n區間異動：+10.08%\n基準價格：US$6.9421745\n24H：+7.78%\n4H RSI：35.35\n日線 RSI：24.25\n週線 RSI：41.96\n成交量：1.91×｜ELEVATED\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chainlink\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ALINKUSD\n\nQNT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$118.43684\n幅度級距：+10%\n區間異動：+10.05%\n基準價格：US$107.61914\n24H：+7.27%\n4H RSI：36.88\n日線 RSI：27.25\n週線 RSI：52.84\n成交量：1.31×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/quant-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AQNTUSD\n\nMANTA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.027061002\n幅度級距：+10%\n區間異動：+10.04%\n基準價格：US$0.02459268\n24H：+8.98%\n4H RSI：36.67\n日線 RSI：19.39\n週線 RSI：31.70\n成交量：1.02×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/manta-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AMANTAUSDT",
+      "batch_id": "ntf_de47617c87d76878b84656c1d4770efe",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "514d7f8bab7c0686e4f7e97a2acf317e96e02451ca71ddbde9425d434aee8b11",
+      "alert_ranges": [
+        {
+          "symbol": "GALA",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "VTHO",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ADA",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "MAV",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "BTC",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "IOTX",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "AKT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "XRP",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "WAXP",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "LINK",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "QNT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "MANTA",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 7
     }
   }
 }
