@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T21:34:13.336887Z",
+  "updated_at_utc": "2026-12-06T21:34:16.753345Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -87003,13 +87003,13 @@
       "notification_id": "ntf_4699cbc74bc9b624c750b07a61280a57",
       "run_id": "20261206T213123Z_e23435e8",
       "created_at_utc": "2026-12-06T21:34:13.335279Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-06T21:34:16.753318Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T213123Z_e23435e8\n資料來源：CoinGecko＋公開現貨交易所\n\nMAV｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0056874783\n幅度級距：+10%\n區間異動：+12.50%\n基準價格：US$0.0050557074\n24H：+12.25%\n4H RSI：41.58\n日線 RSI：33.34\n週線 RSI：27.10\n成交量：0.96×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/maverick-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AMAVUSDT\n\nS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.026051338\n幅度級距：+10%\n區間異動：+10.64%\n基準價格：US$0.023546019\n24H：+10.53%\n4H RSI：52.18\n日線 RSI：35.50\n週線 RSI：42.08\n成交量：2.42×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/sonic-3\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASUSD\n\nONE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00086644359\n幅度級距：+10%\n區間異動：+10.41%\n基準價格：US$0.00078472924\n24H：+8.12%\n4H RSI：49.56\n日線 RSI：36.29\n週線 RSI：43.52\n成交量：0.45×｜WEAK\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/harmony\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AONEUSDT",
       "batch_id": "ntf_4699cbc74bc9b624c750b07a61280a57",
