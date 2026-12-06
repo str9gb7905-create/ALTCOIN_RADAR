@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T03:03:07.682313Z",
+  "updated_at_utc": "2026-12-06T03:18:13.260619Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -84201,6 +84201,67 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_e5abe3dd45f113b0d28039436f8c6b37": {
+      "notification_id": "ntf_e5abe3dd45f113b0d28039436f8c6b37",
+      "run_id": "20261206T031633Z_06e6ba7b",
+      "created_at_utc": "2026-12-06T03:18:13.258946Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 8,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T031633Z_06e6ba7b\n資料來源：CoinGecko＋公開現貨交易所\n\nIOTA｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.02808415\n幅度級距：+20%\n區間異動：+20.23%\n基準價格：US$0.023359138\n24H：+14.84%\n4H RSI：45.28\n日線 RSI：34.57\n週線 RSI：33.58\n成交量：3.73×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/iota\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AIOTAUSDT\n\nW｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0072407984\n幅度級距：+10%\n區間異動：+11.27%\n基準價格：US$0.0065074693\n24H：+4.76%\n4H RSI：33.76\n日線 RSI：30.93\n週線 RSI：40.96\n成交量：1.08×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wormhole\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWUSDT\n\nPEAQ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.019560462\n幅度級距：+10%\n區間異動：+10.31%\n基準價格：US$0.017731641\n24H：+5.10%\n4H RSI：36.38\n日線 RSI：35.97\n週線 RSI：41.17\n成交量：1.17×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/peaq-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3APEAQUSDT\n\nRATS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$7.7139504e-06\n幅度級距：+10%\n區間異動：+10.29%\n基準價格：US$6.9945201e-06\n24H：-6.78%\n4H RSI：26.73\n日線 RSI：25.56\n週線 RSI：33.32\n成交量：2.18×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/rats\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARATSUSDT\n\nHYPE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$60.850878\n幅度級距：+10%\n區間異動：+10.22%\n基準價格：US$55.210737\n24H：+4.06%\n4H RSI：41.26\n日線 RSI：35.17\n週線 RSI：47.30\n成交量：2.29×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/hyperliquid\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AHYPEUSD\n\nMETIS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.7812186\n幅度級距：+10%\n區間異動：+10.10%\n基準價格：US$1.6177563\n24H：+3.24%\n4H RSI：36.31\n日線 RSI：26.40\n週線 RSI：37.36\n成交量：0.97×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/metis-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AMETISUSD\n\nNEAR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$2.8205518\n幅度級距：+10%\n區間異動：+10.09%\n基準價格：US$2.5621152\n24H：+3.15%\n4H RSI：42.68\n日線 RSI：38.89\n週線 RSI：48.63\n成交量：2.67×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/near\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ANEARUSDT\n\nLAT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.00036072803\n幅度級距：-10%\n區間異動：-10.01%\n基準價格：US$0.00040084758\n24H：-0.84%\n4H RSI：40.95\n日線 RSI：34.44\n週線 RSI：28.32\n成交量：0.93×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/platon-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3ALATUSDT",
+      "batch_id": "ntf_e5abe3dd45f113b0d28039436f8c6b37",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "9ec79f0cdb5043efc1c125f3bb46066f43c3537f44b8094742ac15eaaa0abe08",
+      "alert_ranges": [
+        {
+          "symbol": "IOTA",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "W",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "PEAQ",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "RATS",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "HYPE",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "METIS",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "NEAR",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "LAT",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
