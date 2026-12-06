@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T01:03:20.819387Z",
+  "updated_at_utc": "2026-12-06T01:03:24.379091Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -83883,13 +83883,13 @@
       "notification_id": "ntf_3e77f609b6f1045984eeeaf882632529",
       "run_id": "20261206T010142Z_1d2dd281",
       "created_at_utc": "2026-12-06T01:03:20.817033Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-06T01:03:24.379068Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T010142Z_1d2dd281\n資料來源：CoinGecko＋公開現貨交易所\n\nCPOOL｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.020131307\n幅度級距：+40%\n區間異動：+47.04%\n基準價格：US$0.013690861\n24H：+43.63%\n4H RSI：34.66\n日線 RSI：21.14\n週線 RSI：37.96\n成交量：1.77×｜ELEVATED\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/clearpool\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACPOOLUSD\n\nAVA｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.006000938\n幅度級距：+20%\n區間異動：+20.75%\n基準價格：US$0.004969656\n24H：+14.26%\n4H RSI：29.88\n日線 RSI：33.96\n週線 RSI：49.50\n成交量：0.97×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ava-ai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AAVAUSDT",
       "batch_id": "ntf_3e77f609b6f1045984eeeaf882632529",
