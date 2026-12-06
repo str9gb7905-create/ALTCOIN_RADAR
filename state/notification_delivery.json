@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T15:51:46.744127Z",
+  "updated_at_utc": "2026-12-06T16:23:15.787003Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -86365,6 +86365,67 @@
         },
         {
           "symbol": "PSG",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
+    },
+    "ntf_aaf9b643c17668196f68a1ff870daa8b": {
+      "notification_id": "ntf_aaf9b643c17668196f68a1ff870daa8b",
+      "run_id": "20261206T161641Z_101fd6ed",
+      "created_at_utc": "2026-12-06T16:23:15.784254Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 11,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T161641Z_101fd6ed\n資料來源：CoinGecko＋公開現貨交易所\n\nBOME｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.00041046284\n幅度級距：+20%\n區間異動：+21.44%\n基準價格：US$0.00033799966\n24H：+20.44%\n4H RSI：42.01\n日線 RSI：30.83\n週線 RSI：40.48\n成交量：1.29×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/book-of-meme\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ABOMEUSDT\n\nZIL｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.00074844173\n幅度級距：+20%\n區間異動：+21.15%\n基準價格：US$0.00061776762\n24H：+21.02%\n4H RSI：46.57\n日線 RSI：23.17\n週線 RSI：28.04\n成交量：0.66×｜WEAK / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/zilliqa\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AZILUSDT\n\nVTHO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00034400273\n幅度級距：+10%\n區間異動：+11.08%\n基準價格：US$0.00030970283\n24H：+9.92%\n4H RSI：40.57\n日線 RSI：21.75\n週線 RSI：39.57\n成交量：1.66×｜ELEVATED\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vethor-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AVTHOUSD\n\nWAXP｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0028346527\n幅度級距：+10%\n區間異動：+10.91%\n基準價格：US$0.0025558994\n24H：+10.89%\n4H RSI：43.93\n日線 RSI：21.03\n週線 RSI：33.56\n成交量：0.98×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：DAILY_BEARISH, WEEKLY_BULLISH\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wax\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWAXPUSDT\n\nFLOW｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.011493346\n幅度級距：+10%\n區間異動：+10.86%\n基準價格：US$0.010367132\n24H：+11.20%\n4H RSI：34.47\n日線 RSI：17.92\n週線 RSI：31.29\n成交量：0.90×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/flow\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AFLOWUSD\n\nQTUM｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.57573127\n幅度級距：+10%\n區間異動：+10.34%\n基準價格：US$0.5217728\n24H：+9.88%\n4H RSI：45.64\n日線 RSI：30.47\n週線 RSI：38.07\n成交量：4.42×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/qtum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AQTUMUSD\n\nLINK｜再次觸發\n觸發：由近24H低點上漲\n價格：US$7.6825161\n幅度級距：+10%\n區間異動：+10.30%\n基準價格：US$6.9648634\n24H：+10.18%\n4H RSI：41.72\n日線 RSI：24.25\n週線 RSI：41.96\n成交量：1.88×｜ELEVATED\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chainlink\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ALINKUSD\n\nBTC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$46682.662\n幅度級距：+10%\n區間異動：+10.15%\n基準價格：US$42379.812\n24H：+10.01%\n4H RSI：39.94\n日線 RSI：11.48\n週線 RSI：35.50\n成交量：2.04×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bitcoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABTCUSDC",
+      "batch_id": "ntf_aaf9b643c17668196f68a1ff870daa8b",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "5b53305b079b5845b504c5c95477cbc0c33ed5ed17b26cf3d8593b16e8b0da57",
+      "alert_ranges": [
+        {
+          "symbol": "BOME",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "ZIL",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "VTHO",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "WAXP",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "FLOW",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "QTUM",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "LINK",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "BTC",
           "direction": "UP",
           "level": 10
         }
