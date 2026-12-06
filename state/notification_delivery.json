@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T10:49:58.763149Z",
+  "updated_at_utc": "2026-12-06T11:05:41.010424Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -85136,6 +85136,42 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_54845310b4a25b58969dcbbe7555d76f": {
+      "notification_id": "ntf_54845310b4a25b58969dcbbe7555d76f",
+      "run_id": "20261206T110143Z_a5510f0f",
+      "created_at_utc": "2026-12-06T11:05:41.008544Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261206T110143Z_a5510f0f\n資料來源：CoinGecko＋公開現貨交易所\n\nTRUMP｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.74750813\n幅度級距：+10%\n區間異動：+10.62%\n基準價格：US$0.6757658\n24H：+1.09%\n4H RSI：47.28\n日線 RSI：36.03\n週線 RSI：27.95\n成交量：1.11×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/official-trump\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ATRUMPUSDT\n\nCHR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.010272081\n幅度級距：+10%\n區間異動：+10.12%\n基準價格：US$0.0093284493\n24H：+3.15%\n4H RSI：27.41\n日線 RSI：27.45\n週線 RSI：36.75\n成交量：1.02×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chromaway\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACHRUSDT\n\nSNX｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.11224642\n幅度級距：+10%\n區間異動：+10.04%\n基準價格：US$0.10200102\n24H：+2.86%\n4H RSI：31.52\n日線 RSI：25.09\n週線 RSI：30.03\n成交量：14.50×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/havven\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ASNXUSDT",
+      "batch_id": "ntf_54845310b4a25b58969dcbbe7555d76f",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "5008b2ca262868ee44c2b841547c061cea19205e5c5825eaa44f7333f28dcd98",
+      "alert_ranges": [
+        {
+          "symbol": "TRUMP",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "CHR",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "SNX",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
