@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-07T21:32:36.871505Z",
+  "updated_at_utc": "2026-12-07T21:32:39.959215Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -88794,13 +88794,13 @@
       "notification_id": "ntf_cd9cf3182bce4fc6e3bc8c9b60ef6fa9",
       "run_id": "20261207T213152Z_c6a6cdfc",
       "created_at_utc": "2026-12-07T21:32:36.869134Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-07T21:32:39.959192Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261207T213152Z_c6a6cdfc\n資料來源：CoinGecko＋公開現貨交易所\n\nHFT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0026226988\n幅度級距：-10%\n區間異動：-10.21%\n基準價格：US$0.0029207834\n24H：-0.34%\n4H RSI：42.84\n日線 RSI：29.74\n週線 RSI：32.14\n成交量：2.37×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/hashflow\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AHFTUSD\n\nA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.056365756\n幅度級距：+10%\n區間異動：+10.06%\n基準價格：US$0.051213496\n24H：+9.24%\n4H RSI：52.45\n日線 RSI：30.66\n週線 RSI：34.89\n成交量：6.43×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vaulta\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AAUSDT",
       "batch_id": "ntf_cd9cf3182bce4fc6e3bc8c9b60ef6fa9",
