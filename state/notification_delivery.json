@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-07T11:48:01.115963Z",
+  "updated_at_utc": "2026-12-07T11:48:04.978964Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -88421,13 +88421,13 @@
       "notification_id": "ntf_5214e99c7f10a61c7764d4cfe3f38c27",
       "run_id": "20261207T114657Z_5dae0b09",
       "created_at_utc": "2026-12-07T11:48:01.113998Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-07T11:48:04.978940Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261207T114657Z_5dae0b09\n資料來源：CoinGecko＋公開現貨交易所\n\nCHEX｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0073205778\n幅度級距：+20%\n區間異動：+20.01%\n基準價格：US$0.0061001267\n24H：+19.82%\n4H RSI：68.30\n日線 RSI：36.10\n週線 RSI：37.27\n成交量：2.93×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chex-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ACHEXUSDT\n\nPEAQ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.022115144\n幅度級距：+10%\n區間異動：+10.20%\n基準價格：US$0.02006866\n24H：+10.49%\n4H RSI：63.26\n日線 RSI：44.52\n週線 RSI：41.79\n成交量：1.30×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/peaq-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3APEAQUSDT",
       "batch_id": "ntf_5214e99c7f10a61c7764d4cfe3f38c27",
