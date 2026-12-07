@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-07T08:49:03.909497Z",
+  "updated_at_utc": "2026-12-07T09:03:45.264622Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -88250,6 +88250,37 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_d992d5bebbc901dcc62e2c09b34712df": {
+      "notification_id": "ntf_d992d5bebbc901dcc62e2c09b34712df",
+      "run_id": "20261207T090145Z_480a439f",
+      "created_at_utc": "2026-12-07T09:03:45.262167Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261207T090145Z_480a439f\n資料來源：CoinGecko＋公開現貨交易所\n\nCHEX｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0071437723\n幅度級距：+20%\n區間異動：+21.00%\n基準價格：US$0.0059038434\n24H：+20.87%\n4H RSI：67.55\n日線 RSI：36.66\n週線 RSI：36.92\n成交量：2.95×｜STRONG\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chex-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACHEXUSD\n\nLNQ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0041797936\n幅度級距：+10%\n區間異動：+10.35%\n基準價格：US$0.0037876442\n24H：+11.31%\n4H RSI：51.50\n日線 RSI：27.83\n週線 RSI：41.89\n成交量：1.70×｜ELEVATED\n背離：NONE\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/linqai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3ALNQUSDT",
+      "batch_id": "ntf_d992d5bebbc901dcc62e2c09b34712df",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "45cc63fc830dd9ce5f2c4df6cc718346417bd98b4a63594765160c33a8b42056",
+      "alert_ranges": [
+        {
+          "symbol": "CHEX",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "LNQ",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 3
     }
   }
 }
