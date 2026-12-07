@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-07T02:03:39.479555Z",
+  "updated_at_utc": "2026-12-07T02:18:38.715472Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -87458,6 +87458,62 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_775144a8747ea11ffd17c41ae8e908fd": {
+      "notification_id": "ntf_775144a8747ea11ffd17c41ae8e908fd",
+      "run_id": "20261207T021631Z_604933ab",
+      "created_at_utc": "2026-12-07T02:18:38.713400Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 10,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261207T021631Z_604933ab\n資料來源：CoinGecko＋公開現貨交易所\n\nCKB｜方向改變\n觸發：由近24H低點上漲\n價格：US$0.0016258634\n幅度級距：+10%\n區間異動：+18.50%\n基準價格：US$0.001372016\n24H：-3.69%\n4H RSI：60.42\n日線 RSI：64.40\n週線 RSI：53.69\n成交量：52.30×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/nervos-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ACKBUSDT\n\nPIXEL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0024455406\n幅度級距：+10%\n區間異動：+10.79%\n基準價格：US$0.0022074628\n24H：+10.09%\n4H RSI：44.53\n日線 RSI：32.44\n週線 RSI：28.62\n成交量：1.00×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pixels\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3APIXELUSDT\n\nIOTA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.029327651\n幅度級距：+10%\n區間異動：+10.67%\n基準價格：US$0.026500543\n24H：+4.10%\n4H RSI：52.75\n日線 RSI：40.52\n週線 RSI：35.61\n成交量：2.05×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/iota\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AIOTAUSDT\n\nFLOCK｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.022810211\n幅度級距：+10%\n區間異動：+10.58%\n基準價格：US$0.020626859\n24H：+10.38%\n4H RSI：43.84\n日線 RSI：31.86\n週線 RSI：37.97\n成交量：0.79×｜WEAK / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/flock-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AFLOCKUSD\n\nTFUEL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0057822116\n幅度級距：+10%\n區間異動：+10.46%\n基準價格：US$0.0052346359\n24H：+6.17%\n4H RSI：43.40\n日線 RSI：34.29\n週線 RSI：27.11\n成交量：0.98×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/theta-fuel\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ATFUELUSDT\n\nGLMR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0049703636\n幅度級距：+10%\n區間異動：+10.46%\n基準價格：US$0.0044998965\n24H：+10.14%\n4H RSI：44.96\n日線 RSI：31.89\n週線 RSI：34.11\n成交量：0.97×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/moonbeam\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AGLMRUSD\n\nNEIRO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$4.0759378e-05\n幅度級距：+10%\n區間異動：+10.17%\n基準價格：US$3.6997574e-05\n24H：+9.83%\n4H RSI：45.17\n日線 RSI：33.57\n週線 RSI：34.27\n成交量：1.53×｜ELEVATED\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/neiro-3\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ANEIROUSD",
+      "batch_id": "ntf_775144a8747ea11ffd17c41ae8e908fd",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "fc7a4c3075cabd7e6b1915ec72c5e618e38f07aff3bb451e2afcdf9b0fcf8e63",
+      "alert_ranges": [
+        {
+          "symbol": "CKB",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "PIXEL",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "IOTA",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "FLOCK",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "TFUEL",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "GLMR",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "NEIRO",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 7
     }
   }
 }
