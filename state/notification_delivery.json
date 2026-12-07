@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-07T21:32:43.213211Z",
+  "updated_at_utc": "2026-12-07T22:02:17.153822Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -88820,6 +88820,32 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_24508924b5a2b40736b57409df1097a7": {
+      "notification_id": "ntf_24508924b5a2b40736b57409df1097a7",
+      "run_id": "20261207T220123Z_0fd907fc",
+      "created_at_utc": "2026-12-07T22:02:17.152580Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261207T220123Z_0fd907fc\n資料來源：CoinGecko＋公開現貨交易所\n\nPORTAL｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.011513298\n幅度級距：+20%\n區間異動：+21.67%\n基準價格：US$0.0094625159\n24H：+15.37%\n4H RSI：54.91\n日線 RSI：42.79\n週線 RSI：39.09\n成交量：1.03×｜NORMAL\n背離：NONE\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/portal-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3APORTALUSDT",
+      "batch_id": "ntf_24508924b5a2b40736b57409df1097a7",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "ac37319ee8a35ac12b4a7aa107e80f31e8d72ac0617b321613dda661d096a893",
+      "alert_ranges": [
+        {
+          "symbol": "PORTAL",
+          "direction": "UP",
+          "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
