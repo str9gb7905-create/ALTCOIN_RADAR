@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-07T12:32:48.879122Z",
+  "updated_at_utc": "2026-12-07T13:47:48.229103Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -88478,6 +88478,32 @@
         },
         {
           "symbol": "ACT",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_1acd06e0e1eddaa2cc55116e25adeb4b": {
+      "notification_id": "ntf_1acd06e0e1eddaa2cc55116e25adeb4b",
+      "run_id": "20261207T134632Z_7f03983f",
+      "created_at_utc": "2026-12-07T13:47:48.227495Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261207T134632Z_7f03983f\n資料來源：CoinGecko＋公開現貨交易所\n\nARB｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.10484692\n幅度級距：-10%\n區間異動：-10.12%\n基準價格：US$0.116654\n24H：-10.06%\n4H RSI：46.80\n日線 RSI：38.97\n週線 RSI：43.08\n成交量：1.19×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arbitrum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AARBUSDT",
+      "batch_id": "ntf_1acd06e0e1eddaa2cc55116e25adeb4b",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "7b5b46b8639b4fa044cda4f9699f014ddbdc879a4fe15604d09828c66f9ced3c",
+      "alert_ranges": [
+        {
+          "symbol": "ARB",
           "direction": "DOWN",
           "level": 10
         }
