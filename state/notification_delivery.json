@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-07T08:33:38.907583Z",
+  "updated_at_utc": "2026-12-07T08:33:42.534446Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -88203,13 +88203,13 @@
       "notification_id": "ntf_9329fa4c2e6027029b24b23df590c875",
       "run_id": "20261207T083153Z_77e142c2",
       "created_at_utc": "2026-12-07T08:33:38.905358Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-07T08:33:42.534424Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261207T083153Z_77e142c2\n資料來源：CoinGecko＋公開現貨交易所\n\nAPT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.36558403\n幅度級距：+10%\n區間異動：+10.04%\n基準價格：US$0.3322371\n24H：+10.09%\n4H RSI：54.63\n日線 RSI：37.08\n週線 RSI：32.10\n成交量：3.02×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/aptos\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAPTUSD",
       "batch_id": "ntf_9329fa4c2e6027029b24b23df590c875",
