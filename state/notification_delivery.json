@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-08T08:02:36.987790Z",
+  "updated_at_utc": "2026-12-08T08:02:40.401778Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -89572,13 +89572,13 @@
       "notification_id": "ntf_c8bca57e34e5ef91a3f634a5d827df91",
       "run_id": "20261208T080146Z_fad59dc0",
       "created_at_utc": "2026-12-08T08:02:36.985443Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-08T08:02:40.401757Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261208T080146Z_fad59dc0\n資料來源：CoinGecko＋公開現貨交易所\n\nCKB｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0015372777\n幅度級距：-20%\n區間異動：-20.96%\n基準價格：US$0.001944831\n24H：-9.17%\n4H RSI：57.36\n日線 RSI：68.01\n週線 RSI：53.69\n成交量：36.77×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/nervos-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ACKBUSDT",
       "batch_id": "ntf_c8bca57e34e5ef91a3f634a5d827df91",
