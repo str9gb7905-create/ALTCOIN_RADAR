@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-08T10:17:49.781640Z",
+  "updated_at_utc": "2026-12-08T10:32:52.403863Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -89800,6 +89800,32 @@
         },
         {
           "symbol": "WEN",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_e9d55b2eecefb7b13af634cbf7bd0a73": {
+      "notification_id": "ntf_e9d55b2eecefb7b13af634cbf7bd0a73",
+      "run_id": "20261208T103156Z_bdf3330f",
+      "created_at_utc": "2026-12-08T10:32:52.401979Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261208T103156Z_bdf3330f\n資料來源：CoinGecko＋公開現貨交易所\n\nBOME｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00046053505\n幅度級距：+10%\n區間異動：+11.16%\n基準價格：US$0.00041431272\n24H：+7.52%\n4H RSI：55.79\n日線 RSI：37.29\n週線 RSI：38.21\n成交量：0.92×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/book-of-meme\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ABOMEUSDT",
+      "batch_id": "ntf_e9d55b2eecefb7b13af634cbf7bd0a73",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "cccf64fefdb811a27b34c0b2e2fe20e3ae8fcb8234b6eb75289e38fb948c67b7",
+      "alert_ranges": [
+        {
+          "symbol": "BOME",
           "direction": "UP",
           "level": 10
         }
