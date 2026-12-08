@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-08T08:47:21.367224Z",
+  "updated_at_utc": "2026-12-08T08:47:24.261876Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -89650,13 +89650,13 @@
       "notification_id": "ntf_dbe3f44add18fbd0162acd0126bf716f",
       "run_id": "20261208T084639Z_87477f8e",
       "created_at_utc": "2026-12-08T08:47:21.365793Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-08T08:47:24.261852Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261208T084639Z_87477f8e\n資料來源：CoinGecko＋公開現貨交易所\n\nACT｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.011572661\n幅度級距：+20%\n區間異動：+25.00%\n基準價格：US$0.009258376\n24H：+24.77%\n4H RSI：70.50\n日線 RSI：57.61\n週線 RSI：47.43\n成交量：1.63×｜ELEVATED\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/act-i-the-ai-prophecy\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AACTUSDT\n\nWIN｜層級升高\n觸發：由近24H低點上漲\n價格：US$4.9842896e-05\n幅度級距：+20%\n區間異動：+21.16%\n基準價格：US$4.1138451e-05\n24H：+21.82%\n4H RSI：65.97\n日線 RSI：41.63\n週線 RSI：60.98\n成交量：48.12×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wink\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AWINUSD\n\nREZ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0024768057\n幅度級距：+10%\n區間異動：+11.58%\n基準價格：US$0.0022197189\n24H：+6.66%\n4H RSI：55.49\n日線 RSI：39.60\n週線 RSI：46.32\n成交量：0.68×｜WEAK\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/renzo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AREZUSD",
       "batch_id": "ntf_dbe3f44add18fbd0162acd0126bf716f",
