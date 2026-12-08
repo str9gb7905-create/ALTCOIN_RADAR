@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-08T10:17:46.134385Z",
+  "updated_at_utc": "2026-12-08T10:17:49.781640Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -89779,10 +89779,10 @@
       "notification_id": "ntf_54f33fc98d3eb3df48df572a9d9b4a26",
       "run_id": "20261208T101650Z_5428bcbc",
       "created_at_utc": "2026-12-08T10:17:42.286097Z",
-      "delivery_status": "SENDING",
-      "delivered_at_utc": null,
+      "delivery_status": "SUCCESS",
+      "delivered_at_utc": "2026-12-08T10:17:49.781594Z",
       "provider": "TELEGRAM",
-      "provider_message_id": null,
+      "provider_message_id": "3365",
       "error": null,
       "attempt_count": 1,
       "last_attempt_at_utc": "2026-12-08T10:17:46.134360Z",
