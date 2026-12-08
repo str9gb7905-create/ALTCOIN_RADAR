@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-08T06:17:41.552049Z",
+  "updated_at_utc": "2026-12-08T06:32:29.772147Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -89427,6 +89427,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_056c9a6fdacae84fb9ba04f6d8c0474e": {
+      "notification_id": "ntf_056c9a6fdacae84fb9ba04f6d8c0474e",
+      "run_id": "20261208T063138Z_096b0602",
+      "created_at_utc": "2026-12-08T06:32:29.770669Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261208T063138Z_096b0602\n資料來源：CoinGecko＋公開現貨交易所\n\nRAD｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.14406924\n幅度級距：+10%\n區間異動：+10.34%\n基準價格：US$0.13057111\n24H：+5.68%\n4H RSI：41.69\n日線 RSI：34.65\n週線 RSI：43.53\n成交量：1.03×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/radicle\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ARADUSD",
+      "batch_id": "ntf_056c9a6fdacae84fb9ba04f6d8c0474e",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "0c0aebbec66d4ce836b514b6c3f4ca69ae36833b90607c0a9344125609a6ec4d",
+      "alert_ranges": [
+        {
+          "symbol": "RAD",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
