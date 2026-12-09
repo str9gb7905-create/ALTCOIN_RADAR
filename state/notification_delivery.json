@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-09T06:32:29.701135Z",
+  "updated_at_utc": "2026-12-09T06:47:18.127693Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -90590,6 +90590,32 @@
         },
         {
           "symbol": "BOME",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_997c333df24959918a70d40433b63d6d": {
+      "notification_id": "ntf_997c333df24959918a70d40433b63d6d",
+      "run_id": "20261209T064641Z_5c575b3c",
+      "created_at_utc": "2026-12-09T06:47:18.126041Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261209T064641Z_5c575b3c\n資料來源：CoinGecko＋公開現貨交易所\n\nXPL｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.023672348\n幅度級距：-10%\n區間異動：-10.58%\n基準價格：US$0.026472264\n24H：-9.18%\n4H RSI：30.89\n日線 RSI：22.16\n週線 RSI：24.42\n成交量：2.06×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/plasma\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AXPLUSDT",
+      "batch_id": "ntf_997c333df24959918a70d40433b63d6d",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "ea9c9801684162d56543d766514b8e5972238ae39670241bc74b803f09bdb194",
+      "alert_ranges": [
+        {
+          "symbol": "XPL",
           "direction": "DOWN",
           "level": 10
         }
