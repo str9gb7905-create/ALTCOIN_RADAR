@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-09T13:02:38.495972Z",
+  "updated_at_utc": "2026-12-09T13:17:32.322872Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -90948,6 +90948,32 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_57a9362574d8b13bdb2d4629595e78e8": {
+      "notification_id": "ntf_57a9362574d8b13bdb2d4629595e78e8",
+      "run_id": "20261209T131650Z_54130e39",
+      "created_at_utc": "2026-12-09T13:17:32.320737Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261209T131650Z_54130e39\n資料來源：CoinGecko＋公開現貨交易所\n\nIOTX｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0050917267\n幅度級距：+170%\n區間異動：+170.65%\n基準價格：US$0.0018812911\n24H：+166.17%\n4H RSI：96.90\n日線 RSI：32.14\n週線 RSI：29.78\n成交量：102.44×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/iotex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AIOTXUSDT",
+      "batch_id": "ntf_57a9362574d8b13bdb2d4629595e78e8",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "6a955a8370493b214ea8456f4012224698bb3c0953a1c607d13b1aa36f61ec53",
+      "alert_ranges": [
+        {
+          "symbol": "IOTX",
+          "direction": "UP",
+          "level": 170
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
