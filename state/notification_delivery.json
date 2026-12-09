@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-09T21:47:33.331837Z",
+  "updated_at_utc": "2026-12-09T22:47:13.751769Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -91407,6 +91407,42 @@
           "symbol": "AGI",
           "direction": "UP",
           "level": 30
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_d5eb9ee6cf89d922becafc1ab16757e4": {
+      "notification_id": "ntf_d5eb9ee6cf89d922becafc1ab16757e4",
+      "run_id": "20261209T224633Z_7d7b44ee",
+      "created_at_utc": "2026-12-09T22:47:13.749848Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261209T224633Z_7d7b44ee\n資料來源：CoinGecko＋公開現貨交易所\n\nAGI｜方向改變\n觸發：由近24H高點下跌\n價格：US$0.0026473131\n幅度級距：-10%\n區間異動：-16.64%\n基準價格：US$0.0031755692\n24H：+12.29%\n4H RSI：47.87\n日線 RSI：28.33\n週線 RSI：32.73\n成交量：12.18×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/delysium\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAGIUSDT\n\nSTRK｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.044182561\n幅度級距：-10%\n區間異動：-11.31%\n基準價格：US$0.049819061\n24H：-9.62%\n4H RSI：42.52\n日線 RSI：58.55\n週線 RSI：41.55\n成交量：13.20×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASTRKUSD\n\nFET｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.086709616\n幅度級距：+10%\n區間異動：+11.16%\n基準價格：US$0.078003853\n24H：-2.66%\n4H RSI：36.35\n日線 RSI：23.76\n週線 RSI：36.06\n成交量：8.65×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/fetch-ai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AFETUSDT",
+      "batch_id": "ntf_d5eb9ee6cf89d922becafc1ab16757e4",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "08b991ca8b0d2981b1b2443203ed957f0e68c0658432ca273083d7c93e2bcee5",
+      "alert_ranges": [
+        {
+          "symbol": "AGI",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "STRK",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "FET",
+          "direction": "UP",
+          "level": 10
         }
       ],
       "repeat_suppressed_count": 0
