@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-09T15:17:39.874947Z",
+  "updated_at_utc": "2026-12-09T15:47:21.044811Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -91111,6 +91111,32 @@
       "part_index": 1,
       "part_count": 1,
       "source_digest": "5cbfc65755b320798cd299bb0015bc66efc05ecf9ded925c9f74ee4e4dca941a",
+      "alert_ranges": [
+        {
+          "symbol": "IO",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_5271929c3815f0708d02e5baad1bdc57": {
+      "notification_id": "ntf_5271929c3815f0708d02e5baad1bdc57",
+      "run_id": "20261209T154644Z_e5b22d03",
+      "created_at_utc": "2026-12-09T15:47:21.043306Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261209T154644Z_e5b22d03\n資料來源：CoinGecko＋公開現貨交易所\n\nIO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.07420435\n幅度級距：+10%\n區間異動：+10.73%\n基準價格：US$0.067011265\n24H：+10.59%\n4H RSI：38.94\n日線 RSI：21.45\n週線 RSI：36.82\n成交量：1.45×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/io\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AIOUSD",
+      "batch_id": "ntf_5271929c3815f0708d02e5baad1bdc57",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "e648ad350075cb0dbd5421f71b17b0b4a88a5126f9b457742e55e097e8aa4b88",
       "alert_ranges": [
         {
           "symbol": "IO",
