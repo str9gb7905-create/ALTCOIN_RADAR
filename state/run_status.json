@@ -1,7 +1,7 @@
 {
-  "run_id": "20261209T203133Z_b3f6d657",
-  "started_at_utc": "2026-12-09T20:31:33.690369Z",
-  "completed_at_utc": "2026-12-09T20:32:08.114290Z",
+  "run_id": "20261209T204636Z_48d3c882",
+  "started_at_utc": "2026-12-09T20:46:36.859781Z",
+  "completed_at_utc": "2026-12-09T20:47:05.474703Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -16,7 +16,7 @@
   "divergence_attempted": 7,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 34.423919,
+  "elapsed_seconds": 28.614924,
   "API_requests_total": 82,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,19 +30,19 @@
     "MEXC": 8,
     "OKX": 9
   },
-  "elapsed_stage_a": 0.839862,
-  "elapsed_radar_state": 0.148745,
-  "elapsed_stage_b": 19.262433,
-  "elapsed_divergence": 14.171486,
-  "elapsed_total": 34.423919,
+  "elapsed_stage_a": 0.735129,
+  "elapsed_radar_state": 0.114463,
+  "elapsed_stage_b": 15.720795,
+  "elapsed_divergence": 12.043339,
+  "elapsed_total": 28.614924,
   "asset_enrichment_seconds": {
-    "CKB": 2.069512,
-    "CPOOL": 0.398473,
-    "ENA": 3.513799,
-    "FIDA": 0.281458,
-    "GLMR": 2.036728,
-    "IOTX": 2.23752,
-    "STRK": 1.507397
+    "CKB": 1.257155,
+    "CPOOL": 0.587434,
+    "ENA": 2.741349,
+    "FIDA": 0.494881,
+    "GLMR": 1.326711,
+    "IOTX": 1.775316,
+    "STRK": 1.227324
   },
   "stale_lock_recovered": false
 }
