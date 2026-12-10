@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-10T18:47:19.352337Z",
+  "updated_at_utc": "2026-12-10T20:32:31.805752Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -92421,6 +92421,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_f8a3026934ba8980fb8d11e459da211c": {
+      "notification_id": "ntf_f8a3026934ba8980fb8d11e459da211c",
+      "run_id": "20261210T203201Z_b66ce8de",
+      "created_at_utc": "2026-12-10T20:32:31.803368Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261210T203201Z_b66ce8de\n資料來源：CoinGecko＋公開現貨交易所\n\nSKL｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0027630052\n幅度級距：+20%\n區間異動：+20.41%\n基準價格：US$0.0022947323\n24H：+21.03%\n4H RSI：70.32\n日線 RSI：31.80\n週線 RSI：30.97\n成交量：3.76×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/skale\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASKLUSD",
+      "batch_id": "ntf_f8a3026934ba8980fb8d11e459da211c",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "f2fe89f732fd1b37e3d54a94c1fe8032edb40212eb025441e14881449d6763f8",
+      "alert_ranges": [
+        {
+          "symbol": "SKL",
+          "direction": "UP",
+          "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
