@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-10T14:17:11.710666Z",
+  "updated_at_utc": "2026-12-10T14:17:15.964079Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -92104,13 +92104,13 @@
       "notification_id": "ntf_ec3c0cd933147bcaf12c4af0a949e1ca",
       "run_id": "20261210T141642Z_b19506d8",
       "created_at_utc": "2026-12-10T14:17:11.708920Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-10T14:17:15.964055Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261210T141642Z_b19506d8\n資料來源：CoinGecko＋公開現貨交易所\n\nCKB｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0014003224\n幅度級距：+10%\n區間異動：+11.31%\n基準價格：US$0.001258088\n24H：+2.85%\n4H RSI：47.03\n日線 RSI：56.23\n週線 RSI：52.07\n成交量：18.51×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/nervos-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACKBUSDT",
       "batch_id": "ntf_ec3c0cd933147bcaf12c4af0a949e1ca",
