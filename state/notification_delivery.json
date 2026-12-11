@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-11T15:32:18.195511Z",
+  "updated_at_utc": "2026-12-11T15:32:21.032696Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -93340,13 +93340,13 @@
       "notification_id": "ntf_eed070bd5780dbef1186122ab7bbd304",
       "run_id": "20261211T153119Z_b28e642d",
       "created_at_utc": "2026-12-11T15:32:18.194242Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-11T15:32:21.032672Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261211T153119Z_b28e642d\n資料來源：CoinGecko＋公開現貨交易所\n\nPEAQ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.020739595\n幅度級距：+10%\n區間異動：+14.65%\n基準價格：US$0.018088915\n24H：+5.04%\n4H RSI：34.84\n日線 RSI：38.51\n週線 RSI：41.79\n成交量：1.16×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/peaq-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3APEAQUSDT",
       "batch_id": "ntf_eed070bd5780dbef1186122ab7bbd304",
