@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-11T20:32:21.864037Z",
+  "updated_at_utc": "2026-12-11T20:32:24.854439Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -93496,13 +93496,13 @@
       "notification_id": "ntf_7ad06ac1e87f2fa3d667b4d195f72284",
       "run_id": "20261211T203150Z_18d8b88f",
       "created_at_utc": "2026-12-11T20:32:21.862626Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-11T20:32:24.854412Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261211T203150Z_18d8b88f\n資料來源：CoinGecko＋公開現貨交易所\n\nSYN｜方向改變\n觸發：由近24H高點下跌\n價格：US$0.067464867\n幅度級距：-20%\n區間異動：-20.70%\n基準價格：US$0.08507472\n24H：-12.63%\n4H RSI：50.87\n日線 RSI：36.30\n週線 RSI：40.27\n成交量：34.76×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/synapse-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASYNUSDT",
       "batch_id": "ntf_7ad06ac1e87f2fa3d667b4d195f72284",
