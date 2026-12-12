@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T14:32:56.022115Z",
+  "updated_at_utc": "2026-12-12T15:17:32.153227Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -94595,6 +94595,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_ba75cea1457e18ebbb458a4bf4c21fb7": {
+      "notification_id": "ntf_ba75cea1457e18ebbb458a4bf4c21fb7",
+      "run_id": "20261212T151654Z_c169f097",
+      "created_at_utc": "2026-12-12T15:17:32.150970Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261212T151654Z_c169f097\n資料來源：CoinGecko＋公開現貨交易所\n\nFUN｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0022998305\n幅度級距：-10%\n區間異動：-10.05%\n基準價格：US$0.0025569293\n24H：-6.65%\n4H RSI：51.02\n日線 RSI：46.94\n週線 RSI：31.04\n成交量：0.84×｜NORMAL\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/funfair\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AFUNUSD",
+      "batch_id": "ntf_ba75cea1457e18ebbb458a4bf4c21fb7",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "980af11ed40ddea637f5849b6b9f8b0acf7f848a93144597eaecbd8307f78958",
+      "alert_ranges": [
+        {
+          "symbol": "FUN",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
