@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T15:17:38.972581Z",
+  "updated_at_utc": "2026-12-12T16:32:41.637135Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -94621,6 +94621,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_1b18079b577b5bbba2544b762e61cedd": {
+      "notification_id": "ntf_1b18079b577b5bbba2544b762e61cedd",
+      "run_id": "20261212T163153Z_71ea1697",
+      "created_at_utc": "2026-12-12T16:32:41.634975Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261212T163153Z_71ea1697\n資料來源：CoinGecko＋公開現貨交易所\n\nBAR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.17646729\n幅度級距：+10%\n區間異動：+10.42%\n基準價格：US$0.15981631\n24H：+8.78%\n4H RSI：N/A\n日線 RSI：N/A\n週線 RSI：N/A\n成交量：1.02×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：None\nCoinGecko：\nhttps://www.coingecko.com/en/coins/fc-barcelona-fan-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=MEXC%3ABARUSDT",
+      "batch_id": "ntf_1b18079b577b5bbba2544b762e61cedd",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "2e3cd8e438551b73337377d9ddde7b6a7d1200dae8e79b808db02caf8f9b0f9c",
+      "alert_ranges": [
+        {
+          "symbol": "BAR",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
