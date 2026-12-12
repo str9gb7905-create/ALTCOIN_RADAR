@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T06:32:55.671202Z",
+  "updated_at_utc": "2026-12-12T06:47:16.047186Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -94002,6 +94002,32 @@
           "symbol": "FUN",
           "direction": "DOWN",
           "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_c98c9435c02a1804408601e863500c48": {
+      "notification_id": "ntf_c98c9435c02a1804408601e863500c48",
+      "run_id": "20261212T064623Z_b2490df2",
+      "created_at_utc": "2026-12-12T06:47:16.045782Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261212T064623Z_b2490df2\n資料來源：CoinGecko＋公開現貨交易所\n\nTFUEL｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0068906871\n幅度級距：+20%\n區間異動：+21.86%\n基準價格：US$0.0056546949\n24H：+20.06%\n4H RSI：85.16\n日線 RSI：38.05\n週線 RSI：25.27\n成交量：9.70×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/theta-fuel\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ATFUELUSDT",
+      "batch_id": "ntf_c98c9435c02a1804408601e863500c48",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "683e681f7e36bf5186e38f90999ab37c8f255d19f9da43a86f3de0ddfeea4597",
+      "alert_ranges": [
+        {
+          "symbol": "TFUEL",
+          "direction": "UP",
+          "level": 20
         }
       ],
       "repeat_suppressed_count": 0
