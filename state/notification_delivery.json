@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T14:02:54.796568Z",
+  "updated_at_utc": "2026-12-12T14:17:20.436849Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -94533,6 +94533,37 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_fa4957b6b1314dbbb153c529f9dd902d": {
+      "notification_id": "ntf_fa4957b6b1314dbbb153c529f9dd902d",
+      "run_id": "20261212T141639Z_7c86689b",
+      "created_at_utc": "2026-12-12T14:17:20.435041Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261212T141639Z_7c86689b\n資料來源：CoinGecko＋公開現貨交易所\n\nCITY｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.22984435\n幅度級距：+30%\n區間異動：+30.27%\n基準價格：US$0.17643741\n24H：+29.60%\n4H RSI：69.78\n日線 RSI：28.21\n週線 RSI：18.87\n成交量：78.48×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/manchester-city-fan-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ACITYUSDT\n\nIOTX｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0033342751\n幅度級距：-10%\n區間異動：-10.15%\n基準價格：US$0.0037107887\n24H：-5.13%\n4H RSI：49.23\n日線 RSI：61.24\n週線 RSI：29.78\n成交量：9.67×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/iotex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AIOTXUSDT",
+      "batch_id": "ntf_fa4957b6b1314dbbb153c529f9dd902d",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "18761ccf943f1766a251039f439e6b0f2c7a1a9ec0ad589a1f886a5031346e4c",
+      "alert_ranges": [
+        {
+          "symbol": "CITY",
+          "direction": "UP",
+          "level": 30
+        },
+        {
+          "symbol": "IOTX",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
