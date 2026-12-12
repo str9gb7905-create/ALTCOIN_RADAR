@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T20:47:34.931984Z",
+  "updated_at_utc": "2026-12-12T21:02:35.852313Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -94865,6 +94865,42 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_a93874fc5dda1d0e53fae7ac183b2c79": {
+      "notification_id": "ntf_a93874fc5dda1d0e53fae7ac183b2c79",
+      "run_id": "20261212T210137Z_9028acb0",
+      "created_at_utc": "2026-12-12T21:02:35.849297Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261212T210137Z_9028acb0\n資料來源：CoinGecko＋公開現貨交易所\n\nQNT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$126.11234\n幅度級距：+10%\n區間異動：+12.87%\n基準價格：US$111.73493\n24H：+11.27%\n4H RSI：62.47\n日線 RSI：32.56\n週線 RSI：48.29\n成交量：1.59×｜ELEVATED\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/quant-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AQNTUSDC\n\nSTORJ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.011054281\n幅度級距：+10%\n區間異動：+10.43%\n基準價格：US$0.01001033\n24H：+10.22%\n4H RSI：50.28\n日線 RSI：21.59\n週線 RSI：18.67\n成交量：1.02×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/storj\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASTORJUSDT\n\nPSG｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.25680426\n幅度級距：-10%\n區間異動：-10.03%\n基準價格：US$0.28542143\n24H：+2.21%\n4H RSI：59.05\n日線 RSI：37.88\n週線 RSI：21.04\n成交量：47.45×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/paris-saint-germain-fan-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3APSGUSDT",
+      "batch_id": "ntf_a93874fc5dda1d0e53fae7ac183b2c79",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "7258c9ad7f50b63a9e9f576496c014d6f47ec76c3e3985435a2ddb0e757477da",
+      "alert_ranges": [
+        {
+          "symbol": "QNT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "STORJ",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "PSG",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
