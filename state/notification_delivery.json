@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T12:18:00.091728Z",
+  "updated_at_utc": "2026-12-12T12:32:40.421631Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -94347,6 +94347,37 @@
         },
         {
           "symbol": "PSG",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_cc817305de6dee5e749590eab9356518": {
+      "notification_id": "ntf_cc817305de6dee5e749590eab9356518",
+      "run_id": "20261212T123135Z_c5b01b23",
+      "created_at_utc": "2026-12-12T12:32:40.419922Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261212T123135Z_c5b01b23\n資料來源：CoinGecko＋公開現貨交易所\n\nLAZIO｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.29711729\n幅度級距：+20%\n區間異動：+22.36%\n基準價格：US$0.24282621\n24H：+20.63%\n4H RSI：81.69\n日線 RSI：35.77\n週線 RSI：26.12\n成交量：0.97×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/lazio-fan-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ALAZIOUSDT\n\nSANTOS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.30666549\n幅度級距：+10%\n區間異動：+10.00%\n基準價格：US$0.27877652\n24H：+9.44%\n4H RSI：68.66\n日線 RSI：34.36\n週線 RSI：25.09\n成交量：1.02×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/santos-fc-fan-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASANTOSUSDT",
+      "batch_id": "ntf_cc817305de6dee5e749590eab9356518",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "e84c11613adb4ccbad2858fcb197397034f6c3f634cf2ba79200293ee19edbfa",
+      "alert_ranges": [
+        {
+          "symbol": "LAZIO",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "SANTOS",
           "direction": "UP",
           "level": 10
         }
