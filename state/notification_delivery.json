@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T01:32:27.536163Z",
+  "updated_at_utc": "2026-12-12T02:02:16.672047Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -93778,6 +93778,32 @@
         {
           "symbol": "FUN",
           "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_f3a0da6719f0f2e0d654feb02b40a856": {
+      "notification_id": "ntf_f3a0da6719f0f2e0d654feb02b40a856",
+      "run_id": "20261212T020121Z_2693cc5d",
+      "created_at_utc": "2026-12-12T02:02:16.670847Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261212T020121Z_2693cc5d\n資料來源：CoinGecko＋公開現貨交易所\n\nBIO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.012473298\n幅度級距：-10%\n區間異動：-10.05%\n基準價格：US$0.013866924\n24H：+2.57%\n4H RSI：67.48\n日線 RSI：45.72\n週線 RSI：32.92\n成交量：9.79×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bio-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ABIOUSDT",
+      "batch_id": "ntf_f3a0da6719f0f2e0d654feb02b40a856",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "44518b9ee9e60e7c4e0b50a37ed3670e12e155c26703a7d870e979a3ece01423",
+      "alert_ranges": [
+        {
+          "symbol": "BIO",
+          "direction": "DOWN",
           "level": 10
         }
       ],
