@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T05:02:45.428309Z",
+  "updated_at_utc": "2026-12-12T05:17:19.480833Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -93943,6 +93943,32 @@
       "alert_ranges": [
         {
           "symbol": "ENA",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_33420cb31fe3e4adfd46b622eaffc788": {
+      "notification_id": "ntf_33420cb31fe3e4adfd46b622eaffc788",
+      "run_id": "20261212T051639Z_5f8e40bb",
+      "created_at_utc": "2026-12-12T05:17:19.479418Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261212T051639Z_5f8e40bb\n資料來源：CoinGecko＋公開現貨交易所\n\nWIN｜再次觸發\n觸發：由近24H低點上漲\n價格：US$6.0346094e-05\n幅度級距：+10%\n區間異動：+10.28%\n基準價格：US$5.4719762e-05\n24H：+9.09%\n4H RSI：76.78\n日線 RSI：56.47\n週線 RSI：59.11\n成交量：2.42×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wink\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AWINUSDT",
+      "batch_id": "ntf_33420cb31fe3e4adfd46b622eaffc788",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "166d4341bdbd0a50913a18aea01987515a672a32dc894942cdd97cdb4f6381e8",
+      "alert_ranges": [
+        {
+          "symbol": "WIN",
           "direction": "UP",
           "level": 10
         }
