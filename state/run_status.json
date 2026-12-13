@@ -1,7 +1,7 @@
 {
-  "run_id": "20261213T160154Z_3d9fa5a1",
-  "started_at_utc": "2026-12-13T16:01:54.828822Z",
-  "completed_at_utc": "2026-12-13T16:02:31.561434Z",
+  "run_id": "20261213T161640Z_125a5e10",
+  "started_at_utc": "2026-12-13T16:16:40.848454Z",
+  "completed_at_utc": "2026-12-13T16:17:06.793937Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -11,12 +11,12 @@
   "radar_assets_baselined": 0,
   "technical_assets_baselined": 0,
   "divergence_assets_baselined": 0,
-  "notification_candidate_count": 1,
+  "notification_candidate_count": 0,
   "stage_b_attempted": 6,
   "divergence_attempted": 6,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 36.732613,
+  "elapsed_seconds": 25.945483,
   "API_requests_total": 87,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,18 +30,18 @@
     "MEXC": 12,
     "OKX": 14
   },
-  "elapsed_stage_a": 0.549058,
-  "elapsed_radar_state": 0.180137,
-  "elapsed_stage_b": 24.399949,
-  "elapsed_divergence": 11.602021,
-  "elapsed_total": 36.732613,
+  "elapsed_stage_a": 0.613855,
+  "elapsed_radar_state": 0.114506,
+  "elapsed_stage_b": 14.741322,
+  "elapsed_divergence": 10.474862,
+  "elapsed_total": 25.945483,
   "asset_enrichment_seconds": {
-    "ACT": 4.183743,
-    "CITY": 7.68031,
-    "DYM": 0.614065,
-    "JUV": 2.453419,
-    "PORTAL": 0.726309,
-    "QNT": 0.312577
+    "ACT": 2.271974,
+    "CITY": 3.194417,
+    "DYM": 0.383191,
+    "JUV": 1.501236,
+    "PORTAL": 0.389227,
+    "QNT": 0.471403
   },
   "stale_lock_recovered": false
 }
