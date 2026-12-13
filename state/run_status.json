@@ -1,7 +1,7 @@
 {
-  "run_id": "20261213T143210Z_4dc06d3e",
-  "started_at_utc": "2026-12-13T14:32:10.535088Z",
-  "completed_at_utc": "2026-12-13T14:32:38.432214Z",
+  "run_id": "20261213T144629Z_15ceb5bc",
+  "started_at_utc": "2026-12-13T14:46:29.847758Z",
+  "completed_at_utc": "2026-12-13T14:46:57.689662Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -16,7 +16,7 @@
   "divergence_attempted": 7,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 27.897126,
+  "elapsed_seconds": 27.841902,
   "API_requests_total": 97,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,19 +30,19 @@
     "MEXC": 12,
     "OKX": 19
   },
-  "elapsed_stage_a": 0.509509,
-  "elapsed_radar_state": 0.167452,
-  "elapsed_stage_b": 16.440754,
-  "elapsed_divergence": 10.777952,
-  "elapsed_total": 27.897126,
+  "elapsed_stage_a": 0.534957,
+  "elapsed_radar_state": 0.107693,
+  "elapsed_stage_b": 16.124036,
+  "elapsed_divergence": 11.074159,
+  "elapsed_total": 27.841902,
   "asset_enrichment_seconds": {
-    "ACT": 2.270717,
-    "CITY": 3.63246,
-    "DYM": 0.443373,
-    "JUV": 1.831209,
-    "PORTAL": 0.474405,
-    "QNT": 0.498159,
-    "WIN": 1.305153
+    "ACT": 2.126056,
+    "CITY": 3.843412,
+    "DYM": 0.608752,
+    "JUV": 1.549511,
+    "PORTAL": 0.464954,
+    "QNT": 0.429446,
+    "WIN": 1.136427
   },
   "stale_lock_recovered": false
 }
