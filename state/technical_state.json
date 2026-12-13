@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261213T224627Z_62708819",
-  "updated_at": "2026-12-13T22:46:35.178305Z",
+  "last_run_id": "20261213T230147Z_ef077529",
+  "updated_at": "2026-12-13T23:01:54.297274Z",
   "assets": {
     "TRAC": {
       "coingecko_id": "origintrail",
@@ -1636,15 +1636,15 @@
       "rsi_1d": 51.40123968894359,
       "rsi_1w": 51.14377378892483,
       "rsi_4h_state": "NORMAL",
-      "volume_ratio": 1.4475950293943938,
+      "volume_ratio": 1.4479333702040067,
       "volume_status": "NORMAL",
       "volume_pattern": "NONE",
       "volume_note": "NONE",
       "range_24h_pct": 39.311531962827374,
-      "turnover_ratio": 1.1981522595578222,
+      "turnover_ratio": 1.2125100293290805,
       "cross_exchange_status": "CONFIRMED",
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-13T22:46:35.178305Z",
+      "last_seen_at": "2026-12-13T23:01:54.297274Z",
       "price_episode_id": 41,
       "active_technical_signals": []
     },
@@ -2889,15 +2889,15 @@
       "rsi_1d": 68.38428516992292,
       "rsi_1w": 47.4259653137442,
       "rsi_4h_state": "NORMAL",
-      "volume_ratio": 3.679657182791286,
+      "volume_ratio": 3.6949151771250515,
       "volume_status": "STRONG",
       "volume_pattern": "NONE",
       "volume_note": "NONE",
       "range_24h_pct": 49.94003380333864,
-      "turnover_ratio": 1.4841991604638773,
+      "turnover_ratio": 1.477698213691,
       "cross_exchange_status": "CONFIRMED",
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-13T22:46:35.178305Z",
+      "last_seen_at": "2026-12-13T23:01:54.297274Z",
       "price_episode_id": 52,
       "active_technical_signals": [
         "VOLUME_STRONG"
@@ -3020,10 +3020,10 @@
       "volume_pattern": "NONE",
       "volume_note": "NONE",
       "range_24h_pct": 16.177814296714864,
-      "turnover_ratio": 1.682306828043664,
-      "cross_exchange_status": "CONFIRMED",
+      "turnover_ratio": 1.6721126024956676,
+      "cross_exchange_status": "MINOR_DIVERGENCE",
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-13T22:46:35.178305Z",
+      "last_seen_at": "2026-12-13T23:01:54.297274Z",
       "price_episode_id": 33,
       "active_technical_signals": [
         "VOLUME_STRONG"
@@ -3842,10 +3842,10 @@
       "volume_pattern": "NONE",
       "volume_note": "NONE",
       "range_24h_pct": 18.322926320373938,
-      "turnover_ratio": 0.5311897952654633,
-      "cross_exchange_status": "CONFIRMED",
+      "turnover_ratio": 0.5312373781553261,
+      "cross_exchange_status": "MINOR_DIVERGENCE",
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-13T22:46:35.178305Z",
+      "last_seen_at": "2026-12-13T23:01:54.297274Z",
       "price_episode_id": 13,
       "active_technical_signals": [
         "VOLUME_STRONG"
