@@ -1,7 +1,7 @@
 {
-  "run_id": "20261213T061643Z_fe00b69a",
-  "started_at_utc": "2026-12-13T06:16:43.153468Z",
-  "completed_at_utc": "2026-12-13T06:17:22.104373Z",
+  "run_id": "20261213T063149Z_8c02656a",
+  "started_at_utc": "2026-12-13T06:31:49.756184Z",
+  "completed_at_utc": "2026-12-13T06:32:32.677272Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -16,7 +16,7 @@
   "divergence_attempted": 9,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 38.950904,
+  "elapsed_seconds": 42.921089,
   "API_requests_total": 101,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,21 +30,21 @@
     "MEXC": 23,
     "OKX": 9
   },
-  "elapsed_stage_a": 0.432377,
-  "elapsed_radar_state": 0.11974,
-  "elapsed_stage_b": 22.289798,
-  "elapsed_divergence": 16.107964,
-  "elapsed_total": 38.950904,
+  "elapsed_stage_a": 0.558243,
+  "elapsed_radar_state": 0.152513,
+  "elapsed_stage_b": 26.049811,
+  "elapsed_divergence": 16.158754,
+  "elapsed_total": 42.921089,
   "asset_enrichment_seconds": {
-    "ACM": 3.136721,
-    "BAR": 1.213826,
-    "CITY": 3.140716,
-    "CKB": 0.597251,
-    "DYM": 0.598163,
-    "JUV": 1.904041,
-    "LAZIO": 3.053436,
-    "POND": 0.288494,
-    "RDNT": 1.956957
+    "ACM": 3.845128,
+    "BAR": 1.584107,
+    "CITY": 2.991404,
+    "CKB": 0.564954,
+    "DYM": 0.55394,
+    "JUV": 2.09305,
+    "LAZIO": 3.503899,
+    "POND": 0.367699,
+    "RDNT": 2.66336
   },
   "stale_lock_recovered": false
 }
