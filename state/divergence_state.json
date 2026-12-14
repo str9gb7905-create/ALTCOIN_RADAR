@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261214T043158Z_b87515f7",
-  "updated_at": "2026-12-14T04:32:25.009370Z",
+  "last_run_id": "20261214T044642Z_1fce35d3",
+  "updated_at": "2026-12-14T04:47:02.067435Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -1560,31 +1560,12 @@
     },
     "PORTAL": {
       "coingecko_id": "portal-2",
-      "history_source": "Binance",
+      "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-14T04:32:25.009370Z",
+      "last_seen_at": "2026-12-14T04:47:02.067435Z",
       "daily": {
-        "active_signals": [
-          {
-            "type": "DAILY_BULLISH",
-            "signature": "PORTAL|1D|BULLISH|2026-11-23|2026-12-04",
-            "pivots": [
-              {
-                "timestamp": "2026-11-23",
-                "price": 0.01125,
-                "rsi": 41.38338125845883,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-12-04",
-                "price": 0.00718,
-                "rsi": 43.4020937706514,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "PORTAL|1D|BULLISH|2026-11-23|2026-12-04"
         ]
@@ -1593,18 +1574,18 @@
         "active_signals": [
           {
             "type": "WEEKLY_BEARISH",
-            "signature": "PORTAL|1W|BEARISH|2026-09-21|2026-11-23",
+            "signature": "PORTAL|1W|BEARISH|2026-09-20|2026-11-22",
             "pivots": [
               {
-                "timestamp": "2026-09-21",
-                "price": 0.02185,
-                "rsi": 51.81534177499198,
+                "timestamp": "2026-09-20",
+                "price": 0.02181,
+                "rsi": 55.18921990729932,
                 "confirmed": true
               },
               {
-                "timestamp": "2026-11-23",
-                "price": 0.05619,
-                "rsi": 47.737595115805945,
+                "timestamp": "2026-11-22",
+                "price": 0.056915,
+                "rsi": 49.88060865291357,
                 "confirmed": true
               }
             ]
@@ -3042,10 +3023,10 @@
     },
     "ACT": {
       "coingecko_id": "act-i-the-ai-prophecy",
-      "history_source": "Binance",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-14T04:32:25.009370Z",
+      "last_seen_at": "2026-12-14T04:47:02.067435Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3146,10 +3127,10 @@
     },
     "DYM": {
       "coingecko_id": "dymension",
-      "history_source": "Binance",
+      "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-14T04:32:25.009370Z",
+      "last_seen_at": "2026-12-14T04:47:02.067435Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3158,7 +3139,26 @@
         ]
       },
       "weekly": {
-        "active_signals": [],
+        "active_signals": [
+          {
+            "type": "WEEKLY_BEARISH",
+            "signature": "DYM|1W|BEARISH|2026-10-08|2026-11-19",
+            "pivots": [
+              {
+                "timestamp": "2026-10-08",
+                "price": 0.02275,
+                "rsi": 38.68684445908982,
+                "confirmed": true
+              },
+              {
+                "timestamp": "2026-11-19",
+                "price": 0.02399,
+                "rsi": 31.756622193836037,
+                "confirmed": true
+              }
+            ]
+          }
+        ],
         "seen_signatures": [
           "DYM|1W|BEARISH|2026-10-08|2026-11-19"
         ]
@@ -3568,10 +3568,10 @@
     },
     "TFUEL": {
       "coingecko_id": "theta-fuel",
-      "history_source": "Binance",
+      "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-14T04:32:25.009370Z",
+      "last_seen_at": "2026-12-14T04:47:02.067435Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3580,26 +3580,7 @@
         ]
       },
       "weekly": {
-        "active_signals": [
-          {
-            "type": "WEEKLY_BULLISH",
-            "signature": "TFUEL|1W|BULLISH|2026-06-29|2026-08-17",
-            "pivots": [
-              {
-                "timestamp": "2026-06-29",
-                "price": 0.00718,
-                "rsi": 21.994638205851203,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-08-17",
-                "price": 0.00647,
-                "rsi": 36.90339821581399,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "TFUEL|1W|BULLISH|2026-06-29|2026-08-17"
         ]
@@ -4049,7 +4030,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-14T04:32:25.009370Z",
+      "last_seen_at": "2026-12-14T04:47:02.067435Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
