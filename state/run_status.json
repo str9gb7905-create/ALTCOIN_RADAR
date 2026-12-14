@@ -1,22 +1,22 @@
 {
-  "run_id": "20261214T153145Z_0c47528f",
-  "started_at_utc": "2026-12-14T15:31:45.574975Z",
-  "completed_at_utc": "2026-12-14T15:32:12.140907Z",
+  "run_id": "20261214T154626Z_9bde91bd",
+  "started_at_utc": "2026-12-14T15:46:26.577130Z",
+  "completed_at_utc": "2026-12-14T15:46:52.723239Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
   "market_data_returned": 184,
   "coverage_pct": 100.0,
-  "active_trigger_count": 3,
+  "active_trigger_count": 2,
   "radar_assets_baselined": 0,
   "technical_assets_baselined": 0,
   "divergence_assets_baselined": 0,
-  "notification_candidate_count": 1,
+  "notification_candidate_count": 0,
   "stage_b_attempted": 3,
   "divergence_attempted": 3,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 26.565933,
+  "elapsed_seconds": 26.146108,
   "API_requests_total": 67,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,15 +30,15 @@
     "MEXC": 4,
     "OKX": 19
   },
-  "elapsed_stage_a": 0.776526,
-  "elapsed_radar_state": 0.155279,
-  "elapsed_stage_b": 15.189613,
-  "elapsed_divergence": 10.441774,
-  "elapsed_total": 26.565933,
+  "elapsed_stage_a": 0.705508,
+  "elapsed_radar_state": 0.121418,
+  "elapsed_stage_b": 15.167544,
+  "elapsed_divergence": 10.150317,
+  "elapsed_total": 26.146108,
   "asset_enrichment_seconds": {
-    "ACT": 2.846099,
-    "CRO": 1.643652,
-    "TRA": 3.363176
+    "ACT": 2.893375,
+    "CRO": 1.572291,
+    "TRA": 2.948812
   },
   "stale_lock_recovered": false
 }
