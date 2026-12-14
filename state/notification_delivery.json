@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-14T09:17:27.759212Z",
+  "updated_at_utc": "2026-12-14T09:32:05.464617Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -95649,6 +95649,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_d6828bb0c33bbeced65ad00c1d980889": {
+      "notification_id": "ntf_d6828bb0c33bbeced65ad00c1d980889",
+      "run_id": "20261214T093134Z_ba5a92e4",
+      "created_at_utc": "2026-12-14T09:32:05.463252Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261214T093134Z_ba5a92e4\n資料來源：CoinGecko＋公開現貨交易所\n\nDYM｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0085440799\n幅度級距：-10%\n區間異動：-10.17%\n基準價格：US$0.0095109559\n24H：-10.38%\n4H RSI：43.08\n日線 RSI：37.55\n週線 RSI：30.76\n成交量：26.56×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/dymension\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ADYMUSDT",
+      "batch_id": "ntf_d6828bb0c33bbeced65ad00c1d980889",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "2f48076180d8b3fe6bdb9909f2333225e2600e7bf35a67a34ed18e6c3467e8f3",
+      "alert_ranges": [
+        {
+          "symbol": "DYM",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
