@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-14T19:02:01.097179Z",
+  "updated_at_utc": "2026-12-14T19:17:34.153838Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -96123,6 +96123,37 @@
         {
           "symbol": "STRK",
           "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_d8d259eba86ad8c64879e5ee9dadb52a": {
+      "notification_id": "ntf_d8d259eba86ad8c64879e5ee9dadb52a",
+      "run_id": "20261214T191700Z_be7077e3",
+      "created_at_utc": "2026-12-14T19:17:34.151653Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261214T191700Z_be7077e3\n資料來源：CoinGecko＋公開現貨交易所\n\nBST｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0038173951\n幅度級距：+10%\n區間異動：+12.50%\n基準價格：US$0.003393104\n24H：+10.20%\n4H RSI：73.36\n日線 RSI：36.98\n週線 RSI：21.70\n成交量：1.09×｜NORMAL\n背離：WEEKLY_BEARISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/blocksquare\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ABSTUSDT\n\nTRUMP｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.76440775\n幅度級距：-10%\n區間異動：-10.35%\n基準價格：US$0.85269728\n24H：+3.58%\n4H RSI：57.14\n日線 RSI：36.98\n週線 RSI：24.28\n成交量：2.17×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/official-trump\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ATRUMPUSD",
+      "batch_id": "ntf_d8d259eba86ad8c64879e5ee9dadb52a",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "2c6a7f448b0ec6f0b25fe90f0eeb1acc7f29cee3c230eb911adea8390862c393",
+      "alert_ranges": [
+        {
+          "symbol": "BST",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "TRUMP",
+          "direction": "DOWN",
           "level": 10
         }
       ],
