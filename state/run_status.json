@@ -1,7 +1,7 @@
 {
-  "run_id": "20261214T171656Z_41124375",
-  "started_at_utc": "2026-12-14T17:16:56.631815Z",
-  "completed_at_utc": "2026-12-14T17:17:24.291962Z",
+  "run_id": "20261214T172339Z_eeddd092",
+  "started_at_utc": "2026-12-14T17:23:39.546232Z",
+  "completed_at_utc": "2026-12-14T17:23:58.111295Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -12,12 +12,12 @@
   "technical_assets_baselined": 0,
   "divergence_assets_baselined": 0,
   "notification_candidate_count": 1,
-  "stage_b_attempted": 4,
-  "divergence_attempted": 4,
+  "stage_b_attempted": 3,
+  "divergence_attempted": 3,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 27.660147,
-  "API_requests_total": 71,
+  "elapsed_seconds": 18.565067,
+  "API_requests_total": 62,
   "requests_by_exchange": {
     "Binance": 4,
     "Bitget": 9,
@@ -26,20 +26,19 @@
     "Coinbase": 8,
     "Gate": 9,
     "Kraken": 4,
-    "KuCoin": 9,
-    "MEXC": 8,
+    "KuCoin": 4,
+    "MEXC": 4,
     "OKX": 14
   },
-  "elapsed_stage_a": 0.570593,
-  "elapsed_radar_state": 0.183658,
-  "elapsed_stage_b": 15.953766,
-  "elapsed_divergence": 10.950583,
-  "elapsed_total": 27.660147,
+  "elapsed_stage_a": 0.787501,
+  "elapsed_radar_state": 0.166854,
+  "elapsed_stage_b": 10.102941,
+  "elapsed_divergence": 7.505958,
+  "elapsed_total": 18.565067,
   "asset_enrichment_seconds": {
-    "ACT": 3.334513,
-    "CRO": 1.350559,
-    "MAVIA": 1.944976,
-    "PORTAL": 0.678448
+    "ACT": 2.139873,
+    "CRO": 1.257784,
+    "PORTAL": 0.640598
   },
   "stale_lock_recovered": false
 }
