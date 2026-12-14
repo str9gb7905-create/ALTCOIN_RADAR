@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-14T22:32:50.111051Z",
+  "updated_at_utc": "2026-12-14T22:47:31.769755Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -96324,6 +96324,42 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_8afa279eb5a17f5c3ec685c771108153": {
+      "notification_id": "ntf_8afa279eb5a17f5c3ec685c771108153",
+      "run_id": "20261214T224645Z_9eb405d3",
+      "created_at_utc": "2026-12-14T22:47:31.768189Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261214T224645Z_9eb405d3\n資料來源：CoinGecko＋公開現貨交易所\n\nNIGHT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.034792261\n幅度級距：-10%\n區間異動：-10.47%\n基準價格：US$0.03886147\n24H：-8.52%\n4H RSI：22.89\n日線 RSI：36.12\n週線 RSI：56.93\n成交量：1.23×｜NORMAL\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/midnight-3\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ANIGHTUSD\n\nCRV｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.11591828\n幅度級距：-10%\n區間異動：-10.05%\n基準價格：US$0.12886989\n24H：-7.75%\n4H RSI：31.57\n日線 RSI：20.56\n週線 RSI：34.12\n成交量：0.84×｜NORMAL\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/curve-dao-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACRVUSD\n\nNEAR｜再次觸發\n觸發：由近24H高點下跌\n價格：US$2.29483\n幅度級距：-10%\n區間異動：-10.05%\n基準價格：US$2.5512034\n24H：-8.49%\n4H RSI：29.24\n日線 RSI：33.84\n週線 RSI：46.71\n成交量：2.45×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/near\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ANEARUSDT",
+      "batch_id": "ntf_8afa279eb5a17f5c3ec685c771108153",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "f55088e5326f143cdd52b2a35dc149813aa2f9bfcb1da29cd5f39dd28cd399cd",
+      "alert_ranges": [
+        {
+          "symbol": "NIGHT",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "CRV",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "NEAR",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
