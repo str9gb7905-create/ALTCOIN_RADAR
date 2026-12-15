@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T11:33:29.149800Z",
+  "updated_at_utc": "2026-12-15T11:33:34.242604Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -97712,13 +97712,13 @@
       "notification_id": "ntf_763df87a26ece29b78a80e59f67f9b06",
       "run_id": "20261215T113221Z_12d8baa0",
       "created_at_utc": "2026-12-15T11:33:29.147335Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-15T11:33:34.242583Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261215T113221Z_12d8baa0\n資料來源：CoinGecko＋公開現貨交易所\n\nGLMR｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0024816093\n幅度級距：-10%\n區間異動：-11.05%\n基準價格：US$0.002789924\n24H：-7.05%\n4H RSI：19.39\n日線 RSI：17.41\n週線 RSI：29.19\n成交量：0.95×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/moonbeam\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AGLMRUSD\n\nCKB｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0013257242\n幅度級距：+10%\n區間異動：+10.45%\n基準價格：US$0.0012003235\n24H：+7.79%\n4H RSI：51.76\n日線 RSI：53.16\n週線 RSI：52.07\n成交量：1.71×｜ELEVATED\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/nervos-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACKBUSDT\n\nHFT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0024191133\n幅度級距：-10%\n區間異動：-10.03%\n基準價格：US$0.0026889389\n24H：-8.80%\n4H RSI：33.97\n日線 RSI：31.25\n週線 RSI：30.90\n成交量：0.86×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/hashflow\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AHFTUSD",
       "batch_id": "ntf_763df87a26ece29b78a80e59f67f9b06",
