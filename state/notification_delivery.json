@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T11:47:43.668694Z",
+  "updated_at_utc": "2026-12-15T11:47:48.195419Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -97748,13 +97748,13 @@
       "notification_id": "ntf_5eb048864e8607a6eb76ebc9875c7437",
       "run_id": "20261215T114642Z_bfe92b02",
       "created_at_utc": "2026-12-15T11:47:43.667234Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-15T11:47:48.195394Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261215T114642Z_bfe92b02\n資料來源：CoinGecko＋公開現貨交易所\n\nZIL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00069677332\n幅度級距：+10%\n區間異動：+10.06%\n基準價格：US$0.00063309387\n24H：+1.70%\n4H RSI：31.53\n日線 RSI：30.61\n週線 RSI：27.22\n成交量：1.00×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/zilliqa\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AZILUSDT",
       "batch_id": "ntf_5eb048864e8607a6eb76ebc9875c7437",
