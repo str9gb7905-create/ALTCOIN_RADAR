@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T19:17:56.729982Z",
+  "updated_at_utc": "2026-12-15T19:18:00.129034Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -98241,13 +98241,13 @@
       "notification_id": "ntf_e662fee6aaf78cf77539d50806aa51a7",
       "run_id": "20261215T191639Z_93ab8af2",
       "created_at_utc": "2026-12-15T19:17:56.728580Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-15T19:18:00.129007Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261215T191639Z_93ab8af2\n資料來源：CoinGecko＋公開現貨交易所\n\nALGO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.099915228\n幅度級距：+10%\n區間異動：+10.73%\n基準價格：US$0.090234127\n24H：+7.09%\n4H RSI：57.30\n日線 RSI：48.12\n週線 RSI：48.20\n成交量：1.77×｜ELEVATED\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/algorand\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AALGOUSD",
       "batch_id": "ntf_e662fee6aaf78cf77539d50806aa51a7",
