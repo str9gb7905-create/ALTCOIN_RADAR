@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T09:33:14.576726Z",
+  "updated_at_utc": "2026-12-15T09:47:51.826211Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -97557,6 +97557,42 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_d8ac4bf35a896892c2428393b685a023": {
+      "notification_id": "ntf_d8ac4bf35a896892c2428393b685a023",
+      "run_id": "20261215T094649Z_5de074bf",
+      "created_at_utc": "2026-12-15T09:47:51.824685Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 5,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261215T094649Z_5de074bf\n資料來源：CoinGecko＋公開現貨交易所\n\nMEME｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.00037576154\n幅度級距：+20%\n區間異動：+20.50%\n基準價格：US$0.0003118241\n24H：+15.86%\n4H RSI：54.70\n日線 RSI：44.50\n週線 RSI：37.87\n成交量：7.04×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/memecoin-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AMEMEUSDT\n\nADX｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.029864911\n幅度級距：-10%\n區間異動：-15.75%\n基準價格：US$0.035446842\n24H：-14.91%\n4H RSI：23.87\n日線 RSI：32.70\n週線 RSI：28.78\n成交量：3.37×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/adex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AADXUSDT\n\nREZ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0023855322\n幅度級距：+10%\n區間異動：+10.25%\n基準價格：US$0.002163769\n24H：-2.86%\n4H RSI：25.53\n日線 RSI：41.35\n週線 RSI：44.55\n成交量：0.51×｜WEAK\n背離：DAILY_BULLISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/renzo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AREZUSD",
+      "batch_id": "ntf_d8ac4bf35a896892c2428393b685a023",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "b6bcc2f8e0ac0673660a759bd881a8c9c0c47e3b297cf637fd9d3b04445c103f",
+      "alert_ranges": [
+        {
+          "symbol": "MEME",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "ADX",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "REZ",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
