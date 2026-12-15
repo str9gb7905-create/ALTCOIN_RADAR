@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T03:47:35.867789Z",
+  "updated_at_utc": "2026-12-15T03:47:39.105444Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -96835,13 +96835,13 @@
       "notification_id": "ntf_c430bb4173f5bf351d57c6f4932f433c",
       "run_id": "20261215T034625Z_198a37e2",
       "created_at_utc": "2026-12-15T03:47:35.866430Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-15T03:47:39.105416Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261215T034625Z_198a37e2\n資料來源：CoinGecko＋公開現貨交易所\n\nTRAC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.21811934\n幅度級距：+10%\n區間異動：+10.92%\n基準價格：US$0.19664353\n24H：+7.37%\n4H RSI：51.98\n日線 RSI：31.71\n週線 RSI：35.09\n成交量：3.45×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/origintrail\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ATRACUSD\n\nONG｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.046062499\n幅度級距：-10%\n區間異動：-10.17%\n基準價格：US$0.051276344\n24H：-10.13%\n4H RSI：32.72\n日線 RSI：41.21\n週線 RSI：40.95\n成交量：0.99×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ong\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AONGUSDT\n\nDYM｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0080533687\n幅度級距：-10%\n區間異動：-10.15%\n基準價格：US$0.0089627325\n24H：-7.53%\n4H RSI：34.84\n日線 RSI：33.72\n週線 RSI：30.76\n成交量：1.17×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/dymension\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ADYMUSDT",
       "batch_id": "ntf_c430bb4173f5bf351d57c6f4932f433c",
