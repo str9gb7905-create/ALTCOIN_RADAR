@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T00:32:57.094737Z",
+  "updated_at_utc": "2026-12-15T00:47:42.185388Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -96505,6 +96505,37 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_33bd3c9aa9ebc646b3395d42670778a0": {
+      "notification_id": "ntf_33bd3c9aa9ebc646b3395d42670778a0",
+      "run_id": "20261215T004628Z_a11e097f",
+      "created_at_utc": "2026-12-15T00:47:42.184002Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261215T004628Z_a11e097f\n資料來源：CoinGecko＋公開現貨交易所\n\nDYM｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0080252599\n幅度級距：-10%\n區間異動：-10.62%\n基準價格：US$0.0089791088\n24H：-10.60%\n4H RSI：34.84\n日線 RSI：33.72\n週線 RSI：30.76\n成交量：1.26×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/dymension\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ADYMUSDT\n\nONG｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.046161396\n幅度級距：-10%\n區間異動：-10.15%\n基準價格：US$0.051375984\n24H：-7.95%\n4H RSI：32.72\n日線 RSI：41.21\n週線 RSI：40.95\n成交量：0.99×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ong\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AONGUSDT",
+      "batch_id": "ntf_33bd3c9aa9ebc646b3395d42670778a0",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "42561bd2dec13f6adf80147fd21593e362643325a8826267f89d33820f2fecae",
+      "alert_ranges": [
+        {
+          "symbol": "DYM",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ONG",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
