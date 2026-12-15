@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T15:03:24.617695Z",
+  "updated_at_utc": "2026-12-15T15:18:22.538624Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -97992,6 +97992,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_f5223b88b6d75615a68b520dac3f39da": {
+      "notification_id": "ntf_f5223b88b6d75615a68b520dac3f39da",
+      "run_id": "20261215T151701Z_3585f2a8",
+      "created_at_utc": "2026-12-15T15:18:22.535737Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261215T151701Z_3585f2a8\n資料來源：CoinGecko＋公開現貨交易所\n\nCRO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.033634976\n幅度級距：-10%\n區間異動：-10.08%\n基準價格：US$0.037404644\n24H：-7.17%\n4H RSI：47.33\n日線 RSI：43.57\n週線 RSI：28.07\n成交量：3.00×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/crypto-com-chain\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ACROUSD",
+      "batch_id": "ntf_f5223b88b6d75615a68b520dac3f39da",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "b9c8241a0e5226a72708b1888127d89815d29c8da3041f4394e96473509693fc",
+      "alert_ranges": [
+        {
+          "symbol": "CRO",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 3
     }
   }
 }
