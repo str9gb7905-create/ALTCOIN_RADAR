@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T07:48:46.479124Z",
+  "updated_at_utc": "2026-12-15T08:03:51.351013Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -97366,6 +97366,42 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_99c86aacc513b922705bdb5338140e7d": {
+      "notification_id": "ntf_99c86aacc513b922705bdb5338140e7d",
+      "run_id": "20261215T080157Z_3b834475",
+      "created_at_utc": "2026-12-15T08:03:51.348693Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261215T080157Z_3b834475\n資料來源：CoinGecko＋公開現貨交易所\n\nTRAC｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.23694978\n幅度級距：+20%\n區間異動：+20.50%\n基準價格：US$0.19664353\n24H：+14.90%\n4H RSI：74.13\n日線 RSI：31.71\n週線 RSI：35.09\n成交量：5.14×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/origintrail\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ATRACUSD\n\nIOTX｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0030043146\n幅度級距：-10%\n區間異動：-10.18%\n基準價格：US$0.0033449576\n24H：-8.14%\n4H RSI：42.60\n日線 RSI：57.82\n週線 RSI：47.68\n成交量：1.11×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/iotex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AIOTXUSDT\n\nMETIS｜再次觸發\n觸發：由近24H高點下跌\n價格：US$1.5774268\n幅度級距：-10%\n區間異動：-10.15%\n基準價格：US$1.7557192\n24H：-9.56%\n4H RSI：33.10\n日線 RSI：28.29\n週線 RSI：33.24\n成交量：0.93×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/metis-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AMETISUSDT",
+      "batch_id": "ntf_99c86aacc513b922705bdb5338140e7d",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "b298a1cc2c273280bf1b3d1e36df31512e053082cda38aee266f03f8033cdb0b",
+      "alert_ranges": [
+        {
+          "symbol": "TRAC",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "IOTX",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "METIS",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 3
     }
   }
 }
