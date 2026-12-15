@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-15T01:18:37.446778Z",
+  "updated_at_utc": "2026-12-15T01:48:17.832290Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -96618,6 +96618,37 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_92897288e187c149c55244eea006c428": {
+      "notification_id": "ntf_92897288e187c149c55244eea006c428",
+      "run_id": "20261215T014653Z_04ff2914",
+      "created_at_utc": "2026-12-15T01:48:17.830453Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261215T014653Z_04ff2914\n資料來源：CoinGecko＋公開現貨交易所\n\nPENGU｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0029304797\n幅度級距：-10%\n區間異動：-10.25%\n基準價格：US$0.0032652622\n24H：-8.86%\n4H RSI：27.40\n日線 RSI：19.46\n週線 RSI：32.95\n成交量：0.65×｜WEAK\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pudgy-penguins\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3APENGUUSD\n\nRDNT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.00027020486\n幅度級距：-10%\n區間異動：-10.00%\n基準價格：US$0.00030022813\n24H：-8.83%\n4H RSI：38.13\n日線 RSI：36.33\n週線 RSI：22.70\n成交量：0.55×｜WEAK\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/radiant-capital\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARDNTUSDT",
+      "batch_id": "ntf_92897288e187c149c55244eea006c428",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "8878ae9550cdfb705d8a1da1ce925f35955002ffd9596ff5612a86aad254b640",
+      "alert_ranges": [
+        {
+          "symbol": "PENGU",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "RDNT",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
