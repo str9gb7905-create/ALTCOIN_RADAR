@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-16T17:18:13.326675Z",
+  "updated_at_utc": "2026-12-16T17:32:56.449770Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -99305,6 +99305,37 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_535318afb3138c2ebe7a8919fff16fc7": {
+      "notification_id": "ntf_535318afb3138c2ebe7a8919fff16fc7",
+      "run_id": "20261216T173204Z_8edc9d52",
+      "created_at_utc": "2026-12-16T17:32:56.447389Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261216T173204Z_8edc9d52\n資料來源：CoinGecko＋公開現貨交易所\n\nAVA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0066532875\n幅度級距：-10%\n區間異動：-10.27%\n基準價格：US$0.0074146036\n24H：-4.62%\n4H RSI：26.26\n日線 RSI：35.52\n週線 RSI：45.52\n成交量：0.96×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ava-ai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AAVAUSD\n\nICP｜再次觸發\n觸發：由近24H高點下跌\n價格：US$1.3204756\n幅度級距：-10%\n區間異動：-10.05%\n基準價格：US$1.4679509\n24H：-5.31%\n4H RSI：25.70\n日線 RSI：28.60\n週線 RSI：33.24\n成交量：2.06×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/internet-computer\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AICPUSD",
+      "batch_id": "ntf_535318afb3138c2ebe7a8919fff16fc7",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "609ebea39b8cfd9a79f575d8e0081cf00fe56c3b895c156b40d07b1c45ae981f",
+      "alert_ranges": [
+        {
+          "symbol": "AVA",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ICP",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
