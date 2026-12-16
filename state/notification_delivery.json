@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-16T09:02:40.456365Z",
+  "updated_at_utc": "2026-12-16T09:02:45.847703Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -98864,13 +98864,13 @@
       "notification_id": "ntf_ee08d4eb8fd3dc7fd448762dcf968a18",
       "run_id": "20261216T090149Z_023f076d",
       "created_at_utc": "2026-12-16T09:02:40.454849Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-16T09:02:45.847678Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261216T090149Z_023f076d\n資料來源：CoinGecko＋公開現貨交易所\n\nIMX｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.07309053\n幅度級距：+10%\n區間異動：+10.12%\n基準價格：US$0.066373422\n24H：+8.76%\n4H RSI：57.43\n日線 RSI：22.79\n週線 RSI：32.22\n成交量：29.46×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/immutable-x\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AIMXUSD",
       "batch_id": "ntf_ee08d4eb8fd3dc7fd448762dcf968a18",
