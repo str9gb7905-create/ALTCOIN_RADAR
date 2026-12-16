@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-16T04:18:02.113003Z",
+  "updated_at_utc": "2026-12-16T04:33:05.652476Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -98636,6 +98636,32 @@
       "alert_ranges": [
         {
           "symbol": "PORTAL",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_9d428aca27393e0f8775b9efbf551f8a": {
+      "notification_id": "ntf_9d428aca27393e0f8775b9efbf551f8a",
+      "run_id": "20261216T043202Z_07145254",
+      "created_at_utc": "2026-12-16T04:33:05.650322Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261216T043202Z_07145254\n資料來源：CoinGecko＋公開現貨交易所\n\nLTC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$42.462197\n幅度級距：+10%\n區間異動：+10.34%\n基準價格：US$38.484313\n24H：+7.78%\n4H RSI：67.46\n日線 RSI：49.88\n週線 RSI：31.70\n成交量：3.01×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/litecoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ALTCUSDT",
+      "batch_id": "ntf_9d428aca27393e0f8775b9efbf551f8a",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "e94cafd64580452fc8b23bb11a96b19456f63f509a7924d4d6807e7dacbe0aaf",
+      "alert_ranges": [
+        {
+          "symbol": "LTC",
           "direction": "UP",
           "level": 10
         }
