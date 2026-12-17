@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T18:05:36.250211Z",
+  "updated_at_utc": "2026-12-17T18:19:21.465941Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -101548,6 +101548,47 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_5b7fbd55dc8ec8ce5e27ee8809776add": {
+      "notification_id": "ntf_5b7fbd55dc8ec8ce5e27ee8809776add",
+      "run_id": "20261217T181652Z_cdab490d",
+      "created_at_utc": "2026-12-17T18:19:21.463699Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 7,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261217T181652Z_cdab490d\n資料來源：CoinGecko＋公開現貨交易所\n\nSWFTC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0019066902\n幅度級距：+10%\n區間異動：+13.22%\n基準價格：US$0.0016841018\n24H：+12.83%\n4H RSI：58.78\n日線 RSI：25.86\n週線 RSI：28.33\n成交量：2.21×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/swftcoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASWFTCUSD\n\nWEN｜再次觸發\n觸發：由近24H低點上漲\n價格：US$4.8214686e-06\n幅度級距：+10%\n區間異動：+10.97%\n基準價格：US$4.3448671e-06\n24H：+7.12%\n4H RSI：N/A\n日線 RSI：N/A\n週線 RSI：N/A\n成交量：1.05×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：None\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wen-4\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=MEXC%3AWENUSDT\n\nC98｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0070834646\n幅度級距：+10%\n區間異動：+10.09%\n基準價格：US$0.0064340116\n24H：+10.11%\n4H RSI：54.07\n日線 RSI：27.62\n週線 RSI：25.05\n成交量：0.99×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/coin98\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AC98USDC\n\nSOL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$58.337156\n幅度級距：+10%\n區間異動：+10.01%\n基準價格：US$53.029311\n24H：+10.13%\n4H RSI：55.32\n日線 RSI：27.89\n週線 RSI：31.71\n成交量：0.99×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/solana\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASOLUSDT",
+      "batch_id": "ntf_5b7fbd55dc8ec8ce5e27ee8809776add",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "ed7ba9058e20b8a8f61874ccc5b5e9451aaeaa1833113ba93c66b0df3654a0c0",
+      "alert_ranges": [
+        {
+          "symbol": "SWFTC",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "WEN",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "C98",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "SOL",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
