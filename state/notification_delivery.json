@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T13:47:54.340124Z",
+  "updated_at_utc": "2026-12-17T14:03:27.794815Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -100589,6 +100589,42 @@
       "alert_ranges": [
         {
           "symbol": "NEIRO",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_119ed50bebe1241a395c18d88e72cb71": {
+      "notification_id": "ntf_119ed50bebe1241a395c18d88e72cb71",
+      "run_id": "20261217T140211Z_7b5293d8",
+      "created_at_utc": "2026-12-17T14:03:27.792581Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261217T140211Z_7b5293d8\n資料來源：CoinGecko＋公開現貨交易所\n\nGLMR｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0024066809\n幅度級距：+30%\n區間異動：+38.49%\n基準價格：US$0.0017377932\n24H：+22.96%\n4H RSI：24.15\n日線 RSI：13.57\n週線 RSI：25.89\n成交量：5.32×｜STRONG\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/moonbeam\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AGLMRUSD\n\nAKT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.3834766\n幅度級距：+10%\n區間異動：+10.46%\n基準價格：US$0.34714899\n24H：+8.16%\n4H RSI：65.46\n日線 RSI：34.34\n週線 RSI：35.90\n成交量：2.43×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/akash-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAKTUSDT\n\nETH｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1445.2315\n幅度級距：+10%\n區間異動：+10.43%\n基準價格：US$1308.7043\n24H：+5.61%\n4H RSI：54.65\n日線 RSI：29.56\n週線 RSI：30.81\n成交量：1.12×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ethereum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AETHUSDT",
+      "batch_id": "ntf_119ed50bebe1241a395c18d88e72cb71",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "cfd5440fb6679d521d1000d2eee5903785c6412d18a0c4f3a50d8048bcc2ff61",
+      "alert_ranges": [
+        {
+          "symbol": "GLMR",
+          "direction": "UP",
+          "level": 30
+        },
+        {
+          "symbol": "AKT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ETH",
           "direction": "UP",
           "level": 10
         }
