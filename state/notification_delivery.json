@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T16:33:44.790495Z",
+  "updated_at_utc": "2026-12-17T16:49:12.408914Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -101166,6 +101166,82 @@
         },
         {
           "symbol": "ZEN",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_9e9ea6c213c3dec7296765fa309a62fa": {
+      "notification_id": "ntf_9e9ea6c213c3dec7296765fa309a62fa",
+      "run_id": "20261217T164701Z_dce1de52",
+      "created_at_utc": "2026-12-17T16:49:12.406502Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 15,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261217T164701Z_dce1de52\n資料來源：CoinGecko＋公開現貨交易所\n\nONE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00084637494\n幅度級距：+10%\n區間異動：+12.30%\n基準價格：US$0.00075366287\n24H：+11.58%\n4H RSI：59.84\n日線 RSI：36.33\n週線 RSI：42.80\n成交量：0.89×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/harmony\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AONEUSDT\n\nAGI｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0025139219\n幅度級距：+10%\n區間異動：+10.97%\n基準價格：US$0.0022654148\n24H：+8.26%\n4H RSI：61.37\n日線 RSI：33.24\n週線 RSI：32.94\n成交量：1.02×｜NORMAL\n背離：DAILY_BEARISH\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/delysium\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAGIUSDT\n\nPYTH｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.042133464\n幅度級距：+10%\n區間異動：+10.91%\n基準價格：US$0.037990006\n24H：+9.09%\n4H RSI：54.67\n日線 RSI：35.77\n週線 RSI：38.40\n成交量：1.12×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pyth-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3APYTHUSD\n\nXTZ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.18278344\n幅度級距：+10%\n區間異動：+10.75%\n基準價格：US$0.165037\n24H：+10.62%\n4H RSI：53.72\n日線 RSI：28.62\n週線 RSI：32.79\n成交量：0.97×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/tezos\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AXTZUSD\n\nAR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.9429631\n幅度級距：+10%\n區間異動：+10.47%\n基準價格：US$1.7587494\n24H：+10.26%\n4H RSI：59.39\n日線 RSI：29.88\n週線 RSI：37.54\n成交量：0.98×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：WEEKLY_BEARISH\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arweave\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AARUSD\n\nSAND｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.028771288\n幅度級距：+10%\n區間異動：+10.45%\n基準價格：US$0.026048658\n24H：+9.98%\n4H RSI：61.28\n日線 RSI：31.77\n週線 RSI：34.58\n成交量：0.97×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/the-sandbox\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASANDUSD\n\nDOGE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.047041281\n幅度級距：+10%\n區間異動：+10.34%\n基準價格：US$0.042632092\n24H：+9.98%\n4H RSI：55.99\n日線 RSI：28.56\n週線 RSI：30.81\n成交量：1.24×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/dogecoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ADOGEUSDT\n\nAXS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.53690167\n幅度級距：+10%\n區間異動：+10.26%\n基準價格：US$0.48694225\n24H：+9.54%\n4H RSI：67.19\n日線 RSI：33.60\n週線 RSI：27.72\n成交量：1.78×｜ELEVATED / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/axie-infinity\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AAXSUSD\n\nSNX｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.11632197\n幅度級距：+10%\n區間異動：+10.22%\n基準價格：US$0.10553164\n24H：+10.12%\n4H RSI：58.94\n日線 RSI：29.33\n週線 RSI：26.49\n成交量：1.01×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/havven\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ASNXUSD\n\nARB｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.10596808\n幅度級距：+10%\n區間異動：+10.14%\n基準價格：US$0.096212782\n24H：+9.25%\n4H RSI：62.85\n日線 RSI：39.09\n週線 RSI：39.17\n成交量：23.15×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arbitrum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AARBUSDT\n\nONDO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.21473119\n幅度級距：+10%\n區間異動：+10.08%\n基準價格：US$0.19507246\n24H：+9.83%\n4H RSI：56.23\n日線 RSI：20.92\n週線 RSI：33.00\n成交量：1.37×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ondo-finance\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AONDOUSD",
+      "batch_id": "ntf_9e9ea6c213c3dec7296765fa309a62fa",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "745876f5d69519873cc87d3b6c887ebd07b50e2edadfa5f2bd26f51861dc2df7",
+      "alert_ranges": [
+        {
+          "symbol": "ONE",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "AGI",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "PYTH",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "XTZ",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "AR",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "SAND",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "DOGE",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "AXS",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "SNX",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ARB",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ONDO",
           "direction": "UP",
           "level": 10
         }
