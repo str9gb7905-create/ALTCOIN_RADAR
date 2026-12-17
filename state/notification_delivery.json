@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T20:48:22.457772Z",
+  "updated_at_utc": "2026-12-17T21:01:23.257194Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -101884,6 +101884,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_576a87a6b060a5be73336e79be387f57": {
+      "notification_id": "ntf_576a87a6b060a5be73336e79be387f57",
+      "run_id": "20261217T205938Z_ce159373",
+      "created_at_utc": "2026-12-17T21:01:23.254734Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261217T205938Z_ce159373\n資料來源：CoinGecko＋公開現貨交易所\n\nCRV｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.13328903\n幅度級距：+10%\n區間異動：+10.10%\n基準價格：US$0.12105739\n24H：+9.72%\n4H RSI：68.32\n日線 RSI：24.23\n週線 RSI：33.21\n成交量：1.58×｜ELEVATED / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/curve-dao-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACRVUSD",
+      "batch_id": "ntf_576a87a6b060a5be73336e79be387f57",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "add1af0bdc63d5b5dee46dd81f033833cc77614aa29e3240555de77ee7ecad3e",
+      "alert_ranges": [
+        {
+          "symbol": "CRV",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
