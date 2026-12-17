@@ -1,7 +1,7 @@
 {
-  "run_id": "20261217T064700Z_cfdf2100",
-  "started_at_utc": "2026-12-17T06:47:00.840098Z",
-  "completed_at_utc": "2026-12-17T06:47:26.408942Z",
+  "run_id": "20261217T070130Z_8f50125c",
+  "started_at_utc": "2026-12-17T07:01:30.904660Z",
+  "completed_at_utc": "2026-12-17T07:01:58.026457Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -16,7 +16,7 @@
   "divergence_attempted": 9,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 25.568842,
+  "elapsed_seconds": 27.121796,
   "API_requests_total": 92,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,21 +30,21 @@
     "MEXC": 8,
     "OKX": 9
   },
-  "elapsed_stage_a": 0.724154,
-  "elapsed_radar_state": 0.117937,
-  "elapsed_stage_b": 14.420836,
-  "elapsed_divergence": 10.304781,
-  "elapsed_total": 25.568842,
+  "elapsed_stage_a": 0.771291,
+  "elapsed_radar_state": 0.135607,
+  "elapsed_stage_b": 15.410955,
+  "elapsed_divergence": 10.802658,
+  "elapsed_total": 27.121796,
   "asset_enrichment_seconds": {
-    "ADX": 0.409171,
-    "AKT": 0.634252,
-    "CHEX": 1.360532,
-    "CPOOL": 0.635411,
-    "ENA": 1.494919,
-    "HFT": 0.502719,
-    "HMSTR": 1.09778,
-    "SYN": 1.358723,
-    "VTHO": 0.562971
+    "ADX": 0.458823,
+    "AKT": 0.94629,
+    "CHEX": 1.4238,
+    "CPOOL": 0.754976,
+    "ENA": 1.711135,
+    "HFT": 0.52191,
+    "HMSTR": 1.405288,
+    "SYN": 1.462736,
+    "VTHO": 0.52337
   },
   "stale_lock_recovered": false
 }
