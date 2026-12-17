@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T04:17:10.513140Z",
+  "updated_at_utc": "2026-12-17T04:32:32.764495Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -99860,6 +99860,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_f6816035183c66f498c74fbe92ca9dae": {
+      "notification_id": "ntf_f6816035183c66f498c74fbe92ca9dae",
+      "run_id": "20261217T043204Z_5e4f9bc1",
+      "created_at_utc": "2026-12-17T04:32:32.763026Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261217T043204Z_5e4f9bc1\n資料來源：CoinGecko＋公開現貨交易所\n\nAKT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.37713638\n幅度級距：+10%\n區間異動：+10.67%\n基準價格：US$0.34076414\n24H：+7.90%\n4H RSI：58.63\n日線 RSI：34.45\n週線 RSI：36.77\n成交量：1.91×｜ELEVATED / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/akash-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AAKTUSD",
+      "batch_id": "ntf_f6816035183c66f498c74fbe92ca9dae",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "ee74439f20a7f66b57a639bcdfdb196653efc618d38817c0954e87f12fd4f9f6",
+      "alert_ranges": [
+        {
+          "symbol": "AKT",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
