@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T14:18:43.353539Z",
+  "updated_at_utc": "2026-12-17T14:48:27.531230Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -100661,6 +100661,47 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_a2ae08498360840cbc374ae4358e6100": {
+      "notification_id": "ntf_a2ae08498360840cbc374ae4358e6100",
+      "run_id": "20261217T144703Z_27f40c8e",
+      "created_at_utc": "2026-12-17T14:48:27.528758Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261217T144703Z_27f40c8e\n資料來源：CoinGecko＋公開現貨交易所\n\nWLD｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.22029078\n幅度級距：+20%\n區間異動：+20.82%\n基準價格：US$0.18232637\n24H：+17.61%\n4H RSI：60.15\n日線 RSI：32.88\n週線 RSI：35.53\n成交量：3.78×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/worldcoin-wld\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWLDUSDT\n\nDOT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.57334199\n幅度級距：+10%\n區間異動：+10.22%\n基準價格：US$0.5201782\n24H：+7.68%\n4H RSI：60.94\n日線 RSI：31.66\n週線 RSI：29.80\n成交量：1.91×｜ELEVATED\n背離：WEEKLY_BULLISH\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/polkadot\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ADOTUSDT\n\nFLOCK｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.027056926\n幅度級距：+10%\n區間異動：+10.15%\n基準價格：US$0.024563952\n24H：+7.94%\n4H RSI：61.02\n日線 RSI：42.04\n週線 RSI：36.09\n成交量：1.36×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/flock-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AFLOCKUSD\n\nAPT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.33949129\n幅度級距：+10%\n區間異動：+10.08%\n基準價格：US$0.30839862\n24H：+8.53%\n4H RSI：57.58\n日線 RSI：30.73\n週線 RSI：32.48\n成交量：1.32×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/aptos\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAPTUSDT",
+      "batch_id": "ntf_a2ae08498360840cbc374ae4358e6100",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "4cf24b70024bfba483d2f9b03432e8b49804c7ec3be3c454fdc55a741b1861cc",
+      "alert_ranges": [
+        {
+          "symbol": "WLD",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "DOT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "FLOCK",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "APT",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
