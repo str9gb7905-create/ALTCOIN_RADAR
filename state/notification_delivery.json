@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T18:35:20.232948Z",
+  "updated_at_utc": "2026-12-17T18:49:17.171432Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -101610,6 +101610,37 @@
       "alert_ranges": [
         {
           "symbol": "STORJ",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_eb69cf11c669886ecb20420f046be657": {
+      "notification_id": "ntf_eb69cf11c669886ecb20420f046be657",
+      "run_id": "20261217T184649Z_0086ee71",
+      "created_at_utc": "2026-12-17T18:49:17.169575Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261217T184649Z_0086ee71\n資料來源：CoinGecko＋公開現貨交易所\n\nGLMR｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0022618013\n幅度級距：+30%\n區間異動：+30.15%\n基準價格：US$0.0017377932\n24H：+28.49%\n4H RSI：39.99\n日線 RSI：13.57\n週線 RSI：25.89\n成交量：6.19×｜STRONG\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/moonbeam\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AGLMRUSD\n\nSAND｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.028881797\n幅度級距：+10%\n區間異動：+10.01%\n基準價格：US$0.026253931\n24H：+9.77%\n4H RSI：59.88\n日線 RSI：31.61\n週線 RSI：34.30\n成交量：0.99×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/the-sandbox\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ASANDUSDT",
+      "batch_id": "ntf_eb69cf11c669886ecb20420f046be657",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "ec2ff46140528c0b6a08fe74bc1009d425b8a4c0bb567ada88f2ea9b1337e3da",
+      "alert_ranges": [
+        {
+          "symbol": "GLMR",
+          "direction": "UP",
+          "level": 30
+        },
+        {
+          "symbol": "SAND",
           "direction": "UP",
           "level": 10
         }
