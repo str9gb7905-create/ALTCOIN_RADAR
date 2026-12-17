@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T19:19:08.706064Z",
+  "updated_at_utc": "2026-12-17T19:19:12.395905Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -101677,13 +101677,13 @@
       "notification_id": "ntf_1c4dcf55f738e6d030683a162031e48d",
       "run_id": "20261217T191704Z_94851a74",
       "created_at_utc": "2026-12-17T19:19:08.702290Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-17T19:19:12.395879Z",
       "event_count": 5,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261217T191704Z_94851a74\n資料來源：CoinGecko＋公開現貨交易所\n\nCRO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.03595738\n幅度級距：+10%\n區間異動：+10.28%\n基準價格：US$0.032605433\n24H：+9.87%\n4H RSI：51.76\n日線 RSI：36.73\n週線 RSI：27.95\n成交量：1.22×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/crypto-com-chain\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ACROUSDT\n\nAR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.979995\n幅度級距：+10%\n區間異動：+10.25%\n基準價格：US$1.7959925\n24H：+9.70%\n4H RSI：59.39\n日線 RSI：29.88\n週線 RSI：37.54\n成交量：1.04×｜NORMAL\n背離：WEEKLY_BEARISH\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arweave\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AARUSD\n\nLNQ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0040540867\n幅度級距：+10%\n區間異動：+10.19%\n基準價格：US$0.0036791152\n24H：+10.19%\n4H RSI：58.91\n日線 RSI：38.72\n週線 RSI：42.07\n成交量：0.67×｜WEAK / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/linqai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3ALNQUSDT\n\nRENDER｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.0616374\n幅度級距：+10%\n區間異動：+10.01%\n基準價格：US$0.96499657\n24H：+9.14%\n4H RSI：59.37\n日線 RSI：31.21\n週線 RSI：34.56\n成交量：1.11×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/render-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ARENDERUSD",
       "batch_id": "ntf_1c4dcf55f738e6d030683a162031e48d",
