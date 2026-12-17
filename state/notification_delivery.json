@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T21:48:01.353983Z",
+  "updated_at_utc": "2026-12-17T21:48:04.841991Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -101977,13 +101977,13 @@
       "notification_id": "ntf_e597e827968206b5b68b31375a7a5e4d",
       "run_id": "20261217T214628Z_d5d034bc",
       "created_at_utc": "2026-12-17T21:48:01.352628Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-17T21:48:04.841965Z",
       "event_count": 4,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261217T214628Z_d5d034bc\n資料來源：CoinGecko＋公開現貨交易所\n\nWAVES｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.076772273\n幅度級距：-10%\n區間異動：-12.15%\n基準價格：US$0.08738877\n24H：-8.29%\n4H RSI：35.65\n日線 RSI：19.86\n週線 RSI：23.95\n成交量：2.58×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/waves\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWAVESUSDT\n\nEDU｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.03349664\n幅度級距：+10%\n區間異動：+10.24%\n基準價格：US$0.030385232\n24H：+10.10%\n4H RSI：55.62\n日線 RSI：37.89\n週線 RSI：36.11\n成交量：0.99×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/edu-coin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AEDUUSDT",
       "batch_id": "ntf_e597e827968206b5b68b31375a7a5e4d",
