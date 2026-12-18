@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-18T07:47:58.457977Z",
+  "updated_at_utc": "2026-12-18T08:18:03.517975Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -102439,6 +102439,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_8efee938fa5c703f80a24b3a406f9f98": {
+      "notification_id": "ntf_8efee938fa5c703f80a24b3a406f9f98",
+      "run_id": "20261218T081708Z_8fc042a4",
+      "created_at_utc": "2026-12-18T08:18:03.515702Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261218T081708Z_8fc042a4\n資料來源：CoinGecko＋公開現貨交易所\n\nFLOKI｜層級升高\n觸發：由近24H低點上漲\n價格：US$1.7900697e-05\n幅度級距：+20%\n區間異動：+23.60%\n基準價格：US$1.4482835e-05\n24H：+22.53%\n4H RSI：76.66\n日線 RSI：47.96\n週線 RSI：32.23\n成交量：11.09×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/floki\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AFLOKIUSDT",
+      "batch_id": "ntf_8efee938fa5c703f80a24b3a406f9f98",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "8996178089618e9eddf32b371e8400e4f70ccc95d1ecc1fdcb8f31c6fceb2d8e",
+      "alert_ranges": [
+        {
+          "symbol": "FLOKI",
+          "direction": "UP",
+          "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
