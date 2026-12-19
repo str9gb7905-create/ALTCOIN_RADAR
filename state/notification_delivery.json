@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-19T04:18:10.687221Z",
+  "updated_at_utc": "2026-12-19T04:18:13.714018Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -103537,13 +103537,13 @@
       "notification_id": "ntf_7f9a36053ff86adb33c937bf51b0f1e8",
       "run_id": "20261219T041708Z_4d336c31",
       "created_at_utc": "2026-12-19T04:18:10.685819Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-19T04:18:13.714001Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261219T041708Z_4d336c31\n資料來源：CoinGecko＋公開現貨交易所\n\nLAT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00010521001\n幅度級距：+10%\n區間異動：+11.73%\n基準價格：US$9.4166693e-05\n24H：-1.39%\n4H RSI：15.41\n日線 RSI：10.76\n週線 RSI：31.43\n成交量：0.55×｜WEAK\n背離：DAILY_BULLISH, WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/platon-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3ALATUSDT\n\nAR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$2.0541642\n幅度級距：+10%\n區間異動：+10.49%\n基準價格：US$1.8591133\n24H：+7.93%\n4H RSI：69.16\n日線 RSI：40.87\n週線 RSI：38.80\n成交量：0.90×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arweave\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AARUSDT",
       "batch_id": "ntf_7f9a36053ff86adb33c937bf51b0f1e8",
