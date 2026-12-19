@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-19T03:48:11.492081Z",
+  "updated_at_utc": "2026-12-19T04:02:52.464047Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -103497,6 +103497,37 @@
         {
           "symbol": "GLMR",
           "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_486ba1d7dcb8a561b6a14ba490e4d9da": {
+      "notification_id": "ntf_486ba1d7dcb8a561b6a14ba490e4d9da",
+      "run_id": "20261219T040209Z_2a00076d",
+      "created_at_utc": "2026-12-19T04:02:52.462058Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261219T040209Z_2a00076d\n資料來源：CoinGecko＋公開現貨交易所\n\nAGI｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0026713763\n幅度級距：+10%\n區間異動：+10.29%\n基準價格：US$0.0024221882\n24H：+5.72%\n4H RSI：69.73\n日線 RSI：43.93\n週線 RSI：32.94\n成交量：1.03×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/delysium\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAGIUSDT\n\nAPT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.37451314\n幅度級距：+10%\n區間異動：+10.20%\n基準價格：US$0.33983909\n24H：+8.41%\n4H RSI：73.32\n日線 RSI：46.65\n週線 RSI：32.47\n成交量：1.53×｜ELEVATED\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Binance\nCoinGecko：\nhttps://www.coingecko.com/en/coins/aptos\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BINANCE%3AAPTUSDT",
+      "batch_id": "ntf_486ba1d7dcb8a561b6a14ba490e4d9da",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "db65824d7c60e4134dd609fcb1c74488231a1e27a60e9854342c2275ccab714c",
+      "alert_ranges": [
+        {
+          "symbol": "AGI",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "APT",
+          "direction": "UP",
           "level": 10
         }
       ],
