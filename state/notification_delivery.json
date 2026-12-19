@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-19T05:03:13.496900Z",
+  "updated_at_utc": "2026-12-19T05:33:23.386018Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -103589,6 +103589,32 @@
         },
         {
           "symbol": "SYN",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_0094a5e4c03e163623a17ac7e5ddc699": {
+      "notification_id": "ntf_0094a5e4c03e163623a17ac7e5ddc699",
+      "run_id": "20261219T053209Z_ccba3db1",
+      "created_at_utc": "2026-12-19T05:33:23.384002Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261219T053209Z_ccba3db1\n資料來源：CoinGecko＋公開現貨交易所\n\nPEPE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$4.1198352e-06\n幅度級距：+10%\n區間異動：+10.68%\n基準價格：US$3.7221694e-06\n24H：+10.01%\n4H RSI：73.04\n日線 RSI：59.28\n週線 RSI：47.06\n成交量：2.73×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pepe\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3APEPEUSDT",
+      "batch_id": "ntf_0094a5e4c03e163623a17ac7e5ddc699",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "55927a674c1c5b69d35c59c98de2ec41239d23552bba8a0af42861ed9b299b90",
+      "alert_ranges": [
+        {
+          "symbol": "PEPE",
           "direction": "UP",
           "level": 10
         }
