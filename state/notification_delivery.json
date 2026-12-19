@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-19T07:48:36.112742Z",
+  "updated_at_utc": "2026-12-19T08:03:03.363738Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -103832,6 +103832,42 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_0bc1c00130251c811b0c1a60689ec4e9": {
+      "notification_id": "ntf_0bc1c00130251c811b0c1a60689ec4e9",
+      "run_id": "20261219T080156Z_107caba4",
+      "created_at_utc": "2026-12-19T08:03:03.361615Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261219T080156Z_107caba4\n資料來源：CoinGecko＋公開現貨交易所\n\nWEN｜再次觸發\n觸發：由近24H低點上漲\n價格：US$4.8334246e-06\n幅度級距：+10%\n區間異動：+10.53%\n基準價格：US$4.3730211e-06\n24H：+1.51%\n4H RSI：N/A\n日線 RSI：N/A\n週線 RSI：N/A\n成交量：0.99×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：None\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wen-4\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=MEXC%3AWENUSDT\n\nSYN｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.092178155\n幅度級距：+10%\n區間異動：+10.27%\n基準價格：US$0.083594696\n24H：+7.69%\n4H RSI：73.67\n日線 RSI：51.73\n週線 RSI：40.46\n成交量：2.33×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/synapse-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASYNUSDT\n\nDOGE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.049960624\n幅度級距：+10%\n區間異動：+10.18%\n基準價格：US$0.045343714\n24H：+8.83%\n4H RSI：69.84\n日線 RSI：41.07\n週線 RSI：30.81\n成交量：57.93×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/dogecoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ADOGEUSDT",
+      "batch_id": "ntf_0bc1c00130251c811b0c1a60689ec4e9",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "45211c947e700299cbdac250af069de089ef6c3f40696a43ee7cfb6e60b8d6b9",
+      "alert_ranges": [
+        {
+          "symbol": "WEN",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "SYN",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "DOGE",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
