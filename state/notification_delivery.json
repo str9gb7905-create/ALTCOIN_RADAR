@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-19T07:33:16.394168Z",
+  "updated_at_utc": "2026-12-19T07:33:19.787749Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -103775,13 +103775,13 @@
       "notification_id": "ntf_d52771624a441a32f9744e2b059ec7c8",
       "run_id": "20261219T073217Z_47e5965f",
       "created_at_utc": "2026-12-19T07:33:16.391867Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-19T07:33:19.787726Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261219T073217Z_47e5965f\n資料來源：CoinGecko＋公開現貨交易所\n\nCVC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.010734432\n幅度級距：+10%\n區間異動：+10.68%\n基準價格：US$0.0096984418\n24H：+7.81%\n4H RSI：49.18\n日線 RSI：26.91\n週線 RSI：31.56\n成交量：19.22×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/civic\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ACVCUSDT",
       "batch_id": "ntf_d52771624a441a32f9744e2b059ec7c8",
