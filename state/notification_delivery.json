@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-19T08:18:07.960693Z",
+  "updated_at_utc": "2026-12-19T08:18:11.405368Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -103873,13 +103873,13 @@
       "notification_id": "ntf_865674ad9ea9bd02e3fe0ad928ed7184",
       "run_id": "20261219T081653Z_d2c7133d",
       "created_at_utc": "2026-12-19T08:18:07.958926Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-19T08:18:11.405346Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261219T081653Z_d2c7133d\n資料來源：CoinGecko＋公開現貨交易所\n\nSOL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$60.26731\n幅度級距：+10%\n區間異動：+10.04%\n基準價格：US$54.767408\n24H：+8.72%\n4H RSI：67.57\n日線 RSI：37.63\n週線 RSI：29.59\n成交量：19.60×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/solana\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ASOLUSDT",
       "batch_id": "ntf_865674ad9ea9bd02e3fe0ad928ed7184",
