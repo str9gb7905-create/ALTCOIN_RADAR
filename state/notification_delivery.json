@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-20T04:17:11.009459Z",
+  "updated_at_utc": "2026-12-20T04:32:41.432373Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -104569,6 +104569,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_93c8a1ba5643915307b13ea8da83da9d": {
+      "notification_id": "ntf_93c8a1ba5643915307b13ea8da83da9d",
+      "run_id": "20261220T043209Z_6a5830a5",
+      "created_at_utc": "2026-12-20T04:32:41.429694Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261220T043209Z_6a5830a5\n資料來源：CoinGecko＋公開現貨交易所\n\nWAVES｜方向改變\n觸發：由近24H高點下跌\n價格：US$0.082761544\n幅度級距：-10%\n區間異動：-13.67%\n基準價格：US$0.095864796\n24H：-3.30%\n4H RSI：38.61\n日線 RSI：23.75\n週線 RSI：23.95\n成交量：0.56×｜WEAK\n背離：WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/waves\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWAVESUSDT",
+      "batch_id": "ntf_93c8a1ba5643915307b13ea8da83da9d",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "92c1b5067338adc5cbaf0c27126c28dc94956bca059a30d0708a3ed356e39a84",
+      "alert_ranges": [
+        {
+          "symbol": "WAVES",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
