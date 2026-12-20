@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-20T19:47:40.720949Z",
+  "updated_at_utc": "2026-12-20T20:02:49.513838Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -105121,6 +105121,32 @@
         {
           "symbol": "GLMR",
           "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_23c96cb7a6359206d72be3fa1883a5c8": {
+      "notification_id": "ntf_23c96cb7a6359206d72be3fa1883a5c8",
+      "run_id": "20261220T200209Z_6141c5ef",
+      "created_at_utc": "2026-12-20T20:02:49.511517Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261220T200209Z_6141c5ef\n資料來源：CoinGecko＋公開現貨交易所\n\nPHA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.027879265\n幅度級距：+10%\n區間異動：+14.67%\n基準價格：US$0.024311642\n24H：+12.67%\n4H RSI：78.07\n日線 RSI：44.23\n週線 RSI：41.08\n成交量：3.15×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pha\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3APHAUSDT",
+      "batch_id": "ntf_23c96cb7a6359206d72be3fa1883a5c8",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "dfd87c259e9339dfad9be54b960f06f5dd6da73ce6c7ce8d05524337eeba573d",
+      "alert_ranges": [
+        {
+          "symbol": "PHA",
+          "direction": "UP",
           "level": 10
         }
       ],
