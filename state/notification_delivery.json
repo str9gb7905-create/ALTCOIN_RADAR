@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-20T07:32:52.208682Z",
+  "updated_at_utc": "2026-12-20T08:32:36.102880Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -104669,6 +104669,32 @@
         {
           "symbol": "STRK",
           "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_9af3c5080658045074dc8fc277b5587e": {
+      "notification_id": "ntf_9af3c5080658045074dc8fc277b5587e",
+      "run_id": "20261220T083201Z_49d7581d",
+      "created_at_utc": "2026-12-20T08:32:36.101338Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261220T083201Z_49d7581d\n資料來源：CoinGecko＋公開現貨交易所\n\nCPOOL｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.016154362\n幅度級距：-10%\n區間異動：-10.84%\n基準價格：US$0.018119202\n24H：-7.62%\n4H RSI：49.33\n日線 RSI：48.66\n週線 RSI：38.64\n成交量：0.23×｜WEAK\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/clearpool\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACPOOLUSD",
+      "batch_id": "ntf_9af3c5080658045074dc8fc277b5587e",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "d1f892e1f91240a76c58e27964e2e34ad8f6ced34e9db3eba6decceaefcf9e41",
+      "alert_ranges": [
+        {
+          "symbol": "CPOOL",
+          "direction": "DOWN",
           "level": 10
         }
       ],
