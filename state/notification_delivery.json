@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-20T11:17:52.061067Z",
+  "updated_at_utc": "2026-12-20T12:17:22.293651Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -104798,6 +104798,32 @@
       "alert_ranges": [
         {
           "symbol": "CPOOL",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_dc61fc1b0716dce87021515763c3e301": {
+      "notification_id": "ntf_dc61fc1b0716dce87021515763c3e301",
+      "run_id": "20261220T121655Z_30a3fce2",
+      "created_at_utc": "2026-12-20T12:17:22.291479Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261220T121655Z_30a3fce2\n資料來源：CoinGecko＋公開現貨交易所\n\nFET｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.082796797\n幅度級距：-10%\n區間異動：-10.37%\n基準價格：US$0.092373755\n24H：-8.39%\n4H RSI：40.37\n日線 RSI：38.56\n週線 RSI：35.07\n成交量：3.32×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/fetch-ai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AFETUSDT",
+      "batch_id": "ntf_dc61fc1b0716dce87021515763c3e301",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "649db3112d0eaff3129ac788cef6130b0a88e9e1832282ef8e15976d3408c4ce",
+      "alert_ranges": [
+        {
+          "symbol": "FET",
           "direction": "DOWN",
           "level": 10
         }
