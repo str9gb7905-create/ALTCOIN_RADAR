@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-20T12:17:29.444221Z",
+  "updated_at_utc": "2026-12-20T12:32:43.973795Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -104824,6 +104824,32 @@
       "alert_ranges": [
         {
           "symbol": "FET",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_aa29dbcd3b188fd8f71da6cf06a5de51": {
+      "notification_id": "ntf_aa29dbcd3b188fd8f71da6cf06a5de51",
+      "run_id": "20261220T123207Z_c59b3047",
+      "created_at_utc": "2026-12-20T12:32:43.971514Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261220T123207Z_c59b3047\n資料來源：CoinGecko＋公開現貨交易所\n\nAIOT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.057111641\n幅度級距：-10%\n區間異動：-10.09%\n基準價格：US$0.063517418\n24H：-10.12%\n4H RSI：32.54\n日線 RSI：33.76\n週線 RSI：45.28\n成交量：0.95×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/okzoo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAIOTUSDT",
+      "batch_id": "ntf_aa29dbcd3b188fd8f71da6cf06a5de51",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "79f142b6c0052059a5d8a3d81b8267998e34d5b5bff655bac01d1cc1b278434c",
+      "alert_ranges": [
+        {
+          "symbol": "AIOT",
           "direction": "DOWN",
           "level": 10
         }
