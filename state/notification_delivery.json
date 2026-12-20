@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-20T16:02:46.668513Z",
+  "updated_at_utc": "2026-12-20T16:32:47.895533Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -104930,6 +104930,32 @@
           "symbol": "FTT",
           "direction": "UP",
           "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_401ce49e75f46d03106f90d4e1358730": {
+      "notification_id": "ntf_401ce49e75f46d03106f90d4e1358730",
+      "run_id": "20261220T163210Z_90c0fe54",
+      "created_at_utc": "2026-12-20T16:32:47.893204Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261220T163210Z_90c0fe54\n資料來源：CoinGecko＋公開現貨交易所\n\nONDO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.20125616\n幅度級距：-10%\n區間異動：-10.03%\n基準價格：US$0.22368024\n24H：-9.17%\n4H RSI：38.15\n日線 RSI：38.66\n週線 RSI：33.00\n成交量：2.74×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ondo-finance\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AONDOUSD",
+      "batch_id": "ntf_401ce49e75f46d03106f90d4e1358730",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "fdf61f399b9d17bc2571d486b9409c736814488a7e7f1aa211a72107ca31467a",
+      "alert_ranges": [
+        {
+          "symbol": "ONDO",
+          "direction": "DOWN",
+          "level": 10
         }
       ],
       "repeat_suppressed_count": 0
