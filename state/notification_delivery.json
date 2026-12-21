@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-21T11:33:21.356077Z",
+  "updated_at_utc": "2026-12-21T12:18:04.948291Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -105792,6 +105792,32 @@
           "symbol": "HUMA",
           "direction": "UP",
           "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_7232b3028e842de1924b9366bb44a7cf": {
+      "notification_id": "ntf_7232b3028e842de1924b9366bb44a7cf",
+      "run_id": "20261221T121713Z_cb16f6ca",
+      "created_at_utc": "2026-12-21T12:18:04.946465Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261221T121713Z_cb16f6ca\n資料來源：CoinGecko＋公開現貨交易所\n\nLAT｜層級升高\n觸發：由近24H高點下跌\n價格：US$7.5060438e-05\n幅度級距：-20%\n區間異動：-22.11%\n基準價格：US$9.6362582e-05\n24H：-21.31%\n4H RSI：16.70\n日線 RSI：11.69\n週線 RSI：20.61\n成交量：0.15×｜WEAK\n背離：DAILY_BULLISH, WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/platon-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3ALATUSDT",
+      "batch_id": "ntf_7232b3028e842de1924b9366bb44a7cf",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "5c56db48791435e0c1ab8ed2990e9b17aec879e3e752391aedfba3244b393138",
+      "alert_ranges": [
+        {
+          "symbol": "LAT",
+          "direction": "DOWN",
+          "level": 20
         }
       ],
       "repeat_suppressed_count": 0
