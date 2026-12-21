@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-21T01:17:38.669474Z",
+  "updated_at_utc": "2026-12-21T01:32:56.772826Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -105374,6 +105374,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_65677234495ae4a5066e21ac33614153": {
+      "notification_id": "ntf_65677234495ae4a5066e21ac33614153",
+      "run_id": "20261221T013217Z_01055c72",
+      "created_at_utc": "2026-12-21T01:32:56.770492Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261221T013217Z_01055c72\n資料來源：CoinGecko＋公開現貨交易所\n\nHFT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0024195488\n幅度級距：-10%\n區間異動：-11.45%\n基準價格：US$0.0027323947\n24H：-10.37%\n4H RSI：41.76\n日線 RSI：33.68\n週線 RSI：31.67\n成交量：0.68×｜WEAK\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/hashflow\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AHFTUSD",
+      "batch_id": "ntf_65677234495ae4a5066e21ac33614153",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "152efe75435dba8129ad69a7fa2a8ee78296b922c4b0a68578f16ab3bbec0a1a",
+      "alert_ranges": [
+        {
+          "symbol": "HFT",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
