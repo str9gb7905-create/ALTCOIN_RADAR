@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261220T234718Z_706c079e",
-  "updated_at": "2026-12-20T23:47:51.550705Z",
+  "last_run_id": "20261221T000200Z_0d58173c",
+  "updated_at": "2026-12-21T00:02:34.808923Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -88,7 +88,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:47:51.550705Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -352,7 +352,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:47:51.550705Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -368,13 +368,13 @@
               {
                 "timestamp": "2026-05-11",
                 "price": 0.1849,
-                "rsi": 40.22803604050846,
+                "rsi": 39.73884364122937,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-08-17",
                 "price": 0.1192,
-                "rsi": 43.840110286073795,
+                "rsi": 43.62158493500401,
                 "confirmed": true
               }
             ]
@@ -650,7 +650,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:47:51.550705Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -862,7 +862,7 @@
       "history_source": "Kraken",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:47:51.550705Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -920,7 +920,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:47:51.550705Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1005,10 +1005,10 @@
     },
     "ZIL": {
       "coingecko_id": "zilliqa",
-      "history_source": "KuCoin",
+      "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:47:51.550705Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1062,7 +1062,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:47:51.550705Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1183,7 +1183,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:32:28.846592Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [
           {
@@ -1386,7 +1386,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:47:51.550705Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -2150,7 +2150,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-20T23:47:51.550705Z",
+      "last_seen_at": "2026-12-21T00:02:34.808923Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2169,13 +2169,13 @@
               {
                 "timestamp": "2026-06-01",
                 "price": 0.2446,
-                "rsi": 26.12264854199114,
+                "rsi": 25.55131671085526,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-08-17",
                 "price": 0.18,
-                "rsi": 31.144096267192793,
+                "rsi": 30.796778015394025,
                 "confirmed": true
               }
             ]
