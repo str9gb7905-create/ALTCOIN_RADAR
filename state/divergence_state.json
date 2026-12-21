@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261221T130216Z_e06eb8a2",
-  "updated_at": "2026-12-21T13:03:03.727017Z",
+  "last_run_id": "20261221T131717Z_7e4539cb",
+  "updated_at": "2026-12-21T13:17:59.542571Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -88,7 +88,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -841,7 +841,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -920,7 +920,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1062,7 +1062,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1183,7 +1183,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
         "active_signals": [
           {
@@ -1240,7 +1240,7 @@
       "history_source": "Kraken",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1273,7 +1273,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1386,7 +1386,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1823,7 +1823,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3845,31 +3845,12 @@
     },
     "STORJ": {
       "coingecko_id": "storj",
-      "history_source": "Kraken",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-21T13:03:03.727017Z",
+      "last_seen_at": "2026-12-21T13:17:59.542571Z",
       "daily": {
-        "active_signals": [
-          {
-            "type": "DAILY_BULLISH",
-            "signature": "STORJ|1D|BULLISH|2026-12-05|2026-12-16",
-            "pivots": [
-              {
-                "timestamp": "2026-12-05",
-                "price": 0.00939,
-                "rsi": 16.1514573589442,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-12-16",
-                "price": 0.00687,
-                "rsi": 19.43030576208176,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "STORJ|1D|BULLISH|2026-12-05|2026-12-16"
         ]
