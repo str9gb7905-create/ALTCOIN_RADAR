@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-21T07:47:27.021426Z",
+  "updated_at_utc": "2026-12-21T08:32:36.543176Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -105582,6 +105582,32 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_9b57c48560af699d17e323a3d8a4b986": {
+      "notification_id": "ntf_9b57c48560af699d17e323a3d8a4b986",
+      "run_id": "20261221T083200Z_400e7e11",
+      "created_at_utc": "2026-12-21T08:32:36.541331Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261221T083200Z_400e7e11\n資料來源：CoinGecko＋公開現貨交易所\n\nSTORJ｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0067473038\n幅度級距：-10%\n區間異動：-10.54%\n基準價格：US$0.0075422204\n24H：-9.95%\n4H RSI：27.74\n日線 RSI：22.11\n週線 RSI：14.73\n成交量：0.99×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/storj\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ASTORJUSD",
+      "batch_id": "ntf_9b57c48560af699d17e323a3d8a4b986",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "260fa4b6ea0979de7dd63f7d078d84c03257ceeeed50de44515fc555cef57986",
+      "alert_ranges": [
+        {
+          "symbol": "STORJ",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
