@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-21T08:47:24.117105Z",
+  "updated_at_utc": "2026-12-21T09:17:30.125110Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -105635,6 +105635,32 @@
         {
           "symbol": "CKB",
           "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_ce74ab691f1fa2a9ae1e8212ce213149": {
+      "notification_id": "ntf_ce74ab691f1fa2a9ae1e8212ce213149",
+      "run_id": "20261221T091654Z_266b06fb",
+      "created_at_utc": "2026-12-21T09:17:30.123284Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261221T091654Z_266b06fb\n資料來源：CoinGecko＋公開現貨交易所\n\nPORTAL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.015972252\n幅度級距：+10%\n區間異動：+10.36%\n基準價格：US$0.014473047\n24H：+2.14%\n4H RSI：36.92\n日線 RSI：52.57\n週線 RSI：52.37\n成交量：0.68×｜WEAK\n背離：WEEKLY_BEARISH\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/portal-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3APORTALUSDT",
+      "batch_id": "ntf_ce74ab691f1fa2a9ae1e8212ce213149",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "7362490873b000a6769d20c841431915ed5ee87c6f021362949b75b45b69ff2d",
+      "alert_ranges": [
+        {
+          "symbol": "PORTAL",
+          "direction": "UP",
           "level": 10
         }
       ],
