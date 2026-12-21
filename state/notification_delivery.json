@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-21T12:18:12.894364Z",
+  "updated_at_utc": "2026-12-21T12:47:51.231255Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -105821,6 +105821,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_e2adc8ba005fc3c55078dc43aa917db3": {
+      "notification_id": "ntf_e2adc8ba005fc3c55078dc43aa917db3",
+      "run_id": "20261221T124651Z_8e404912",
+      "created_at_utc": "2026-12-21T12:47:51.229336Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261221T124651Z_8e404912\n資料來源：CoinGecko＋公開現貨交易所\n\nHUMA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0053743239\n幅度級距：+10%\n區間異動：+12.31%\n基準價格：US$0.0047851688\n24H：+11.32%\n4H RSI：70.26\n日線 RSI：31.88\n週線 RSI：33.57\n成交量：5.84×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/huma-finance\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AHUMAUSDT",
+      "batch_id": "ntf_e2adc8ba005fc3c55078dc43aa917db3",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "444e867e617030869aff8b9bc4769eb6af77923603055d7ef7414836a71d328c",
+      "alert_ranges": [
+        {
+          "symbol": "HUMA",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
