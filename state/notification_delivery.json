@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-22T14:33:11.545656Z",
+  "updated_at_utc": "2026-12-22T15:17:32.264329Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -106984,6 +106984,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_883f16a2f95ffd84cc575eb1a7a7b036": {
+      "notification_id": "ntf_883f16a2f95ffd84cc575eb1a7a7b036",
+      "run_id": "20261222T151651Z_ec2fbf50",
+      "created_at_utc": "2026-12-22T15:17:32.262818Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261222T151651Z_ec2fbf50\n資料來源：CoinGecko＋公開現貨交易所\n\nMEME｜方向改變\n觸發：由近24H低點上漲\n價格：US$0.00037136258\n幅度級距：+10%\n區間異動：+14.17%\n基準價格：US$0.00032526956\n24H：+12.38%\n4H RSI：44.77\n日線 RSI：46.71\n週線 RSI：39.28\n成交量：6.74×｜STRONG\n背離：WEEKLY_BEARISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/memecoin-2\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AMEMEUSDT",
+      "batch_id": "ntf_883f16a2f95ffd84cc575eb1a7a7b036",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "865977c85021b0c18012790b5885c464b22ef0721b0cd90e171ab6af4f9b68d1",
+      "alert_ranges": [
+        {
+          "symbol": "MEME",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
