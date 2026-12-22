@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261222T211656Z_2b3e6ab4",
-  "updated_at": "2026-12-22T21:17:23.828753Z",
+  "last_run_id": "20261222T213208Z_0e8a21da",
+  "updated_at": "2026-12-22T21:32:37.355480Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -88,7 +88,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-22T21:17:23.828753Z",
+      "last_seen_at": "2026-12-22T21:32:37.355480Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -650,7 +650,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-22T21:17:23.828753Z",
+      "last_seen_at": "2026-12-22T21:32:37.355480Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1242,7 +1242,7 @@
       "history_source": "Kraken",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-22T21:17:23.828753Z",
+      "last_seen_at": "2026-12-22T21:32:37.355480Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -2068,7 +2068,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-22T21:17:23.828753Z",
+      "last_seen_at": "2026-12-22T21:32:37.355480Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -2193,7 +2193,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-22T21:17:23.828753Z",
+      "last_seen_at": "2026-12-22T21:32:37.355480Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2866,7 +2866,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-22T21:17:23.828753Z",
+      "last_seen_at": "2026-12-22T21:32:37.355480Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3423,59 +3423,16 @@
     },
     "FIL": {
       "coingecko_id": "filecoin",
-      "history_source": "Gate",
+      "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-19T14:32:15.338698Z",
+      "last_seen_at": "2026-12-22T21:32:37.355480Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
       },
       "weekly": {
-        "active_signals": [
-          {
-            "type": "WEEKLY_BULLISH",
-            "signature": "FIL|1W|BULLISH|2026-07-27|2026-08-17",
-            "pivots": [
-              {
-                "timestamp": "2026-07-27",
-                "price": 0.6545,
-                "rsi": 37.17217790483622,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-08-17",
-                "price": 0.611,
-                "rsi": 42.01024623828505,
-                "confirmed": true
-              }
-            ]
-          },
-          {
-            "type": "WEEKLY_BULLISH_CONSECUTIVE",
-            "signature": "FIL|1W|BULLISH_CONSECUTIVE|2026-06-22|2026-07-27|2026-08-17",
-            "pivots": [
-              {
-                "timestamp": "2026-06-22",
-                "price": 0.688,
-                "rsi": 35.10531706674007,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-07-27",
-                "price": 0.6545,
-                "rsi": 37.17217790483622,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-08-17",
-                "price": 0.611,
-                "rsi": 42.01024623828505,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "FIL|1W|BEARISH|2026-09-20|2026-10-11",
           "FIL|1W|BULLISH_CONSECUTIVE|2026-06-22|2026-07-27|2026-08-17",
