@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-22T23:17:55.386920Z",
+  "updated_at_utc": "2026-12-23T00:03:14.632999Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -107650,6 +107650,37 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_db69ce6071258b1b92741b45be44dde4": {
+      "notification_id": "ntf_db69ce6071258b1b92741b45be44dde4",
+      "run_id": "20261223T000216Z_138c7853",
+      "created_at_utc": "2026-12-23T00:03:14.630408Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261223T000216Z_138c7853\n資料來源：CoinGecko＋公開現貨交易所\n\nXEC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$4.6228802e-06\n幅度級距：+10%\n區間異動：+10.43%\n基準價格：US$4.1862294e-06\n24H：+6.45%\n4H RSI：55.09\n日線 RSI：43.95\n週線 RSI：34.36\n成交量：0.93×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ecash\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AXECUSDT\n\nNEAR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$2.2384182\n幅度級距：+10%\n區間異動：+10.04%\n基準價格：US$2.0341197\n24H：+2.99%\n4H RSI：48.91\n日線 RSI：35.11\n週線 RSI：43.01\n成交量：0.97×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/near\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ANEARUSDT",
+      "batch_id": "ntf_db69ce6071258b1b92741b45be44dde4",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "d414247614b396e5bbee2d508a3cd589b84809c05ef0fa204b4194e16b01ae17",
+      "alert_ranges": [
+        {
+          "symbol": "XEC",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "NEAR",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
