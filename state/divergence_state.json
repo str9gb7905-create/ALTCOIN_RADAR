@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261223T170149Z_42440d7e",
-  "updated_at": "2026-12-23T17:02:22.174869Z",
+  "last_run_id": "20261223T171656Z_49516824",
+  "updated_at": "2026-12-23T17:17:38.054484Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -426,7 +426,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-23T17:02:22.174869Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
         "active_signals": [
           {
@@ -652,7 +652,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-23T17:02:22.174869Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -759,7 +759,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-23T03:47:46.691958Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1010,7 +1010,7 @@
       "history_source": "KuCoin",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-23T17:02:22.174869Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1206,7 +1206,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-23T17:02:22.174869Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2216,7 +2216,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-23T17:02:22.174869Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2577,7 +2577,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-23T17:02:22.174869Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2773,28 +2773,9 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-07T04:48:08.299247Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
-        "active_signals": [
-          {
-            "type": "DAILY_BULLISH",
-            "signature": "TLM|1D|BULLISH|2026-11-14|2026-11-20",
-            "pivots": [
-              {
-                "timestamp": "2026-11-14",
-                "price": 0.000867,
-                "rsi": 29.399089513447436,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-11-20",
-                "price": 0.000849,
-                "rsi": 35.816277714312264,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "TLM|1D|BEARISH|2026-09-02|2026-09-16",
           "TLM|1D|BULLISH|2026-10-18|2026-10-25",
@@ -2889,7 +2870,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-23T17:02:22.174869Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3559,7 +3540,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-23T17:02:22.174869Z",
+      "last_seen_at": "2026-12-23T17:17:38.054484Z",
       "daily": {
         "active_signals": [
           {
