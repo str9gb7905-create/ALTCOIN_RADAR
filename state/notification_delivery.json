@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-23T04:47:59.785324Z",
+  "updated_at_utc": "2026-12-23T05:02:54.782017Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -107873,6 +107873,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_feb092ffd1b8e071bfb08cd656b701fc": {
+      "notification_id": "ntf_feb092ffd1b8e071bfb08cd656b701fc",
+      "run_id": "20261223T050212Z_0c12302e",
+      "created_at_utc": "2026-12-23T05:02:54.780383Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261223T050212Z_0c12302e\n資料來源：CoinGecko＋公開現貨交易所\n\nETHFI｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.33295618\n幅度級距：-10%\n區間異動：-10.13%\n基準價格：US$0.37048431\n24H：-6.14%\n4H RSI：34.02\n日線 RSI：38.77\n週線 RSI：37.58\n成交量：1.33×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ether-fi\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AETHFIUSDT",
+      "batch_id": "ntf_feb092ffd1b8e071bfb08cd656b701fc",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "90eba3d32fd5394502bb3cd1a6b4cf0cf1ed28dcf87f845db8e564721b229077",
+      "alert_ranges": [
+        {
+          "symbol": "ETHFI",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
