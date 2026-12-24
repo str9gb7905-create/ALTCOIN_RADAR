@@ -1,7 +1,7 @@
 {
-  "run_id": "20261224T004659Z_5673cb62",
-  "started_at_utc": "2026-12-24T00:46:59.408432Z",
-  "completed_at_utc": "2026-12-24T00:47:31.988052Z",
+  "run_id": "20261224T010218Z_2ede7c9e",
+  "started_at_utc": "2026-12-24T01:02:18.876841Z",
+  "completed_at_utc": "2026-12-24T01:02:49.922239Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -16,7 +16,7 @@
   "divergence_attempted": 6,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 32.57962,
+  "elapsed_seconds": 31.045401,
   "API_requests_total": 75,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,18 +30,18 @@
     "MEXC": 8,
     "OKX": 9
   },
-  "elapsed_stage_a": 0.607737,
-  "elapsed_radar_state": 0.161922,
-  "elapsed_stage_b": 18.533441,
-  "elapsed_divergence": 13.275074,
-  "elapsed_total": 32.57962,
+  "elapsed_stage_a": 0.783405,
+  "elapsed_radar_state": 0.178653,
+  "elapsed_stage_b": 17.507189,
+  "elapsed_divergence": 12.573985,
+  "elapsed_total": 31.045401,
   "asset_enrichment_seconds": {
-    "AIOT": 1.993038,
-    "LNQ": 0.64486,
-    "RVN": 2.064948,
-    "TLM": 0.608889,
-    "WAVES": 1.994633,
-    "ZIL": 3.27691
+    "AIOT": 2.069222,
+    "LNQ": 0.613375,
+    "RVN": 1.910998,
+    "TLM": 0.651043,
+    "WAVES": 1.977115,
+    "ZIL": 3.074275
   },
   "stale_lock_recovered": false
 }
