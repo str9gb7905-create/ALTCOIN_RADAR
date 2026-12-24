@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-24T20:33:03.977450Z",
+  "updated_at_utc": "2026-12-24T22:02:37.222909Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -109473,6 +109473,32 @@
           "symbol": "STRK",
           "direction": "UP",
           "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_e6b10f8a1b9aa808e2db1eb031d28c86": {
+      "notification_id": "ntf_e6b10f8a1b9aa808e2db1eb031d28c86",
+      "run_id": "20261224T220208Z_2ecacb1b",
+      "created_at_utc": "2026-12-24T22:02:37.221438Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261224T220208Z_2ecacb1b\n資料來源：CoinGecko＋公開現貨交易所\n\nFLOW｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.012805737\n幅度級距：+10%\n區間異動：+10.35%\n基準價格：US$0.011604301\n24H：+10.25%\n4H RSI：83.47\n日線 RSI：39.93\n週線 RSI：25.28\n成交量：3.00×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/flow\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AFLOWUSD",
+      "batch_id": "ntf_e6b10f8a1b9aa808e2db1eb031d28c86",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "ce27dcc5fcea02a44951069c1099ba1bd617b9dd52682d0bc78285e065236840",
+      "alert_ranges": [
+        {
+          "symbol": "FLOW",
+          "direction": "UP",
+          "level": 10
         }
       ],
       "repeat_suppressed_count": 0
