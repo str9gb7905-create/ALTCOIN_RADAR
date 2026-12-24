@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261224T224719Z_39ef9570",
-  "updated_at": "2026-12-24T22:47:43.824029Z",
+  "last_run_id": "20261224T230204Z_7db5c76a",
+  "updated_at": "2026-12-24T23:02:30.844436Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -649,10 +649,10 @@
     },
     "STRK": {
       "coingecko_id": "starknet",
-      "history_source": "Binance",
+      "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-24T22:47:43.824029Z",
+      "last_seen_at": "2026-12-24T23:02:30.844436Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1007,10 +1007,10 @@
     },
     "ZIL": {
       "coingecko_id": "zilliqa",
-      "history_source": "Binance",
+      "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-24T22:47:43.824029Z",
+      "last_seen_at": "2026-12-24T23:02:30.844436Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1694,10 +1694,10 @@
     },
     "GALA": {
       "coingecko_id": "gala",
-      "history_source": "Binance",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-24T22:47:43.824029Z",
+      "last_seen_at": "2026-12-24T23:02:30.844436Z",
       "daily": {
         "active_signals": [
           {
@@ -1706,14 +1706,14 @@
             "pivots": [
               {
                 "timestamp": "2026-11-21",
-                "price": 0.001175,
-                "rsi": 25.71293982286177,
+                "price": 0.0011744,
+                "rsi": 25.791881384547054,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-12-05",
-                "price": 0.000987,
-                "rsi": 32.2543744101893,
+                "price": 0.0009842,
+                "rsi": 31.823985448663095,
                 "confirmed": true
               }
             ]
@@ -2233,10 +2233,10 @@
     },
     "WAVES": {
       "coingecko_id": "waves",
-      "history_source": "Bybit",
+      "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-24T22:47:43.824029Z",
+      "last_seen_at": "2026-12-24T23:02:30.844436Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2254,14 +2254,14 @@
             "pivots": [
               {
                 "timestamp": "2026-06-01",
-                "price": 0.2443,
-                "rsi": 25.32234324057248,
+                "price": 0.2446,
+                "rsi": 25.55131671085526,
                 "confirmed": true
               },
               {
                 "timestamp": "2026-08-17",
-                "price": 0.1811,
-                "rsi": 31.10382970326947,
+                "price": 0.18,
+                "rsi": 30.796778015394025,
                 "confirmed": true
               }
             ]
@@ -2292,10 +2292,10 @@
     },
     "ARPA": {
       "coingecko_id": "arpa",
-      "history_source": "Binance",
+      "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-24T22:47:43.824029Z",
+      "last_seen_at": "2026-12-24T23:02:30.844436Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2890,7 +2890,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-24T22:47:43.824029Z",
+      "last_seen_at": "2026-12-24T23:02:30.844436Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3632,10 +3632,10 @@
     },
     "FLOW": {
       "coingecko_id": "flow",
-      "history_source": "Binance",
+      "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-24T22:47:43.824029Z",
+      "last_seen_at": "2026-12-24T23:02:30.844436Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
