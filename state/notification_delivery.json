@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-24T10:02:57.248284Z",
+  "updated_at_utc": "2026-12-24T10:18:02.256161Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -108953,6 +108953,37 @@
       "alert_ranges": [
         {
           "symbol": "WLD",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_a7ade80fc8fc407cd87c64e80aea958d": {
+      "notification_id": "ntf_a7ade80fc8fc407cd87c64e80aea958d",
+      "run_id": "20261224T101718Z_fef31da4",
+      "created_at_utc": "2026-12-24T10:18:02.253624Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261224T101718Z_fef31da4\n資料來源：CoinGecko＋公開現貨交易所\n\nARPA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0075737894\n幅度級距：+10%\n區間異動：+11.55%\n基準價格：US$0.0067893721\n24H：+11.24%\n4H RSI：54.67\n日線 RSI：45.53\n週線 RSI：34.66\n成交量：1.01×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arpa\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AARPAUSD\n\nENA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.13231636\n幅度級距：+10%\n區間異動：+10.78%\n基準價格：US$0.11943719\n24H：+9.74%\n4H RSI：60.61\n日線 RSI：59.14\n週線 RSI：46.60\n成交量：1.10×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ethena\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AENAUSDT",
+      "batch_id": "ntf_a7ade80fc8fc407cd87c64e80aea958d",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "e7cd62fc4b48929f4154280ea40e1b17d1bb122377119dd708422c5169c59b76",
+      "alert_ranges": [
+        {
+          "symbol": "ARPA",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ENA",
           "direction": "UP",
           "level": 10
         }
