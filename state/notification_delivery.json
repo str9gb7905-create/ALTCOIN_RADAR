@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-25T04:17:45.502807Z",
+  "updated_at_utc": "2026-12-25T04:47:37.909500Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -109741,6 +109741,37 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_b2f3e2c74e29e37cd67b2f1cd4d82a6c": {
+      "notification_id": "ntf_b2f3e2c74e29e37cd67b2f1cd4d82a6c",
+      "run_id": "20261225T044708Z_425295a0",
+      "created_at_utc": "2026-12-25T04:47:37.907960Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261225T044708Z_425295a0\n資料來源：CoinGecko＋公開現貨交易所\n\nLAT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$7.7762489e-05\n幅度級距：+10%\n區間異動：+11.15%\n基準價格：US$6.9958852e-05\n24H：+8.17%\n4H RSI：45.54\n日線 RSI：14.40\n週線 RSI：20.61\n成交量：0.24×｜WEAK\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/platon-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3ALATUSDT\n\nCVC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.010523135\n幅度級距：+10%\n區間異動：+11.13%\n基準價格：US$0.0094690851\n24H：+9.53%\n4H RSI：50.47\n日線 RSI：22.51\n週線 RSI：25.53\n成交量：2.28×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/civic\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ACVCUSD",
+      "batch_id": "ntf_b2f3e2c74e29e37cd67b2f1cd4d82a6c",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "789f43d37db48fbdafbdf8b7ca6c216e214ae5bffbb0c63c142e5c97debad263",
+      "alert_ranges": [
+        {
+          "symbol": "LAT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "CVC",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 3
     }
   }
 }
