@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-26T19:18:12.035880Z",
+  "updated_at_utc": "2026-12-26T21:02:23.385318Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -111057,6 +111057,42 @@
           "symbol": "DYM",
           "direction": "UP",
           "level": 30
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_5a4f406d7bf521deaa5671d907e3f74c": {
+      "notification_id": "ntf_5a4f406d7bf521deaa5671d907e3f74c",
+      "run_id": "20261226T210142Z_e3bd06df",
+      "created_at_utc": "2026-12-26T21:02:23.383758Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261226T210142Z_e3bd06df\n資料來源：CoinGecko＋公開現貨交易所\n\nPSG｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.27527712\n幅度級距：+10%\n區間異動：+14.43%\n基準價格：US$0.24056479\n24H：+13.63%\n4H RSI：59.65\n日線 RSI：40.91\n週線 RSI：21.36\n成交量：1.09×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/paris-saint-germain-fan-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3APSGUSDT\n\nADX｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.027365013\n幅度級距：-10%\n區間異動：-10.66%\n基準價格：US$0.030630968\n24H：-3.14%\n4H RSI：49.37\n日線 RSI：28.09\n週線 RSI：26.91\n成交量：8.96×｜STRONG\n背離：DAILY_BEARISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/adex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AADXUSDT\n\nVANA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.63123705\n幅度級距：-10%\n區間異動：-10.18%\n基準價格：US$0.70276014\n24H：+1.31%\n4H RSI：50.76\n日線 RSI：50.10\n週線 RSI：33.09\n成交量：17.86×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vana\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AVANAUSDT",
+      "batch_id": "ntf_5a4f406d7bf521deaa5671d907e3f74c",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "e56ac29ab528d723dee82c60b5d600f693a46d74984ea8dcefe36c33ef6c94f1",
+      "alert_ranges": [
+        {
+          "symbol": "PSG",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ADX",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "VANA",
+          "direction": "DOWN",
+          "level": 10
         }
       ],
       "repeat_suppressed_count": 1
