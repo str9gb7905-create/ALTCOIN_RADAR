@@ -1,7 +1,7 @@
 {
-  "run_id": "20261226T134558Z_a4571547",
-  "started_at_utc": "2026-12-26T13:45:58.263881Z",
-  "completed_at_utc": "2026-12-26T13:46:20.210352Z",
+  "run_id": "20261226T140223Z_ca668c28",
+  "started_at_utc": "2026-12-26T14:02:23.821892Z",
+  "completed_at_utc": "2026-12-26T14:02:51.504103Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -16,8 +16,8 @@
   "divergence_attempted": 3,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 21.946469,
-  "API_requests_total": 53,
+  "elapsed_seconds": 27.682213,
+  "API_requests_total": 58,
   "requests_by_exchange": {
     "Binance": 4,
     "Bitget": 4,
@@ -28,17 +28,17 @@
     "Kraken": 2,
     "KuCoin": 4,
     "MEXC": 8,
-    "OKX": 4
+    "OKX": 9
   },
-  "elapsed_stage_a": 0.559466,
-  "elapsed_radar_state": 0.141811,
-  "elapsed_stage_b": 11.874534,
-  "elapsed_divergence": 9.369274,
-  "elapsed_total": 21.946469,
+  "elapsed_stage_a": 0.516662,
+  "elapsed_radar_state": 0.18465,
+  "elapsed_stage_b": 14.715074,
+  "elapsed_divergence": 12.264255,
+  "elapsed_total": 27.682213,
   "asset_enrichment_seconds": {
-    "AIOT": 1.400828,
-    "ID": 1.345867,
-    "LAZIO": 2.568693
+    "AIOT": 1.731633,
+    "ID": 2.016387,
+    "LAZIO": 2.672084
   },
   "stale_lock_recovered": false
 }
