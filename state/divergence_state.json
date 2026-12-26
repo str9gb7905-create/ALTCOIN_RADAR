@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261226T224639Z_8dd2385e",
-  "updated_at": "2026-12-26T22:47:14.130249Z",
+  "last_run_id": "20261226T230202Z_f2f2509b",
+  "updated_at": "2026-12-26T23:02:31.096056Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -957,7 +957,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-26T22:47:14.130249Z",
+      "last_seen_at": "2026-12-26T23:02:31.096056Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3183,7 +3183,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-26T22:47:14.130249Z",
+      "last_seen_at": "2026-12-26T23:02:31.096056Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3255,7 +3255,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-26T22:47:14.130249Z",
+      "last_seen_at": "2026-12-26T23:02:31.096056Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3321,7 +3321,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-26T22:47:14.130249Z",
+      "last_seen_at": "2026-12-26T23:02:31.096056Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3397,7 +3397,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-26T22:47:14.130249Z",
+      "last_seen_at": "2026-12-26T23:02:31.096056Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3544,7 +3544,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-26T22:47:14.130249Z",
+      "last_seen_at": "2026-12-26T23:02:31.096056Z",
       "daily": {
         "active_signals": [
           {
@@ -3689,31 +3689,12 @@
     },
     "PSG": {
       "coingecko_id": "paris-saint-germain-fan-token",
-      "history_source": "Gate",
+      "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-26T22:47:14.130249Z",
+      "last_seen_at": "2026-12-26T23:02:31.096056Z",
       "daily": {
-        "active_signals": [
-          {
-            "type": "DAILY_BULLISH",
-            "signature": "PSG|1D|BULLISH|2026-12-10|2026-12-22",
-            "pivots": [
-              {
-                "timestamp": "2026-12-10",
-                "price": 0.2402,
-                "rsi": 23.189530774356527,
-                "confirmed": true
-              },
-              {
-                "timestamp": "2026-12-22",
-                "price": 0.1863,
-                "rsi": 27.739466824066838,
-                "confirmed": true
-              }
-            ]
-          }
-        ],
+        "active_signals": [],
         "seen_signatures": [
           "PSG|1D|BULLISH|2026-12-10|2026-12-22"
         ]
