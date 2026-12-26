@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-26T11:17:34.085583Z",
+  "updated_at_utc": "2026-12-26T11:32:32.887947Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -110677,6 +110677,37 @@
         {
           "symbol": "VANA",
           "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_41427d101c8c4407796b6d2feda76406": {
+      "notification_id": "ntf_41427d101c8c4407796b6d2feda76406",
+      "run_id": "20261226T113159Z_0ae6e066",
+      "created_at_utc": "2026-12-26T11:32:32.885546Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261226T113159Z_0ae6e066\n資料來源：CoinGecko＋公開現貨交易所\n\nID｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.023830809\n幅度級距：+30%\n區間異動：+34.12%\n基準價格：US$0.017767979\n24H：+29.20%\n4H RSI：58.07\n日線 RSI：44.74\n週線 RSI：31.29\n成交量：63.96×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/space-id\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AIDUSDT\n\nPIXEL｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0024055963\n幅度級距：-10%\n區間異動：-10.08%\n基準價格：US$0.0026751398\n24H：+0.94%\n4H RSI：65.62\n日線 RSI：42.35\n週線 RSI：28.80\n成交量：23.57×｜STRONG\n背離：NONE\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pixels\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3APIXELUSDT",
+      "batch_id": "ntf_41427d101c8c4407796b6d2feda76406",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "c23971a68d6b633723febd0d43d9b061c156c7dae78d0e0ab30b9836addac68d",
+      "alert_ranges": [
+        {
+          "symbol": "ID",
+          "direction": "UP",
+          "level": 30
+        },
+        {
+          "symbol": "PIXEL",
+          "direction": "DOWN",
           "level": 10
         }
       ],
