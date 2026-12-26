@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-26T02:33:14.655068Z",
+  "updated_at_utc": "2026-12-26T03:47:50.979455Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -110390,6 +110390,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_22cefa50a48d32cf742fb90a4036fc4a": {
+      "notification_id": "ntf_22cefa50a48d32cf742fb90a4036fc4a",
+      "run_id": "20261226T034719Z_a4f3d5fe",
+      "created_at_utc": "2026-12-26T03:47:50.977455Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261226T034719Z_a4f3d5fe\n資料來源：CoinGecko＋公開現貨交易所\n\nMANTA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.033968456\n幅度級距：+10%\n區間異動：+13.22%\n基準價格：US$0.030002144\n24H：+9.40%\n4H RSI：48.89\n日線 RSI：46.08\n週線 RSI：32.46\n成交量：1.04×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/manta-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AMANTAUSDT",
+      "batch_id": "ntf_22cefa50a48d32cf742fb90a4036fc4a",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "b08a11b588a2c3871b9c1fc8c8cca870e8d78595f696731d20e60ecac4e4d794",
+      "alert_ranges": [
+        {
+          "symbol": "MANTA",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
