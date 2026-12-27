@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261227T154652Z_ba704e9f",
-  "updated_at": "2026-12-27T15:47:22.993091Z",
+  "last_run_id": "20261227T160223Z_56d1c048",
+  "updated_at": "2026-12-27T16:02:53.632980Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -2236,7 +2236,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T15:47:22.993091Z",
+      "last_seen_at": "2026-12-27T16:02:53.632980Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2429,7 +2429,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T15:47:22.993091Z",
+      "last_seen_at": "2026-12-27T16:02:53.632980Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2911,7 +2911,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T15:47:22.993091Z",
+      "last_seen_at": "2026-12-27T16:02:53.632980Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3183,7 +3183,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T15:47:22.993091Z",
+      "last_seen_at": "2026-12-27T16:02:53.632980Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3398,7 +3398,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T15:47:22.993091Z",
+      "last_seen_at": "2026-12-27T16:02:53.632980Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3545,7 +3545,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T15:47:22.993091Z",
+      "last_seen_at": "2026-12-27T16:02:53.632980Z",
       "daily": {
         "active_signals": [
           {
@@ -3694,10 +3694,30 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T15:47:22.993091Z",
+      "last_seen_at": "2026-12-27T16:02:53.632980Z",
       "daily": {
-        "active_signals": [],
+        "active_signals": [
+          {
+            "type": "DAILY_BEARISH",
+            "signature": "PSG|1D|BEARISH|2026-12-11|2026-12-23",
+            "pivots": [
+              {
+                "timestamp": "2026-12-11",
+                "price": 0.2922,
+                "rsi": 37.88253781602995,
+                "confirmed": true
+              },
+              {
+                "timestamp": "2026-12-23",
+                "price": 0.3356,
+                "rsi": 35.43950339295115,
+                "confirmed": true
+              }
+            ]
+          }
+        ],
         "seen_signatures": [
+          "PSG|1D|BEARISH|2026-12-11|2026-12-23",
           "PSG|1D|BULLISH|2026-12-10|2026-12-22"
         ]
       },
