@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-27T10:32:32.102003Z",
+  "updated_at_utc": "2026-12-27T10:47:49.740636Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -111440,6 +111440,32 @@
         {
           "symbol": "BEL",
           "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_27e488552b2c0c76e0eabd88a1420708": {
+      "notification_id": "ntf_27e488552b2c0c76e0eabd88a1420708",
+      "run_id": "20261227T104713Z_6fa8dba6",
+      "created_at_utc": "2026-12-27T10:47:49.739105Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261227T104713Z_6fa8dba6\n資料來源：CoinGecko＋公開現貨交易所\n\nRDNT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.00026938344\n幅度級距：-10%\n區間異動：-11.76%\n基準價格：US$0.00030529771\n24H：-4.84%\n4H RSI：51.98\n日線 RSI：42.74\n週線 RSI：22.48\n成交量：3.50×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/radiant-capital\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARDNTUSDT",
+      "batch_id": "ntf_27e488552b2c0c76e0eabd88a1420708",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "5e61b3150ec958c3086b9807c81c4c5860117b57d452e8db5368a071e7c5efb2",
+      "alert_ranges": [
+        {
+          "symbol": "RDNT",
+          "direction": "DOWN",
           "level": 10
         }
       ],
