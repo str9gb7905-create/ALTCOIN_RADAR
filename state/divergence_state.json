@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261227T110216Z_142154af",
-  "updated_at": "2026-12-27T11:02:44.637236Z",
+  "last_run_id": "20261227T111720Z_921e3d97",
+  "updated_at": "2026-12-27T11:17:56.878769Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -2236,7 +2236,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T11:02:44.637236Z",
+      "last_seen_at": "2026-12-27T11:17:56.878769Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2429,7 +2429,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T11:02:44.637236Z",
+      "last_seen_at": "2026-12-27T11:17:56.878769Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2911,7 +2911,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T11:02:44.637236Z",
+      "last_seen_at": "2026-12-27T11:17:56.878769Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3183,7 +3183,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T11:02:44.637236Z",
+      "last_seen_at": "2026-12-27T11:17:56.878769Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3318,10 +3318,10 @@
     },
     "VANA": {
       "coingecko_id": "vana",
-      "history_source": "Gate",
+      "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T06:47:44.543819Z",
+      "last_seen_at": "2026-12-27T11:17:56.878769Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3335,18 +3335,18 @@
         "active_signals": [
           {
             "type": "WEEKLY_BULLISH",
-            "signature": "VANA|1W|BULLISH|2026-08-03|2026-11-30",
+            "signature": "VANA|1W|BULLISH|2026-08-02|2026-11-29",
             "pivots": [
               {
-                "timestamp": "2026-08-03",
-                "price": 0.8172,
-                "rsi": 29.00877471783423,
+                "timestamp": "2026-08-02",
+                "price": 0.8169,
+                "rsi": 29.609531288156774,
                 "confirmed": true
               },
               {
-                "timestamp": "2026-11-30",
-                "price": 0.4932,
-                "rsi": 32.68604786417451,
+                "timestamp": "2026-11-29",
+                "price": 0.4922,
+                "rsi": 32.65212990792851,
                 "confirmed": true
               }
             ]
@@ -3354,6 +3354,7 @@
         ],
         "seen_signatures": [
           "VANA|1W|BEARISH|2026-09-17|2026-10-22",
+          "VANA|1W|BULLISH|2026-08-02|2026-11-29",
           "VANA|1W|BULLISH|2026-08-03|2026-11-30"
         ]
       }
@@ -3397,7 +3398,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T11:02:44.637236Z",
+      "last_seen_at": "2026-12-27T11:17:56.878769Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3544,7 +3545,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T11:02:44.637236Z",
+      "last_seen_at": "2026-12-27T11:17:56.878769Z",
       "daily": {
         "active_signals": [
           {
@@ -3692,7 +3693,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-27T11:02:44.637236Z",
+      "last_seen_at": "2026-12-27T11:17:56.878769Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
