@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-27T04:48:05.672248Z",
+  "updated_at_utc": "2026-12-27T05:32:39.342378Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -111226,6 +111226,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_fa1e520540f04859a5f2075c039487d0": {
+      "notification_id": "ntf_fa1e520540f04859a5f2075c039487d0",
+      "run_id": "20261227T053208Z_38f24155",
+      "created_at_utc": "2026-12-27T05:32:39.340761Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261227T053208Z_38f24155\n資料來源：CoinGecko＋公開現貨交易所\n\nAIOT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.041019157\n幅度級距：+10%\n區間異動：+10.31%\n基準價格：US$0.037185763\n24H：+2.38%\n4H RSI：38.73\n日線 RSI：26.77\n週線 RSI：42.14\n成交量：1.72×｜ELEVATED\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/okzoo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAIOTUSDT",
+      "batch_id": "ntf_fa1e520540f04859a5f2075c039487d0",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "b01477366d623a483f39fc42dc2fb6ebbfe6d90901c38a334ce0aaab8086498e",
+      "alert_ranges": [
+        {
+          "symbol": "AIOT",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
