@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-27T22:47:39.034252Z",
+  "updated_at_utc": "2026-12-27T22:47:42.449965Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -111792,13 +111792,13 @@
       "notification_id": "ntf_b4dd6c5314e0138e16349b9cfe568a1c",
       "run_id": "20261227T224708Z_e8cc3c26",
       "created_at_utc": "2026-12-27T22:47:39.032771Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-27T22:47:42.449947Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261227T224708Z_e8cc3c26\n資料來源：CoinGecko＋公開現貨交易所\n\nXAI｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0043588028\n幅度級距：-10%\n區間異動：-10.56%\n基準價格：US$0.0048732222\n24H：-1.84%\n4H RSI：54.70\n日線 RSI：50.08\n週線 RSI：31.62\n成交量：21.41×｜STRONG\n背離：WEEKLY_BEARISH\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/xai-blockchain\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AXAIUSDT",
       "batch_id": "ntf_b4dd6c5314e0138e16349b9cfe568a1c",
