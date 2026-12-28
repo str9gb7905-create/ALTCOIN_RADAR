@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-28T14:47:57.065008Z",
+  "updated_at_utc": "2026-12-28T15:03:29.714600Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -112730,6 +112730,32 @@
           "symbol": "BEL",
           "direction": "DOWN",
           "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_537e7df3ff137a5a3aeeb7e12c6d2678": {
+      "notification_id": "ntf_537e7df3ff137a5a3aeeb7e12c6d2678",
+      "run_id": "20261228T150223Z_9355d689",
+      "created_at_utc": "2026-12-28T15:03:29.711971Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261228T150223Z_9355d689\n資料來源：CoinGecko＋公開現貨交易所\n\nBEL｜方向改變\n觸發：由近24H低點上漲\n價格：US$0.093628176\n幅度級距：+20%\n區間異動：+22.04%\n基準價格：US$0.076716585\n24H：+21.37%\n4H RSI：65.67\n日線 RSI：57.02\n週線 RSI：40.53\n成交量：1.37×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bella-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ABELUSDT",
+      "batch_id": "ntf_537e7df3ff137a5a3aeeb7e12c6d2678",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "a66183a83fc7e54809d6d041df6bfcce459f7ec3e6ec217fb486820d464e48a7",
+      "alert_ranges": [
+        {
+          "symbol": "BEL",
+          "direction": "UP",
+          "level": 20
         }
       ],
       "repeat_suppressed_count": 0
