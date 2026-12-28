@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-28T20:33:50.470039Z",
+  "updated_at_utc": "2026-12-28T20:33:54.577236Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -112951,13 +112951,13 @@
       "notification_id": "ntf_0a8752ba5c8eba97b99b97bf333ede85",
       "run_id": "20261228T203242Z_d81f6d11",
       "created_at_utc": "2026-12-28T20:33:50.467611Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-28T20:33:54.577208Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261228T203242Z_d81f6d11\n資料來源：CoinGecko＋公開現貨交易所\n\nACH｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0023381885\n幅度級距：-20%\n區間異動：-20.33%\n基準價格：US$0.002934991\n24H：-20.25%\n4H RSI：18.94\n日線 RSI：37.03\n週線 RSI：29.68\n成交量：9.93×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/alchemy-pay\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AACHUSD\n\nBST｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0044912251\n幅度級距：+10%\n區間異動：+10.26%\n基準價格：US$0.0040732076\n24H：+5.33%\n4H RSI：68.04\n日線 RSI：54.45\n週線 RSI：25.94\n成交量：1.12×｜NORMAL\n背離：WEEKLY_BEARISH\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/blocksquare\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ABSTUSDT",
       "batch_id": "ntf_0a8752ba5c8eba97b99b97bf333ede85",
