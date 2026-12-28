@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-28T07:49:10.933691Z",
+  "updated_at_utc": "2026-12-28T08:18:49.665765Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -112216,6 +112216,42 @@
         },
         {
           "symbol": "PYTH",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_7abe7ed9067f6ac2349554e65c96ff21": {
+      "notification_id": "ntf_7abe7ed9067f6ac2349554e65c96ff21",
+      "run_id": "20261228T081724Z_a41b8da5",
+      "created_at_utc": "2026-12-28T08:18:49.663116Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 5,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261228T081724Z_a41b8da5\n資料來源：CoinGecko＋公開現貨交易所\n\nAIOT｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.064918659\n幅度級距：+50%\n區間異動：+51.75%\n基準價格：US$0.042778724\n24H：+53.69%\n4H RSI：77.83\n日線 RSI：42.03\n週線 RSI：42.26\n成交量：12.15×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/okzoo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAIOTUSDT\n\nPYTH｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.036239926\n幅度級距：-10%\n區間異動：-10.78%\n基準價格：US$0.040617329\n24H：-9.31%\n4H RSI：23.84\n日線 RSI：38.65\n週線 RSI：40.09\n成交量：1.03×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pyth-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3APYTHUSD\n\nALICE｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.079204416\n幅度級距：-10%\n區間異動：-10.00%\n基準價格：US$0.088008693\n24H：-4.00%\n4H RSI：40.68\n日線 RSI：43.87\n週線 RSI：34.70\n成交量：7.64×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/my-neighbor-alice\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AALICEUSD",
+      "batch_id": "ntf_7abe7ed9067f6ac2349554e65c96ff21",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "a15a23d17b4f20cf9c146077d152e78aa660908d03b14a30011fb07edeba2c87",
+      "alert_ranges": [
+        {
+          "symbol": "AIOT",
+          "direction": "UP",
+          "level": 50
+        },
+        {
+          "symbol": "PYTH",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ALICE",
           "direction": "DOWN",
           "level": 10
         }
