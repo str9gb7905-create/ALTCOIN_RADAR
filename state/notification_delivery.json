@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-28T11:48:27.081166Z",
+  "updated_at_utc": "2026-12-28T12:03:08.181157Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -112505,6 +112505,37 @@
       "alert_ranges": [
         {
           "symbol": "SWFTC",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_94cd0583bd102e15ccec459b88f536b4": {
+      "notification_id": "ntf_94cd0583bd102e15ccec459b88f536b4",
+      "run_id": "20261228T120200Z_fe70ef0c",
+      "created_at_utc": "2026-12-28T12:03:08.179047Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261228T120200Z_fe70ef0c\n資料來源：CoinGecko＋公開現貨交易所\n\nMAV｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0051954114\n幅度級距：-10%\n區間異動：-10.34%\n基準價格：US$0.0057948899\n24H：-7.48%\n4H RSI：32.77\n日線 RSI：48.39\n週線 RSI：31.53\n成交量：1.18×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/maverick-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AMAVUSDT\n\nFTT｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.12725434\n幅度級距：-10%\n區間異動：-10.11%\n基準價格：US$0.14156782\n24H：-10.08%\n4H RSI：34.90\n日線 RSI：39.53\n週線 RSI：29.55\n成交量：1.00×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ftx-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AFTTUSDT",
+      "batch_id": "ntf_94cd0583bd102e15ccec459b88f536b4",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "c22a74d05915897f9a497f32c8f595701858c1f71bb7c64061a146178d29ccae",
+      "alert_ranges": [
+        {
+          "symbol": "MAV",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "FTT",
           "direction": "DOWN",
           "level": 10
         }
