@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-28T00:17:50.002018Z",
+  "updated_at_utc": "2026-12-28T00:17:53.287791Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -111844,13 +111844,13 @@
       "notification_id": "ntf_234a46825b0b137199340253bf0e161a",
       "run_id": "20261228T001713Z_a32f7889",
       "created_at_utc": "2026-12-28T00:17:50.000445Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-28T00:17:53.287772Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261228T001713Z_a32f7889\n資料來源：CoinGecko＋公開現貨交易所\n\nVTHO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00047763495\n幅度級距：+20%\n區間異動：+27.97%\n基準價格：US$0.00037322934\n24H：+22.69%\n4H RSI：44.53\n日線 RSI：51.75\n週線 RSI：41.33\n成交量：1.19×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：Bitget｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vethor-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AVTHOUSDT",
       "batch_id": "ntf_234a46825b0b137199340253bf0e161a",
