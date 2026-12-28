@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-28T09:02:54.859868Z",
+  "updated_at_utc": "2026-12-28T09:02:58.176730Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -112334,13 +112334,13 @@
       "notification_id": "ntf_e8d836292e2fcc61003d942c190e7199",
       "run_id": "20261228T090138Z_2b2c85b7",
       "created_at_utc": "2026-12-28T09:02:54.858248Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-28T09:02:58.176702Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261228T090138Z_2b2c85b7\n資料來源：CoinGecko＋公開現貨交易所\n\nDYM｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0087800783\n幅度級距：-10%\n區間異動：-11.30%\n基準價格：US$0.0098985921\n24H：+2.09%\n4H RSI：63.20\n日線 RSI：46.95\n週線 RSI：31.65\n成交量：14.33×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/dymension\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ADYMUSDT\n\nACH｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0027199343\n幅度級距：-10%\n區間異動：-10.61%\n基準價格：US$0.0030429191\n24H：-9.83%\n4H RSI：30.63\n日線 RSI：37.03\n週線 RSI：29.68\n成交量：3.44×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/alchemy-pay\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AACHUSD",
       "batch_id": "ntf_e8d836292e2fcc61003d942c190e7199",
