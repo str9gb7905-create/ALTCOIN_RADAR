@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-29T14:33:16.012420Z",
+  "updated_at_utc": "2026-12-29T14:47:55.101573Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -113797,6 +113797,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_3338fadb40ad6fa9b14b7fe6c10c0dfb": {
+      "notification_id": "ntf_3338fadb40ad6fa9b14b7fe6c10c0dfb",
+      "run_id": "20261229T144703Z_c024aec5",
+      "created_at_utc": "2026-12-29T14:47:55.099666Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261229T144703Z_c024aec5\n資料來源：CoinGecko＋公開現貨交易所\n\nGLMR｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0014275453\n幅度級距：-10%\n區間異動：-10.13%\n基準價格：US$0.0015885328\n24H：-8.96%\n4H RSI：17.39\n日線 RSI：19.49\n週線 RSI：26.27\n成交量：1.06×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/moonbeam\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AGLMRUSDT",
+      "batch_id": "ntf_3338fadb40ad6fa9b14b7fe6c10c0dfb",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "ef0981c468d4a783f24cf13634c8cc20f946c86bee9710e3314861ecc78802b6",
+      "alert_ranges": [
+        {
+          "symbol": "GLMR",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
