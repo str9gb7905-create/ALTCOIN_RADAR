@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-29T20:04:05.135658Z",
+  "updated_at_utc": "2026-12-29T20:18:29.159536Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -114016,6 +114016,32 @@
         {
           "symbol": "METIS",
           "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_8f8f5054cbff2a42767ff32882cce365": {
+      "notification_id": "ntf_8f8f5054cbff2a42767ff32882cce365",
+      "run_id": "20261229T201723Z_c0508bbb",
+      "created_at_utc": "2026-12-29T20:18:29.156896Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261229T201723Z_c0508bbb\n資料來源：CoinGecko＋公開現貨交易所\n\nCC｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.086215632\n幅度級距：-10%\n區間異動：-11.01%\n基準價格：US$0.096879992\n24H：+0.48%\n4H RSI：49.73\n日線 RSI：63.70\n週線 RSI：43.74\n成交量：4.09×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/canton-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ACCUSDT",
+      "batch_id": "ntf_8f8f5054cbff2a42767ff32882cce365",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "b556a387c809f611580395c968db6a9b62fb035cddf750cab2e0fffcb6a319bb",
+      "alert_ranges": [
+        {
+          "symbol": "CC",
+          "direction": "DOWN",
           "level": 10
         }
       ],
