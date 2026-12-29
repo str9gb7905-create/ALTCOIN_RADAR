@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-29T14:33:08.863675Z",
+  "updated_at_utc": "2026-12-29T14:33:12.307114Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -113771,13 +113771,13 @@
       "notification_id": "ntf_fedcb0150abf38c507aa576645e0adcb",
       "run_id": "20261229T143217Z_1ccd4e36",
       "created_at_utc": "2026-12-29T14:33:08.862015Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-29T14:33:12.307085Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261229T143217Z_1ccd4e36\n資料來源：CoinGecko＋公開現貨交易所\n\nPENGU｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0034739033\n幅度級距：+10%\n區間異動：+11.60%\n基準價格：US$0.0031127777\n24H：+10.75%\n4H RSI：64.56\n日線 RSI：35.86\n週線 RSI：33.92\n成交量：2.48×｜STRONG\n背離：WEEKLY_BEARISH\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pudgy-penguins\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3APENGUUSD\n\nSTRK｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.058677999\n幅度級距：+10%\n區間異動：+11.10%\n基準價格：US$0.052816888\n24H：+6.42%\n4H RSI：39.49\n日線 RSI：55.19\n週線 RSI：58.33\n成交量：0.87×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASTRKUSD",
       "batch_id": "ntf_fedcb0150abf38c507aa576645e0adcb",
