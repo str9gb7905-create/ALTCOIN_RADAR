@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-29T03:33:25.222066Z",
+  "updated_at_utc": "2026-12-29T03:47:46.764253Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -113330,6 +113330,37 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_a4077c4a135a12f4e8b412a70953fb36": {
+      "notification_id": "ntf_a4077c4a135a12f4e8b412a70953fb36",
+      "run_id": "20261229T034706Z_5360cd72",
+      "created_at_utc": "2026-12-29T03:47:46.762031Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261229T034706Z_5360cd72\n資料來源：CoinGecko＋公開現貨交易所\n\nUNI｜再次觸發\n觸發：由近24H低點上漲\n價格：US$4.8404649\n幅度級距：+10%\n區間異動：+10.64%\n基準價格：US$4.374998\n24H：+7.31%\n4H RSI：60.19\n日線 RSI：57.04\n週線 RSI：43.32\n成交量：2.20×｜STRONG\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/uniswap\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AUNIUSDT\n\nAEVO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.016192971\n幅度級距：+10%\n區間異動：+10.08%\n基準價格：US$0.01471023\n24H：+9.63%\n4H RSI：72.73\n日線 RSI：60.92\n週線 RSI：30.18\n成交量：19.92×｜STRONG\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/aevo-exchange\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AAEVOUSD",
+      "batch_id": "ntf_a4077c4a135a12f4e8b412a70953fb36",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "58dcf32c53b0c2e78d724be428ad0ff5591fe1402195567b2ab20638f8ed7ab0",
+      "alert_ranges": [
+        {
+          "symbol": "UNI",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "AEVO",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
