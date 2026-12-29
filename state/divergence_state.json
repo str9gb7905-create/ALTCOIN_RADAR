@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261229T004725Z_1b745ca1",
-  "updated_at": "2026-12-29T00:48:05.371289Z",
+  "last_run_id": "20261229T010139Z_5fa6ef32",
+  "updated_at": "2026-12-29T01:02:25.245483Z",
   "assets": {
     "AGI": {
       "coingecko_id": "delysium",
@@ -183,7 +183,7 @@
       "history_source": "Coinbase",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -200,7 +200,7 @@
       "history_source": "Kraken",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -887,7 +887,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1010,7 +1010,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1226,7 +1226,7 @@
       "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1297,7 +1297,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1367,10 +1367,10 @@
     },
     "VTHO": {
       "coingecko_id": "vethor-token",
-      "history_source": "Coinbase",
+      "history_source": "Bitget",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -1379,18 +1379,42 @@
         "active_signals": [
           {
             "type": "WEEKLY_BULLISH",
-            "signature": "VTHO|1W|BULLISH|2026-08-13|2026-12-03",
+            "signature": "VTHO|1W|BULLISH|2026-08-16|2026-11-29",
             "pivots": [
               {
-                "timestamp": "2026-08-13",
-                "price": 0.000307,
-                "rsi": 24.14400254347663,
+                "timestamp": "2026-08-16",
+                "price": 0.0003069,
+                "rsi": 31.36652127869759,
                 "confirmed": true
               },
               {
-                "timestamp": "2026-12-03",
-                "price": 0.00030275,
-                "rsi": 35.61852757918113,
+                "timestamp": "2026-11-29",
+                "price": 0.0003032,
+                "rsi": 37.71335047455036,
+                "confirmed": true
+              }
+            ]
+          },
+          {
+            "type": "WEEKLY_BULLISH_CONSECUTIVE",
+            "signature": "VTHO|1W|BULLISH_CONSECUTIVE|2026-06-21|2026-08-16|2026-11-29",
+            "pivots": [
+              {
+                "timestamp": "2026-06-21",
+                "price": 0.000341,
+                "rsi": 23.15543162739614,
+                "confirmed": true
+              },
+              {
+                "timestamp": "2026-08-16",
+                "price": 0.0003069,
+                "rsi": 31.36652127869759,
+                "confirmed": true
+              },
+              {
+                "timestamp": "2026-11-29",
+                "price": 0.0003032,
+                "rsi": 37.71335047455036,
                 "confirmed": true
               }
             ]
@@ -1447,7 +1471,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -1818,7 +1842,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2286,7 +2310,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -2961,7 +2985,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
@@ -3356,7 +3380,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": []
@@ -4015,7 +4039,7 @@
       "history_source": "Gate",
       "source_changed_reason": null,
       "data_quality": "COMPLETE",
-      "last_seen_at": "2026-12-29T00:48:05.371289Z",
+      "last_seen_at": "2026-12-29T01:02:25.245483Z",
       "daily": {
         "active_signals": [],
         "seen_signatures": [
