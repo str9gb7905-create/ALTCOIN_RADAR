@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-29T21:18:03.966399Z",
+  "updated_at_utc": "2026-12-29T21:33:33.003974Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -114068,6 +114068,37 @@
         {
           "symbol": "STRK",
           "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_a39064b9a14b61bb6b2e5b2d4e3d9f39": {
+      "notification_id": "ntf_a39064b9a14b61bb6b2e5b2d4e3d9f39",
+      "run_id": "20261229T213248Z_ecc20a5a",
+      "created_at_utc": "2026-12-29T21:33:33.001556Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261229T213248Z_ecc20a5a\n資料來源：CoinGecko＋公開現貨交易所\n\nCAT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.2059767e-06\n幅度級距：+10%\n區間異動：+10.20%\n基準價格：US$1.0943793e-06\n24H：+9.94%\n4H RSI：59.74\n日線 RSI：40.29\n週線 RSI：34.39\n成交量：0.87×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/simon-s-cat\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3ACATUSDT\n\nHUMA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0052096708\n幅度級距：-10%\n區間異動：-10.13%\n基準價格：US$0.0057966859\n24H：-10.44%\n4H RSI：46.69\n日線 RSI：46.08\n週線 RSI：34.08\n成交量：3.89×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/huma-finance\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AHUMAUSDT",
+      "batch_id": "ntf_a39064b9a14b61bb6b2e5b2d4e3d9f39",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "f725aee02f1acacbc1ae13a8632686b11b49df26e4fa668c5b3d67f196ef12e2",
+      "alert_ranges": [
+        {
+          "symbol": "CAT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "HUMA",
+          "direction": "DOWN",
           "level": 10
         }
       ],
