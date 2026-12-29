@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-29T00:03:24.960983Z",
+  "updated_at_utc": "2026-12-29T00:48:20.174372Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -113143,6 +113143,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_e635917552507f56c117ae0c46cc070b": {
+      "notification_id": "ntf_e635917552507f56c117ae0c46cc070b",
+      "run_id": "20261229T004725Z_1b745ca1",
+      "created_at_utc": "2026-12-29T00:48:20.172283Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261229T004725Z_1b745ca1\n資料來源：CoinGecko＋公開現貨交易所\n\nAEVO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.016221963\n幅度級距：+10%\n區間異動：+10.28%\n基準價格：US$0.01471023\n24H：+9.29%\n4H RSI：72.73\n日線 RSI：60.92\n週線 RSI：30.18\n成交量：16.02×｜STRONG\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/aevo-exchange\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AAEVOUSD",
+      "batch_id": "ntf_e635917552507f56c117ae0c46cc070b",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "02c1b45d08a35410658cb6d3826c9f6d7eb20759b5cf2bf10fb31964a7a36a70",
+      "alert_ranges": [
+        {
+          "symbol": "AEVO",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
