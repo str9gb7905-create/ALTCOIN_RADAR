@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T08:18:00.886167Z",
+  "updated_at_utc": "2026-12-30T08:33:19.338017Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -114596,6 +114596,42 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_0f2180c20e1a44178fe5e363f40c88dc": {
+      "notification_id": "ntf_0f2180c20e1a44178fe5e363f40c88dc",
+      "run_id": "20261230T083227Z_867095a4",
+      "created_at_utc": "2026-12-30T08:33:19.335435Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 4,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261230T083227Z_867095a4\n資料來源：CoinGecko＋公開現貨交易所\n\nACT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0074897737\n幅度級距：+10%\n區間異動：+10.37%\n基準價格：US$0.0067859553\n24H：+7.95%\n4H RSI：61.86\n日線 RSI：38.49\n週線 RSI：40.51\n成交量：0.94×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/act-i-the-ai-prophecy\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AACTUSD\n\nCPOOL｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.011223204\n幅度級距：-10%\n區間異動：-10.34%\n基準價格：US$0.012517487\n24H：-8.56%\n4H RSI：34.16\n日線 RSI：30.83\n週線 RSI：35.24\n成交量：1.24×｜NORMAL\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/clearpool\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACPOOLUSD\n\nBAND｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.13199707\n幅度級距：+10%\n區間異動：+10.04%\n基準價格：US$0.11994896\n24H：+10.40%\n4H RSI：47.84\n日線 RSI：43.88\n週線 RSI：35.54\n成交量：4.44×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/band-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABANDUSD",
+      "batch_id": "ntf_0f2180c20e1a44178fe5e363f40c88dc",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "6d2b1ace5731f470cad4381d823ea435f8b0156a18526b0ef2f2c4f4c9c9c771",
+      "alert_ranges": [
+        {
+          "symbol": "ACT",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "CPOOL",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "BAND",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
