@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T22:18:05.444173Z",
+  "updated_at_utc": "2026-12-30T22:20:36.738804Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -115513,6 +115513,42 @@
         }
       ],
       "repeat_suppressed_count": 2
+    },
+    "ntf_1d1c87cabc4a20727fa86a7f0a349af8": {
+      "notification_id": "ntf_1d1c87cabc4a20727fa86a7f0a349af8",
+      "run_id": "20261230T221932Z_02566eba",
+      "created_at_utc": "2026-12-30T22:20:36.737259Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261230T221932Z_02566eba\n資料來源：CoinGecko＋公開現貨交易所\n\nENJ｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.022230576\n幅度級距：+50%\n區間異動：+50.26%\n基準價格：US$0.014794936\n24H：+50.96%\n4H RSI：83.34\n日線 RSI：47.21\n週線 RSI：33.02\n成交量：82.49×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/enjincoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AENJUSDT\n\nENA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.12841946\n幅度級距：+10%\n區間異動：+10.23%\n基準價格：US$0.11650114\n24H：+9.07%\n4H RSI：47.55\n日線 RSI：49.45\n週線 RSI：46.60\n成交量：1.38×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ethena\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AENAUSDT\n\nXTZ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.19240634\n幅度級距：+10%\n區間異動：+10.04%\n基準價格：US$0.17485713\n24H：+8.73%\n4H RSI：51.99\n日線 RSI：38.37\n週線 RSI：36.34\n成交量：1.26×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/tezos\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AXTZUSD",
+      "batch_id": "ntf_1d1c87cabc4a20727fa86a7f0a349af8",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "66673bb80b131ccf019d031f0eba9b534c6bae8c1731354fa877b76f7e665523",
+      "alert_ranges": [
+        {
+          "symbol": "ENJ",
+          "direction": "UP",
+          "level": 50
+        },
+        {
+          "symbol": "ENA",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "XTZ",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
