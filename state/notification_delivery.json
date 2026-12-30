@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T07:33:18.653440Z",
+  "updated_at_utc": "2026-12-30T07:33:22.501876Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -114518,13 +114518,13 @@
       "notification_id": "ntf_013fc1269abe7fe1ee85ab32db30d44b",
       "run_id": "20261230T073226Z_44afeb5c",
       "created_at_utc": "2026-12-30T07:33:18.650901Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-30T07:33:22.501856Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261230T073226Z_44afeb5c\n資料來源：CoinGecko＋公開現貨交易所\n\nALGO｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.11817262\n幅度級距：+10%\n區間異動：+10.53%\n基準價格：US$0.10691145\n24H：+8.41%\n4H RSI：61.61\n日線 RSI：59.15\n週線 RSI：55.28\n成交量：1.79×｜ELEVATED / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/algorand\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AALGOUSD\n\nREZ｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0024270275\n幅度級距：+10%\n區間異動：+10.42%\n基準價格：US$0.0021980581\n24H：+6.55%\n4H RSI：58.07\n日線 RSI：40.35\n週線 RSI：42.09\n成交量：1.30×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/renzo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AREZUSD",
       "batch_id": "ntf_013fc1269abe7fe1ee85ab32db30d44b",
