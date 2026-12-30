@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T12:48:18.739198Z",
+  "updated_at_utc": "2026-12-30T13:03:09.403718Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -114860,6 +114860,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_569a9681ba24b85690d4a3769a9d52e7": {
+      "notification_id": "ntf_569a9681ba24b85690d4a3769a9d52e7",
+      "run_id": "20261230T130228Z_cb4b4e86",
+      "created_at_utc": "2026-12-30T13:03:09.401027Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261230T130228Z_cb4b4e86\n資料來源：CoinGecko＋公開現貨交易所\n\nZEN｜再次觸發\n觸發：由近24H低點上漲\n價格：US$3.5584583\n幅度級距：+10%\n區間異動：+10.50%\n基準價格：US$3.2204492\n24H：+8.68%\n4H RSI：69.81\n日線 RSI：44.26\n週線 RSI：34.77\n成交量：2.48×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/zencash\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AZENUSD",
+      "batch_id": "ntf_569a9681ba24b85690d4a3769a9d52e7",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "d5043760c646097ea9737b012b4e9dde57b4c6ae201fc73037c39e32d64c37a1",
+      "alert_ranges": [
+        {
+          "symbol": "ZEN",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
