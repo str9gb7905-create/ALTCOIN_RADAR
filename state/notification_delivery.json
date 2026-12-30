@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T21:18:13.916048Z",
+  "updated_at_utc": "2026-12-30T21:18:17.756217Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -115399,13 +115399,13 @@
       "notification_id": "ntf_2dda762bd3e5e60df5247fc744d7295d",
       "run_id": "20261230T211730Z_fb4c019b",
       "created_at_utc": "2026-12-30T21:18:13.913504Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-30T21:18:17.756197Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261230T211730Z_fb4c019b\n資料來源：CoinGecko＋公開現貨交易所\n\nENJ｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.023992894\n幅度級距：+60%\n區間異動：+63.79%\n基準價格：US$0.014648392\n24H：+63.89%\n4H RSI：83.34\n日線 RSI：47.21\n週線 RSI：33.02\n成交量：56.34×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/enjincoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AENJUSDT\n\nSTORJ｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0044122478\n幅度級距：-10%\n區間異動：-10.05%\n基準價格：US$0.0049050915\n24H：-9.54%\n4H RSI：19.73\n日線 RSI：11.73\n週線 RSI：17.11\n成交量：0.97×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/storj\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASTORJUSDT",
       "batch_id": "ntf_2dda762bd3e5e60df5247fc744d7295d",
