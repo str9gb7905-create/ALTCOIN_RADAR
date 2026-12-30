@@ -1,7 +1,7 @@
 {
-  "run_id": "20261230T041706Z_36ea692a",
-  "started_at_utc": "2026-12-30T04:17:06.464412Z",
-  "completed_at_utc": "2026-12-30T04:17:52.661222Z",
+  "run_id": "20261230T043235Z_a4e7a888",
+  "started_at_utc": "2026-12-30T04:32:35.386785Z",
+  "completed_at_utc": "2026-12-30T04:33:12.972717Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -16,7 +16,7 @@
   "divergence_attempted": 9,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 46.196811,
+  "elapsed_seconds": 37.58593,
   "API_requests_total": 114,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,21 +30,21 @@
     "MEXC": 16,
     "OKX": 24
   },
-  "elapsed_stage_a": 1.12561,
-  "elapsed_radar_state": 0.139875,
-  "elapsed_stage_b": 28.969021,
-  "elapsed_divergence": 15.960966,
-  "elapsed_total": 46.196811,
+  "elapsed_stage_a": 0.925197,
+  "elapsed_radar_state": 0.112326,
+  "elapsed_stage_b": 23.738377,
+  "elapsed_divergence": 12.808846,
+  "elapsed_total": 37.58593,
   "asset_enrichment_seconds": {
-    "AEVO": 0.590195,
-    "AIOT": 1.370761,
-    "CSPR": 2.291758,
-    "GLMR": 2.690191,
-    "ID": 3.198321,
-    "LAT": 1.16283,
-    "STORJ": 2.421897,
-    "STRK": 1.152579,
-    "WAVES": 2.452283
+    "AEVO": 0.915643,
+    "AIOT": 1.252873,
+    "CSPR": 2.329088,
+    "GLMR": 2.702587,
+    "ID": 3.235951,
+    "LAT": 1.267698,
+    "STORJ": 2.647452,
+    "STRK": 1.257452,
+    "WAVES": 0.609122
   },
   "stale_lock_recovered": false
 }
