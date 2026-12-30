@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T19:03:29.251883Z",
+  "updated_at_utc": "2026-12-30T19:17:49.217500Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -115280,6 +115280,37 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_d453a8a86be840ff1d50f2a8378357ee": {
+      "notification_id": "ntf_d453a8a86be840ff1d50f2a8378357ee",
+      "run_id": "20261230T191707Z_bbea9b33",
+      "created_at_utc": "2026-12-30T19:17:49.215416Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261230T191707Z_bbea9b33\n資料來源：CoinGecko＋公開現貨交易所\n\nGLMR｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.0011855709\n幅度級距：-20%\n區間異動：-20.30%\n基準價格：US$0.0014874837\n24H：-15.10%\n4H RSI：30.23\n日線 RSI：18.48\n週線 RSI：26.27\n成交量：2.64×｜STRONG\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/moonbeam\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AGLMRUSDT\n\nVET｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0038245075\n幅度級距：-10%\n區間異動：-10.59%\n基準價格：US$0.0042776758\n24H：-5.89%\n4H RSI：43.82\n日線 RSI：43.63\n週線 RSI：38.31\n成交量：1.84×｜ELEVATED\n背離：WEEKLY_BULLISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vechain\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AVETUSD",
+      "batch_id": "ntf_d453a8a86be840ff1d50f2a8378357ee",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "d39b480949618a456ec73f84d3c1d766f20871a46bca0615be5c3ba34a906334",
+      "alert_ranges": [
+        {
+          "symbol": "GLMR",
+          "direction": "DOWN",
+          "level": 20
+        },
+        {
+          "symbol": "VET",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
