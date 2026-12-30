@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T05:03:06.458459Z",
+  "updated_at_utc": "2026-12-30T05:17:52.651047Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -114365,6 +114365,42 @@
           "symbol": "LAT",
           "direction": "UP",
           "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_8fee508045523a4ea8e1ebc98cc0f619": {
+      "notification_id": "ntf_8fee508045523a4ea8e1ebc98cc0f619",
+      "run_id": "20261230T051704Z_d9151172",
+      "created_at_utc": "2026-12-30T05:17:52.649274Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261230T051704Z_d9151172\n資料來源：CoinGecko＋公開現貨交易所\n\nSTRK｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.064689501\n幅度級距：+20%\n區間異動：+20.29%\n基準價格：US$0.05377647\n24H：+16.26%\n4H RSI：62.15\n日線 RSI：58.37\n週線 RSI：58.50\n成交量：1.38×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASTRKUSD\n\nCC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.095670021\n幅度級距：+10%\n區間異動：+11.49%\n基準價格：US$0.085812525\n24H：+5.85%\n4H RSI：57.57\n日線 RSI：64.80\n週線 RSI：36.11\n成交量：3.94×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/canton-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACCUSD\n\nMETIS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.8496155\n幅度級距：+10%\n區間異動：+11.00%\n基準價格：US$1.6662965\n24H：+8.55%\n4H RSI：49.19\n日線 RSI：45.45\n週線 RSI：33.31\n成交量：10.31×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/metis-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AMETISUSDT",
+      "batch_id": "ntf_8fee508045523a4ea8e1ebc98cc0f619",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "5dc8703961ef6a98fce7843a952ecea167abd0c8dc1722a3f762f7db3216e7b5",
+      "alert_ranges": [
+        {
+          "symbol": "STRK",
+          "direction": "UP",
+          "level": 20
+        },
+        {
+          "symbol": "CC",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "METIS",
+          "direction": "UP",
+          "level": 10
         }
       ],
       "repeat_suppressed_count": 1
