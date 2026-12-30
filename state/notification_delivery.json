@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T23:48:22.872800Z",
+  "updated_at_utc": "2026-12-30T23:48:26.165014Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -115611,13 +115611,13 @@
       "notification_id": "ntf_2af0563ae84c16f7e48bae310bfbc09d",
       "run_id": "20261230T234732Z_78f2a611",
       "created_at_utc": "2026-12-30T23:48:22.871209Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-30T23:48:26.164995Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261230T234732Z_78f2a611\n資料來源：CoinGecko＋公開現貨交易所\n\nENA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.12869371\n幅度級距：+10%\n區間異動：+10.47%\n基準價格：US$0.11650114\n24H：+10.25%\n4H RSI：47.55\n日線 RSI：49.45\n週線 RSI：46.60\n成交量：1.46×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ethena\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AENAUSDT",
       "batch_id": "ntf_2af0563ae84c16f7e48bae310bfbc09d",
