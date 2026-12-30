@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-30T21:48:03.535341Z",
+  "updated_at_utc": "2026-12-30T22:03:18.053323Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -115456,6 +115456,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_40b4bab8c20f81c6cb94ba1567a41662": {
+      "notification_id": "ntf_40b4bab8c20f81c6cb94ba1567a41662",
+      "run_id": "20261230T220226Z_c172f612",
+      "created_at_utc": "2026-12-30T22:03:18.050888Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261230T220226Z_c172f612\n資料來源：CoinGecko＋公開現貨交易所\n\nCKB｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0011015467\n幅度級距：-10%\n區間異動：-10.90%\n基準價格：US$0.0012363007\n24H：-6.99%\n4H RSI：36.56\n日線 RSI：48.08\n週線 RSI：49.90\n成交量：1.07×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/nervos-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ACKBUSDT",
+      "batch_id": "ntf_40b4bab8c20f81c6cb94ba1567a41662",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "9f2fdc18a002804e82a3a5b387f1bd86bea4104f7c86b5420e5d97587040db4e",
+      "alert_ranges": [
+        {
+          "symbol": "CKB",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
