@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T17:48:34.215135Z",
+  "updated_at_utc": "2026-12-31T17:56:09.699168Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -116978,6 +116978,37 @@
         {
           "symbol": "SWFTC",
           "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_1642dd8180644c9684e0167d7e1c725a": {
+      "notification_id": "ntf_1642dd8180644c9684e0167d7e1c725a",
+      "run_id": "20261231T175501Z_dc82d847",
+      "created_at_utc": "2026-12-31T17:56:09.696458Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261231T175501Z_dc82d847\n資料來源：CoinGecko＋公開現貨交易所\n\nARC｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.028966232\n幅度級距：-10%\n區間異動：-10.48%\n基準價格：US$0.032356235\n24H：-10.11%\n4H RSI：40.26\n日線 RSI：63.20\n週線 RSI：36.93\n成交量：1.20×｜NORMAL\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ai-rig-complex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AARCUSDT\n\nALGO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.10983907\n幅度級距：-10%\n區間異動：-10.06%\n基準價格：US$0.12212552\n24H：-8.18%\n4H RSI：47.15\n日線 RSI：61.52\n週線 RSI：58.92\n成交量：1.60×｜ELEVATED\n背離：NONE\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/algorand\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3AALGOUSD",
+      "batch_id": "ntf_1642dd8180644c9684e0167d7e1c725a",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "770621fd2bfd3a11ff62079ebb7ae93c591a7400f8de155efcb6182b79c268ae",
+      "alert_ranges": [
+        {
+          "symbol": "ARC",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ALGO",
+          "direction": "DOWN",
           "level": 10
         }
       ],
