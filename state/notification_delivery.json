@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T00:48:07.237068Z",
+  "updated_at_utc": "2026-12-31T01:03:17.598738Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -115746,6 +115746,57 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_f7a37ee0b226cc4590987a180da74d68": {
+      "notification_id": "ntf_f7a37ee0b226cc4590987a180da74d68",
+      "run_id": "20261231T010146Z_3db5dead",
+      "created_at_utc": "2026-12-31T01:03:17.597005Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 9,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261231T010146Z_3db5dead\n資料來源：CoinGecko＋公開現貨交易所\n\nPENGU｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0036596204\n幅度級距：+10%\n區間異動：+10.68%\n基準價格：US$0.0033066009\n24H：+11.30%\n4H RSI：60.09\n日線 RSI：51.10\n週線 RSI：33.95\n成交量：11.65×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pudgy-penguins\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3APENGUUSDT\n\nWLD｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.26211033\n幅度級距：+10%\n區間異動：+10.57%\n基準價格：US$0.23705989\n24H：+10.25%\n4H RSI：59.44\n日線 RSI：57.20\n週線 RSI：39.84\n成交量：1.03×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/worldcoin-wld\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWLDUSDT\n\nCHR｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.012268518\n幅度級距：+10%\n區間異動：+10.44%\n基準價格：US$0.011108885\n24H：+10.07%\n4H RSI：68.16\n日線 RSI：55.41\n週線 RSI：38.54\n成交量：0.99×｜NORMAL / PRICE_UP_WITHOUT_CLEAR_VOLUME\n背離：WEEKLY_BULLISH\n現貨來源：MEXC｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/chromaway\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACHRUSD\n\nXPL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.025698137\n幅度級距：+10%\n區間異動：+10.19%\n基準價格：US$0.023322696\n24H：+8.59%\n4H RSI：58.90\n日線 RSI：42.42\n週線 RSI：24.49\n成交量：1.35×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/plasma\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AXPLUSDT\n\nONE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00089455259\n幅度級距：+10%\n區間異動：+10.05%\n基準價格：US$0.00081289356\n24H：+0.60%\n4H RSI：51.63\n日線 RSI：48.29\n週線 RSI：40.35\n成交量：4.06×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/harmony\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AONEUSDT\n\nZIL｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.0010520783\n幅度級距：+10%\n區間異動：+10.01%\n基準價格：US$0.00095635793\n24H：+9.33%\n4H RSI：57.27\n日線 RSI：55.42\n週線 RSI：32.34\n成交量：0.75×｜WEAK\n背離：NONE\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/zilliqa\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3AZILUSDT",
+      "batch_id": "ntf_f7a37ee0b226cc4590987a180da74d68",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "6d16fa186092e4322c5324b120cef54ae7d4fec736b18e63628a532f0fd03a63",
+      "alert_ranges": [
+        {
+          "symbol": "PENGU",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "WLD",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "CHR",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "XPL",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ONE",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "ZIL",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
