@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T08:03:31.545721Z",
+  "updated_at_utc": "2026-12-31T08:03:35.439885Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -116366,13 +116366,13 @@
       "notification_id": "ntf_459876691764e87fc0e3b816ac3189dd",
       "run_id": "20261231T080233Z_8f5dacba",
       "created_at_utc": "2026-12-31T08:03:31.543231Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-31T08:03:35.439857Z",
       "event_count": 4,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261231T080233Z_8f5dacba\n資料來源：CoinGecko＋公開現貨交易所\n\nIMX｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.07411214\n幅度級距：+10%\n區間異動：+11.04%\n基準價格：US$0.066741004\n24H：+9.80%\n4H RSI：63.92\n日線 RSI：42.01\n週線 RSI：31.68\n成交量：3.22×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/immutable-x\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AIMXUSD\n\nATOM｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.99536021\n幅度級距：+10%\n區間異動：+10.83%\n基準價格：US$0.89808086\n24H：+9.35%\n4H RSI：71.13\n日線 RSI：37.84\n週線 RSI：29.84\n成交量：3.49×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：WEEKLY_BEARISH\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/cosmos\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AATOMUSD\n\nPHA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.030541403\n幅度級距：+10%\n區間異動：+10.03%\n基準價格：US$0.027757431\n24H：+6.96%\n4H RSI：71.81\n日線 RSI：56.13\n週線 RSI：43.15\n成交量：1.81×｜ELEVATED\n背離：NONE\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pha\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3APHAUSDT",
       "batch_id": "ntf_459876691764e87fc0e3b816ac3189dd",
