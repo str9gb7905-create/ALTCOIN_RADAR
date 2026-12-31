@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T07:48:31.908242Z",
+  "updated_at_utc": "2026-12-31T07:48:35.807560Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -116340,13 +116340,13 @@
       "notification_id": "ntf_d7eb62ae353f44cf23f814c59890e875",
       "run_id": "20261231T074738Z_d5070d90",
       "created_at_utc": "2026-12-31T07:48:31.905903Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-31T07:48:35.807531Z",
       "event_count": 2,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261231T074738Z_d5070d90\n資料來源：CoinGecko＋公開現貨交易所\n\nPYTH｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.041524555\n幅度級距：+10%\n區間異動：+10.36%\n基準價格：US$0.037625498\n24H：+10.05%\n4H RSI：66.22\n日線 RSI：45.04\n週線 RSI：39.80\n成交量：2.65×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pyth-network\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3APYTHUSD",
       "batch_id": "ntf_d7eb62ae353f44cf23f814c59890e875",
