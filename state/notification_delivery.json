@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T17:48:26.602589Z",
+  "updated_at_utc": "2026-12-31T17:48:30.505768Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -116961,13 +116961,13 @@
       "notification_id": "ntf_b6581fcbf2c0c800e626fa0bc2d6c95b",
       "run_id": "20261231T174733Z_60469fb5",
       "created_at_utc": "2026-12-31T17:48:26.600003Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-31T17:48:30.505745Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261231T174733Z_60469fb5\n資料來源：CoinGecko＋公開現貨交易所\n\nSWFTC｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.001593984\n幅度級距：+10%\n區間異動：+10.93%\n基準價格：US$0.0014369372\n24H：+9.06%\n4H RSI：49.31\n日線 RSI：28.10\n週線 RSI：25.95\n成交量：1.99×｜ELEVATED\n背離：DAILY_BULLISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/swftcoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ASWFTCUSD",
       "batch_id": "ntf_b6581fcbf2c0c800e626fa0bc2d6c95b",
