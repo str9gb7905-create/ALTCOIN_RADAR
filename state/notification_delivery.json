@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T15:18:11.156785Z",
+  "updated_at_utc": "2026-12-31T15:33:12.620236Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -116744,6 +116744,32 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_7a257b1cb88cb8a8b02040b1c5a62be4": {
+      "notification_id": "ntf_7a257b1cb88cb8a8b02040b1c5a62be4",
+      "run_id": "20261231T153230Z_2e363191",
+      "created_at_utc": "2026-12-31T15:33:12.617148Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261231T153230Z_2e363191\n資料來源：CoinGecko＋公開現貨交易所\n\nHYPE｜再次觸發\n觸發：由近24H低點上漲\n價格：US$70.923989\n幅度級距：+10%\n區間異動：+10.29%\n基準價格：US$64.306427\n24H：+8.75%\n4H RSI：66.25\n日線 RSI：49.91\n週線 RSI：48.50\n成交量：1.18×｜NORMAL\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/hyperliquid\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AHYPEUSD",
+      "batch_id": "ntf_7a257b1cb88cb8a8b02040b1c5a62be4",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "a77c006cbae315644dc71beba36ddd85af05de26f860fd1d01d895d4d8571b8d",
+      "alert_ranges": [
+        {
+          "symbol": "HYPE",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
