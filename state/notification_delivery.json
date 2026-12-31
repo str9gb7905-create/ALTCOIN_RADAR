@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T06:48:05.261214Z",
+  "updated_at_utc": "2026-12-31T07:02:56.160921Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -116304,6 +116304,37 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_62dd4b64241bd70fdc91eaa1260ca93a": {
+      "notification_id": "ntf_62dd4b64241bd70fdc91eaa1260ca93a",
+      "run_id": "20261231T070146Z_d9e51479",
+      "created_at_utc": "2026-12-31T07:02:56.159427Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261231T070146Z_d9e51479\n資料來源：CoinGecko＋公開現貨交易所\n\nPHA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.030605449\n幅度級距：+10%\n區間異動：+10.26%\n基準價格：US$0.027757431\n24H：+7.97%\n4H RSI：67.90\n日線 RSI：56.13\n週線 RSI：43.15\n成交量：1.89×｜ELEVATED\n背離：NONE\n現貨來源：OKX｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pha\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3APHAUSDT\n\nW｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.006472794\n幅度級距：+10%\n區間異動：+10.26%\n基準價格：US$0.005870651\n24H：+6.26%\n4H RSI：56.56\n日線 RSI：34.83\n週線 RSI：36.69\n成交量：1.24×｜NORMAL\n背離：NONE\n現貨來源：OKX｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wormhole\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWUSDT",
+      "batch_id": "ntf_62dd4b64241bd70fdc91eaa1260ca93a",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "2134d96cc602b608d6bba1021d28b43068bab0bd4ad4a2782a8ff7a7c15ebdec",
+      "alert_ranges": [
+        {
+          "symbol": "PHA",
+          "direction": "UP",
+          "level": 10
+        },
+        {
+          "symbol": "W",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 2
     }
   }
 }
