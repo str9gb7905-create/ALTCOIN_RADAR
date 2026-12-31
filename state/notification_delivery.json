@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T03:33:44.239802Z",
+  "updated_at_utc": "2026-12-31T03:48:11.517616Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -116060,6 +116060,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_a022db8f29521ae022be65b88439924e": {
+      "notification_id": "ntf_a022db8f29521ae022be65b88439924e",
+      "run_id": "20261231T034711Z_dd4d727f",
+      "created_at_utc": "2026-12-31T03:48:11.515927Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261231T034711Z_dd4d727f\n資料來源：CoinGecko＋公開現貨交易所\n\nNEAR｜層級升高\n觸發：由近24H低點上漲\n價格：US$2.6722705\n幅度級距：+20%\n區間異動：+20.15%\n基準價格：US$2.2240736\n24H：+18.79%\n4H RSI：74.81\n日線 RSI：52.60\n週線 RSI：46.01\n成交量：3.08×｜STRONG\n背離：DAILY_BULLISH\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/near\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ANEARUSD",
+      "batch_id": "ntf_a022db8f29521ae022be65b88439924e",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "1098d77df29ac23ec706a6dd847721e7e19dd1969af5f5295b85902d2aed8069",
+      "alert_ranges": [
+        {
+          "symbol": "NEAR",
+          "direction": "UP",
+          "level": 20
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
