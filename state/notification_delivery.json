@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T04:33:37.239498Z",
+  "updated_at_utc": "2026-12-31T04:33:40.869266Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -116117,13 +116117,13 @@
       "notification_id": "ntf_cf55136a02e355363d6f91004e92a930",
       "run_id": "20261231T043231Z_d80d4d44",
       "created_at_utc": "2026-12-31T04:33:37.237346Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2026-12-31T04:33:40.869238Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20261231T043231Z_d80d4d44\n資料來源：CoinGecko＋公開現貨交易所\n\nPHA｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.030710437\n幅度級距：+10%\n區間異動：+10.64%\n基準價格：US$0.027757431\n24H：+8.67%\n4H RSI：68.97\n日線 RSI：57.40\n週線 RSI：45.66\n成交量：1.98×｜ELEVATED\n背離：DAILY_BULLISH, WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/pha\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3APHAUSD",
       "batch_id": "ntf_cf55136a02e355363d6f91004e92a930",
