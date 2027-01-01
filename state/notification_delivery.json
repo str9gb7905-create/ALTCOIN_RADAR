@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-01T09:33:13.561218Z",
+  "updated_at_utc": "2027-01-01T09:47:40.150524Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -117802,6 +117802,37 @@
       "alert_ranges": [
         {
           "symbol": "RATS",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_07a6b2113121935b7d5d545e201d0311": {
+      "notification_id": "ntf_07a6b2113121935b7d5d545e201d0311",
+      "run_id": "20270101T094703Z_4a79b1ea",
+      "created_at_utc": "2027-01-01T09:47:40.148414Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270101T094703Z_4a79b1ea\n資料來源：CoinGecko＋公開現貨交易所\n\nBICO｜層級升高\n觸發：由近24H低點上漲\n價格：US$0.0092576217\n幅度級距：+30%\n區間異動：+39.17%\n基準價格：US$0.0066520387\n24H：+34.19%\n4H RSI：76.89\n日線 RSI：34.47\n週線 RSI：34.25\n成交量：25.50×｜STRONG / CONTRACTION_THEN_EXPANSION\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/biconomy\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABICOUSD\n\nCAT｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.31755e-06\n幅度級距：+10%\n區間異動：+13.84%\n基準價格：US$1.1574131e-06\n24H：+9.83%\n4H RSI：53.56\n日線 RSI：49.57\n週線 RSI：36.03\n成交量：7.30×｜STRONG\n背離：WEEKLY_BULLISH\n現貨來源：OKX｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/simon-s-cat\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ACATUSD",
+      "batch_id": "ntf_07a6b2113121935b7d5d545e201d0311",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "8384c7f56ceb2f75717592ad0196e2015d49398c4af10a3a07091e2f58a27a45",
+      "alert_ranges": [
+        {
+          "symbol": "BICO",
+          "direction": "UP",
+          "level": 30
+        },
+        {
+          "symbol": "CAT",
           "direction": "UP",
           "level": 10
         }
