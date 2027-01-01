@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-01T13:47:43.592736Z",
+  "updated_at_utc": "2027-01-01T14:02:49.537390Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -118129,6 +118129,32 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_96a527a43a1a36c8940c5bee683bdcb9": {
+      "notification_id": "ntf_96a527a43a1a36c8940c5bee683bdcb9",
+      "run_id": "20270101T140217Z_e9cc9f01",
+      "created_at_utc": "2027-01-01T14:02:49.535539Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270101T140217Z_e9cc9f01\n資料來源：CoinGecko＋公開現貨交易所\n\nRATS｜再次觸發\n觸發：由近24H低點上漲\n價格：US$1.1101474e-05\n幅度級距：+10%\n區間異動：+10.32%\n基準價格：US$1.0063087e-05\n24H：+7.52%\n4H RSI：68.29\n日線 RSI：49.94\n週線 RSI：30.55\n成交量：1.09×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Bitget\nCoinGecko：\nhttps://www.coingecko.com/en/coins/rats\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BITGET%3ARATSUSDT",
+      "batch_id": "ntf_96a527a43a1a36c8940c5bee683bdcb9",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "aee1da1a203b68d27b6d2b468caa0264b2531929f2f9fa570a1ba421ee7b67ee",
+      "alert_ranges": [
+        {
+          "symbol": "RATS",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
     }
   }
 }
