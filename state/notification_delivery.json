@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-01T14:02:56.559807Z",
+  "updated_at_utc": "2027-01-01T15:03:13.837593Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -118150,6 +118150,32 @@
       "alert_ranges": [
         {
           "symbol": "RATS",
+          "direction": "UP",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 1
+    },
+    "ntf_e33ec03f16a922c5a5ba489b0ea19e48": {
+      "notification_id": "ntf_e33ec03f16a922c5a5ba489b0ea19e48",
+      "run_id": "20270101T150231Z_3381295b",
+      "created_at_utc": "2027-01-01T15:03:13.835041Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 3,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270101T150231Z_3381295b\n資料來源：CoinGecko＋公開現貨交易所\n\nTLM｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.00078371947\n幅度級距：+10%\n區間異動：+13.23%\n基準價格：US$0.00069214153\n24H：+9.97%\n4H RSI：54.64\n日線 RSI：44.09\n週線 RSI：33.09\n成交量：8.75×｜STRONG\n背離：WEEKLY_BEARISH\n現貨來源：Kraken｜歷史來源：Kraken\nCoinGecko：\nhttps://www.coingecko.com/en/coins/alien-worlds\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KRAKEN%3ATLMUSD",
+      "batch_id": "ntf_e33ec03f16a922c5a5ba489b0ea19e48",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "e496f11c520190d7e68a0eba008d1cecafe0795b4824a16a308462768ea39724",
+      "alert_ranges": [
+        {
+          "symbol": "TLM",
           "direction": "UP",
           "level": 10
         }
