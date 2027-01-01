@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-01T02:02:52.175046Z",
+  "updated_at_utc": "2027-01-01T02:02:55.815413Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -117521,13 +117521,13 @@
       "notification_id": "ntf_5d9058576fd4353b2906bd557ba7b945",
       "run_id": "20270101T020210Z_fddbd7f6",
       "created_at_utc": "2027-01-01T02:02:52.173335Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2027-01-01T02:02:55.815393Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270101T020210Z_fddbd7f6\n資料來源：CoinGecko＋公開現貨交易所\n\nBIO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.013242444\n幅度級距：-10%\n區間異動：-10.08%\n基準價格：US$0.014727427\n24H：-7.29%\n4H RSI：51.99\n日線 RSI：51.16\n週線 RSI：38.72\n成交量：2.56×｜STRONG\n背離：NONE\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/bio-protocol\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3ABIOUSD",
       "batch_id": "ntf_5d9058576fd4353b2906bd557ba7b945",
