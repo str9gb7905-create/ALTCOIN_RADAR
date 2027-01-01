@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-01T12:02:19.079774Z",
+  "updated_at_utc": "2027-01-01T12:47:14.954871Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -118048,6 +118048,32 @@
           "symbol": "BICO",
           "direction": "UP",
           "level": 70
+        }
+      ],
+      "repeat_suppressed_count": 0
+    },
+    "ntf_87cecf8bd02e1b8625de71fdb17b1f5a": {
+      "notification_id": "ntf_87cecf8bd02e1b8625de71fdb17b1f5a",
+      "run_id": "20270101T124636Z_96d5b4f1",
+      "created_at_utc": "2027-01-01T12:47:14.953513Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 1,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270101T124636Z_96d5b4f1\n資料來源：CoinGecko＋公開現貨交易所\n\nSTRK｜再次觸發\n觸發：由近24H低點上漲\n價格：US$0.081751306\n幅度級距：+10%\n區間異動：+10.39%\n基準價格：US$0.074056155\n24H：-0.41%\n4H RSI：70.26\n日線 RSI：69.26\n週線 RSI：53.81\n成交量：1.41×｜NORMAL\n背離：NONE\n現貨來源：Binance｜歷史來源：Binance\nCoinGecko：\nhttps://www.coingecko.com/en/coins/starknet\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=BINANCE%3ASTRKUSDT",
+      "batch_id": "ntf_87cecf8bd02e1b8625de71fdb17b1f5a",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "01847b2b73f2e8a1a7a2d70383d721e8d72c60c7d59fb2e154b1b0e3b10efe74",
+      "alert_ranges": [
+        {
+          "symbol": "STRK",
+          "direction": "UP",
+          "level": 10
         }
       ],
       "repeat_suppressed_count": 0
