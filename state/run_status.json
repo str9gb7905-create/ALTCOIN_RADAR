@@ -1,7 +1,7 @@
 {
-  "run_id": "20270101T074732Z_563fe826",
-  "started_at_utc": "2027-01-01T07:47:32.817596Z",
-  "completed_at_utc": "2027-01-01T07:48:11.097701Z",
+  "run_id": "20270101T080142Z_fb5ddd9f",
+  "started_at_utc": "2027-01-01T08:01:42.273427Z",
+  "completed_at_utc": "2027-01-01T08:02:22.634205Z",
   "status": "SUCCESS",
   "stage_a_status": "MARKET_DATA_COMPLETE",
   "watchlist_expected": 184,
@@ -16,7 +16,7 @@
   "divergence_attempted": 9,
   "failed_stage": null,
   "error_message": null,
-  "elapsed_seconds": 38.280108,
+  "elapsed_seconds": 40.360777,
   "API_requests_total": 108,
   "requests_by_exchange": {
     "Binance": 4,
@@ -30,21 +30,21 @@
     "MEXC": 12,
     "OKX": 19
   },
-  "elapsed_stage_a": 0.695163,
-  "elapsed_radar_state": 0.168163,
-  "elapsed_stage_b": 23.689024,
-  "elapsed_divergence": 13.725663,
-  "elapsed_total": 38.280108,
+  "elapsed_stage_a": 0.674265,
+  "elapsed_radar_state": 0.114143,
+  "elapsed_stage_b": 25.215161,
+  "elapsed_divergence": 14.355875,
+  "elapsed_total": 40.360777,
   "asset_enrichment_seconds": {
-    "ARC": 1.715373,
-    "BICO": 1.590563,
-    "C98": 0.472561,
-    "ENJ": 1.643566,
-    "GLMR": 3.539801,
-    "LAT": 1.738584,
-    "OSMO": 0.514755,
-    "RAD": 0.451544,
-    "STORJ": 2.951704
+    "ARC": 2.57859,
+    "BICO": 1.439547,
+    "C98": 0.467319,
+    "ENJ": 1.745523,
+    "GLMR": 3.307916,
+    "LAT": 1.683742,
+    "OSMO": 0.434123,
+    "RAD": 0.585139,
+    "STORJ": 3.746159
   },
   "stale_lock_recovered": false
 }
