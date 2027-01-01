@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-01T08:47:43.297984Z",
+  "updated_at_utc": "2027-01-01T08:47:46.850528Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -117760,13 +117760,13 @@
       "notification_id": "ntf_31b60dbc33493423e6148119f43c3044",
       "run_id": "20270101T084704Z_6f5c58a5",
       "created_at_utc": "2027-01-01T08:47:43.295963Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2027-01-01T08:47:46.850503Z",
       "event_count": 1,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270101T084704Z_6f5c58a5\n資料來源：CoinGecko＋公開現貨交易所\n\nSTORJ｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.004058487\n幅度級距：-10%\n區間異動：-10.10%\n基準價格：US$0.0045144518\n24H：-9.74%\n4H RSI：15.13\n日線 RSI：10.01\n週線 RSI：17.11\n成交量：0.95×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/storj\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASTORJUSDT",
       "batch_id": "ntf_31b60dbc33493423e6148119f43c3044",
