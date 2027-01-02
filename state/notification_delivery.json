@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-02T14:35:08.464908Z",
+  "updated_at_utc": "2027-01-02T14:35:12.232520Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -119957,13 +119957,13 @@
       "notification_id": "ntf_97e8b02e3206e11cf74853c0c7c7791c",
       "run_id": "20270102T143244Z_6d63d0f6",
       "created_at_utc": "2027-01-02T14:35:08.461763Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2027-01-02T14:35:12.232498Z",
       "event_count": 3,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270102T143244Z_6d63d0f6\n資料來源：CoinGecko＋公開現貨交易所\n\nTLM｜層級升高\n觸發：由近24H高點下跌\n價格：US$0.00071607797\n幅度級距：-20%\n區間異動：-20.11%\n基準價格：US$0.0008963573\n24H：-0.82%\n4H RSI：45.31\n日線 RSI：52.47\n週線 RSI：35.65\n成交量：28.90×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/alien-worlds\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ATLMUSDT\n\nMAVIA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.01554401\n幅度級距：-10%\n區間異動：-10.09%\n基準價格：US$0.017287999\n24H：-9.02%\n4H RSI：33.00\n日線 RSI：38.94\n週線 RSI：33.11\n成交量：0.97×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/heroes-of-mavia\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AMAVIAUSDT\n\nALICE｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.07541069\n幅度級距：-10%\n區間異動：-10.01%\n基準價格：US$0.083800881\n24H：-7.96%\n4H RSI：36.12\n日線 RSI：39.86\n週線 RSI：34.71\n成交量：1.06×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/my-neighbor-alice\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AALICEUSD",
       "batch_id": "ntf_97e8b02e3206e11cf74853c0c7c7791c",
