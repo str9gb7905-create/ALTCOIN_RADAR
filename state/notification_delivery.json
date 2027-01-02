@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-02T00:03:23.633627Z",
+  "updated_at_utc": "2027-01-02T00:19:12.828993Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -118663,6 +118663,57 @@
         }
       ],
       "repeat_suppressed_count": 0
+    },
+    "ntf_3e0ce2901f2c67b72042fd8003fe97ea": {
+      "notification_id": "ntf_3e0ce2901f2c67b72042fd8003fe97ea",
+      "run_id": "20270102T001729Z_3a15117c",
+      "created_at_utc": "2027-01-02T00:19:12.826592Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 6,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270102T001729Z_3a15117c\n資料來源：CoinGecko＋公開現貨交易所\n\nRVN｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.00044422242\n幅度級距：-10%\n區間異動：-11.82%\n基準價格：US$0.00050377214\n24H：-4.66%\n4H RSI：36.96\n日線 RSI：26.28\n週線 RSI：18.25\n成交量：1.00×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ravencoin\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ARVNUSDT\n\nVTHO｜方向改變\n觸發：由近24H高點下跌\n價格：US$0.00039113952\n幅度級距：-10%\n區間異動：-11.75%\n基準價格：US$0.0004432407\n24H：+1.37%\n4H RSI：44.37\n日線 RSI：50.20\n週線 RSI：39.79\n成交量：0.83×｜NORMAL\n背離：WEEKLY_BULLISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/vethor-token\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AVTHOUSD\n\nXPL｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.022477331\n幅度級距：-10%\n區間異動：-11.47%\n基準價格：US$0.025389533\n24H：-6.51%\n4H RSI：38.44\n日線 RSI：35.02\n週線 RSI：25.25\n成交量：0.75×｜WEAK\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/plasma\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AXPLUSDT\n\nETHFI｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.29884635\n幅度級距：-10%\n區間異動：-10.39%\n基準價格：US$0.33349977\n24H：-7.08%\n4H RSI：33.31\n日線 RSI：33.08\n週線 RSI：35.65\n成交量：0.79×｜WEAK\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ether-fi\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AETHFIUSDT\n\nSLP｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.00034362698\n幅度級距：-10%\n區間異動：-10.20%\n基準價格：US$0.00038266789\n24H：-3.37%\n4H RSI：39.72\n日線 RSI：42.14\n週線 RSI：33.92\n成交量：1.01×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/smooth-love-potion\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3ASLPUSDT\n\nWIN｜再次觸發\n觸發：由近24H高點下跌\n價格：US$7.5079621e-05\n幅度級距：-10%\n區間異動：-10.17%\n基準價格：US$8.3577535e-05\n24H：-9.72%\n4H RSI：49.23\n日線 RSI：63.15\n週線 RSI：66.50\n成交量：49.60×｜STRONG\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/wink\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AWINUSDT",
+      "batch_id": "ntf_3e0ce2901f2c67b72042fd8003fe97ea",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "786fef353ef0bad7f76171c1498af4ffa9ae6fc22c30a392f8ced27b9f7dfc15",
+      "alert_ranges": [
+        {
+          "symbol": "RVN",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "VTHO",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "XPL",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ETHFI",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "SLP",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "WIN",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 3
     }
   }
 }
