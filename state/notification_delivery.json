@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-02T12:05:19.627660Z",
+  "updated_at_utc": "2027-01-02T12:35:01.235592Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -119735,6 +119735,37 @@
         }
       ],
       "repeat_suppressed_count": 1
+    },
+    "ntf_6d71c2b48efddc88867f5b691b58e6f9": {
+      "notification_id": "ntf_6d71c2b48efddc88867f5b691b58e6f9",
+      "run_id": "20270102T123226Z_0395585d",
+      "created_at_utc": "2027-01-02T12:35:01.233637Z",
+      "delivery_status": "PENDING",
+      "delivered_at_utc": null,
+      "provider": "TELEGRAM",
+      "provider_message_id": null,
+      "error": null,
+      "attempt_count": 0,
+      "last_attempt_at_utc": null,
+      "event_count": 2,
+      "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270102T123226Z_0395585d\n資料來源：CoinGecko＋公開現貨交易所\n\nIMX｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.064158194\n幅度級距：-10%\n區間異動：-10.08%\n基準價格：US$0.071348875\n24H：-9.62%\n4H RSI：35.69\n日線 RSI：37.73\n週線 RSI：31.68\n成交量：1.82×｜ELEVATED\n背離：DAILY_BULLISH\n現貨來源：OKX｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/immutable-x\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AIMXUSD\n\nONDO｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.12726236\n幅度級距：-10%\n區間異動：-10.08%\n基準價格：US$0.14152131\n24H：-7.90%\n4H RSI：28.36\n日線 RSI：24.02\n週線 RSI：29.55\n成交量：0.84×｜NORMAL\n背離：DAILY_BULLISH\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ondo-finance\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AONDOUSD",
+      "batch_id": "ntf_6d71c2b48efddc88867f5b691b58e6f9",
+      "part_index": 1,
+      "part_count": 1,
+      "source_digest": "1b55ec7eb01bc7e355b755952fade67f95e1a101dcd7720bec8983500a028a76",
+      "alert_ranges": [
+        {
+          "symbol": "IMX",
+          "direction": "DOWN",
+          "level": 10
+        },
+        {
+          "symbol": "ONDO",
+          "direction": "DOWN",
+          "level": 10
+        }
+      ],
+      "repeat_suppressed_count": 0
     }
   }
 }
