@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-02T06:50:10.077332Z",
+  "updated_at_utc": "2027-01-02T06:50:13.710241Z",
   "notifications": {
     "ntf_2d4078cf295d5e9566632ace5fc9f3dd": {
       "notification_id": "ntf_2d4078cf295d5e9566632ace5fc9f3dd",
@@ -119234,13 +119234,13 @@
       "notification_id": "ntf_25df55d2ffe1e943ed6e364a4ef83655",
       "run_id": "20270102T064729Z_72ecc0d3",
       "created_at_utc": "2027-01-02T06:50:10.074620Z",
-      "delivery_status": "PENDING",
+      "delivery_status": "SENDING",
       "delivered_at_utc": null,
       "provider": "TELEGRAM",
       "provider_message_id": null,
       "error": null,
-      "attempt_count": 0,
-      "last_attempt_at_utc": null,
+      "attempt_count": 1,
+      "last_attempt_at_utc": "2027-01-02T06:50:13.710220Z",
       "event_count": 4,
       "message": "🚨 ALTCOIN RADAR｜即時價格異動\n執行：20270102T064729Z_72ecc0d3\n資料來源：CoinGecko＋公開現貨交易所\n\nARB｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.087091763\n幅度級距：-10%\n區間異動：-10.39%\n基準價格：US$0.097189475\n24H：-7.55%\n4H RSI：31.45\n日線 RSI：32.38\n週線 RSI：39.02\n成交量：1.36×｜NORMAL\n背離：NONE\n現貨來源：KuCoin｜歷史來源：KuCoin\nCoinGecko：\nhttps://www.coingecko.com/en/coins/arbitrum\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=KUCOIN%3AARBUSDT\n\nAVA｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0055028399\n幅度級距：-10%\n區間異動：-10.15%\n基準價格：US$0.0061244452\n24H：-9.74%\n4H RSI：36.73\n日線 RSI：36.85\n週線 RSI：42.89\n成交量：1.01×｜NORMAL\n背離：NONE\n現貨來源：MEXC｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ava-ai\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AAVAUSDT\n\nARC｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.026462309\n幅度級距：-10%\n區間異動：-10.12%\n基準價格：US$0.029443359\n24H：-5.80%\n4H RSI：31.23\n日線 RSI：45.92\n週線 RSI：36.93\n成交量：0.67×｜WEAK\n背離：NONE\n現貨來源：Gate｜歷史來源：Gate\nCoinGecko：\nhttps://www.coingecko.com/en/coins/ai-rig-complex\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=GATEIO%3AARCUSDT\n\nREZ｜再次觸發\n觸發：由近24H高點下跌\n價格：US$0.0022940276\n幅度級距：-10%\n區間異動：-10.01%\n基準價格：US$0.0025492799\n24H：-8.51%\n4H RSI：44.78\n日線 RSI：48.76\n週線 RSI：41.83\n成交量：2.17×｜STRONG\n背離：NONE\n現貨來源：Coinbase｜歷史來源：Coinbase\nCoinGecko：\nhttps://www.coingecko.com/en/coins/renzo\nTradingView：\nhttps://www.tradingview.com/chart/?symbol=COINBASE%3AREZUSD",
       "batch_id": "ntf_25df55d2ffe1e943ed6e364a4ef83655",
